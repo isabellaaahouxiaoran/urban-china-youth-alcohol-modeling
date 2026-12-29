@@ -3,7 +3,7 @@
 run_large_svd.py
 ================
 Large-Scale Linear Algebra (TF-IDF + Truncated SVD) & Non-Parametric Statistical
-Inference Pipeline for the BASIS International School Shenzhen Upgraded Bilingual
+Inference Pipeline for the BASIS Bilingual School Shenzhen Upgraded Bilingual
 Teenage Alcohol Discourse Study.
 
 Pure Python 3.14 stdlib + NumPy 2.5.3 ONLY (no scipy, pandas, sklearn, jieba).

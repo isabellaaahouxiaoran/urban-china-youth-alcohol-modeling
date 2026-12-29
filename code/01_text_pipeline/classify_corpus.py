@@ -3,7 +3,7 @@
 classify_corpus.py (v2 — QA-calibrated)
 =======================================
 Deterministic, auditable 5-layer taxonomy classifier, commercial soft-ad auditor,
-and statistical summary generator for the BASIS International School Shenzhen
+and statistical summary generator for the BASIS Bilingual School Shenzhen
 teenage alcohol discourse corpus (Stage 1 merged corpus: N = 3,363 records).
 
 Constraints:

@@ -1,12 +1,12 @@
 # Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China
 
-[![DOI](https://img.shields.io/badge/Zenodo%20DOI-pending%20v1.0.0%20release-111111?style=flat-square)](https://zenodo.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754681.svg)](https://doi.org/10.5281/zenodo.25754681)
 [![Python](https://img.shields.io/badge/Python-3.10%2B%20(NumPy%20only)-333333?style=flat-square)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-555555?style=flat-square)](LICENSE)
 [![Manuscript: CC-BY-4.0](https://img.shields.io/badge/Manuscript%20%26%20Figures-CC--BY--4.0-777777?style=flat-square)](LICENSE)
 
 **Authors:** Isabella Hou\*, Karina Wang, Nicole Zheng, QiQi Lin, Victor Li, and Yinching Zhao  
-**Affiliation:** BASIS International School Shenzhen, China  
+**Affiliation:** BASIS Bilingual School Shenzhen, China  
 **Working Paper (Preprint v1.0):** [Download PDF](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.pdf) · [Download Word (.docx)](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.docx)  
 **Author Portfolio & ORCID:** [https://xiaoranhou.com/](https://xiaoranhou.com/) · [ORCID: 0009-0007-5803-4640](https://orcid.org/0009-0007-5803-4640)
 
@@ -102,7 +102,7 @@ To comply with China's Personal Information Protection Law (PIPL) and platform T
 
 ## Citation
 
-Use GitHub's **"Cite this repository"** button or cite via BibTeX (replace `10.5281/zenodo.XXXXXXX` with your minted Zenodo DOI after publishing Release `v1.0.0`):
+Use GitHub's **"Cite this repository"** button or cite via BibTeX (Concept DOI permanently resolves to the latest version):
 
 ```bibtex
 @misc{hou2026urbanchinaalcohol,
@@ -111,8 +111,8 @@ Use GitHub's **"Cite this repository"** button or cite via BibTeX (replace `10.5
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.0.0},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://xiaoranhou.com/}
+  version      = {1.0.1},
+  doi          = {10.5281/zenodo.25754681},
+  url          = {https://doi.org/10.5281/zenodo.25754681}
 }
 ```

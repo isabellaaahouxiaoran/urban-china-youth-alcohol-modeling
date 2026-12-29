@@ -6,28 +6,28 @@
   "creators": [
     {
       "name": "Hou, Isabella",
-      "affiliation": "BASIS International School Shenzhen",
+      "affiliation": "BASIS Bilingual School Shenzhen",
       "orcid": "0009-0007-5803-4640"
     },
     {
       "name": "Wang, Karina",
-      "affiliation": "BASIS International School Shenzhen"
+      "affiliation": "BASIS Bilingual School Shenzhen"
     },
     {
       "name": "Zheng, Nicole",
-      "affiliation": "BASIS International School Shenzhen"
+      "affiliation": "BASIS Bilingual School Shenzhen"
     },
     {
       "name": "Lin, QiQi",
-      "affiliation": "BASIS International School Shenzhen"
+      "affiliation": "BASIS Bilingual School Shenzhen"
     },
     {
       "name": "Li, Victor",
-      "affiliation": "BASIS International School Shenzhen"
+      "affiliation": "BASIS Bilingual School Shenzhen"
     },
     {
       "name": "Zhao, Yinching",
-      "affiliation": "BASIS International School Shenzhen",
+      "affiliation": "BASIS Bilingual School Shenzhen",
       "orcid": "0009-0004-3865-3311"
     }
   ],
@@ -45,6 +45,6 @@
   ],
   "access_right": "open",
   "license": "mit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng"
 }
