@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-555555?style=flat-square)](LICENSE)
 [![Manuscript: CC-BY-4.0](https://img.shields.io/badge/Manuscript%20%26%20Figures-CC--BY--4.0-777777?style=flat-square)](LICENSE)
 
-**Authors:** Isabella Hou\* ([ORCID](https://orcid.org/0009-0007-5803-4640)) and Yin Ching Zhao ([ORCID](https://orcid.org/0009-0004-3865-3311))  
+**Authors:** Xiaoran Hou\* ([ORCID](https://orcid.org/0009-0007-5803-4640)) and Yin Ching Zhao ([ORCID](https://orcid.org/0009-0004-3865-3311))  
 **Affiliation:** BASIS Bilingual School Shenzhen, China  
 **Working Paper (Preprint v1.0):** [Download PDF](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.pdf) · [Download Word (.docx)](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.docx)  
 **Corresponding Author Portfolio:** [https://xiaoranhou.com/](https://xiaoranhou.com/) · **Concept DOI:** [10.5281/zenodo.25754681](https://doi.org/10.5281/zenodo.25754681)
@@ -102,7 +102,7 @@ To comply with China's Personal Information Protection Law (PIPL) and platform T
 
 ## Acknowledgments & Author Contributions
 
-The foundational qualitative problem framing (empathy mapping, listening sessions, stakeholder interviews, and initial conceptual Causal Loop Diagram) originated in Pioneer Academics' Global Problem-Solving Institute (GPSI), mentored by Instructor David O'Neill and developed collaboratively with GPSI teammates Karina Wang, Nicole Zheng, QiQi Lin, and Victor Li. All large-scale primary bilingual social media collection ($N = 5{,}755$), 5-layer taxonomy auditing, 9-dimension SVD, 4D nonlinear dynamical systems modeling, multivariable utility calculus, AHP-Lagrange portfolio optimization, software engineering, and manuscript authorship were conceived, executed, and authored independently by **Isabella Hou** (First & Corresponding Author) and **Yin Ching Zhao** (Second Author).
+The foundational qualitative problem framing (empathy mapping, listening sessions, stakeholder interviews, and initial conceptual Causal Loop Diagram) originated in Pioneer Academics' Global Problem-Solving Institute (GPSI), mentored by Instructor David O'Neill and developed collaboratively with GPSI teammates Karina Wang, Nicole Zheng, QiQi Lin, and Victor Li. All large-scale primary bilingual social media collection ($N = 5{,}755$), 5-layer taxonomy auditing, 9-dimension SVD, 4D nonlinear dynamical systems modeling, multivariable utility calculus, AHP-Lagrange portfolio optimization, software engineering, and manuscript authorship were conceived, executed, and authored independently by **Xiaoran Hou** (First & Corresponding Author) and **Yin Ching Zhao** (Second Author).
 
 ---
 
@@ -112,7 +112,7 @@ Use GitHub's **"Cite this repository"** button or cite via BibTeX (Concept DOI p
 
 ```bibtex
 @misc{hou2026urbanchinaalcohol,
-  author       = {Hou, Isabella and Zhao, Yin Ching},
+  author       = {Hou, Xiaoran and Zhao, Yin Ching},
   title        = {Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China},
   year         = {2026},
   month        = dec,

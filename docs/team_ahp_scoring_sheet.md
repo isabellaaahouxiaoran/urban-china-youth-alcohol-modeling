@@ -1,6 +1,6 @@
 # BASIS Shenzhen Team AHP Pairwise Scoring Sheet & Live Group Aggregation Protocol
 
-**Purpose:** Replace the baseline synthesized AHP matrix in `optimization_config.json` with primary, empirically collected pairwise priority judgments from all **6 student team members** (Isabella Hou, Karina Wang, Nicole Zheng, QiQi Lin, Victor Li, Yinching Zhao), **faculty advisor** (David O'Neill), and **consulting school/adolescent psychologist**.  
+**Purpose:** Replace the baseline synthesized AHP matrix in `optimization_config.json` with primary, empirically collected pairwise priority judgments from participating **student researchers** (e.g., Xiaoran Hou, Yin Ching Zhao, and pilot-school student panelists), **faculty advisor** (David O'Neill), and **consulting school/adolescent psychologist**.  
 **Aggregation Method:** Aczél & Saaty (1983) **elementwise geometric mean** — mathematically proven to be the unique aggregation operator that preserves matrix reciprocity ($A^{\text{group}}_{ji} = 1 / A^{\text{group}}_{ij}$).
 
 ---
@@ -85,7 +85,7 @@ Transcribe all completed ballots into a file named `team_judgments.json` in this
   "collection_date": "2026-05-01",
   "raters": [
     {
-      "name": "Isabella Hou",
+      "name": "Xiaoran Hou",
       "role": "Student Author",
       "matrix": [
         [1.0,    1.0,    2.0,    2.0,    3.0],
