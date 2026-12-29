@@ -1,0 +1,477 @@
+{
+  "corpus_totals": {
+    "total_bilingual": 5656,
+    "zh_total": 1667,
+    "en_total": 3989,
+    "en_initial_total": 1696,
+    "en_addendum_total": 2293,
+    "by_platform": {
+      "Reddit (r/AskReddit)": 439,
+      "Reddit (r/Parenting)": 354,
+      "Reddit (r/stopdrinking)": 1489,
+      "Reddit (r/teenagers)": 1707,
+      "Xiaohongshu": 201,
+      "Zhihu": 1466
+    },
+    "initial_3363_by_platform": {
+      "Reddit (r/AskReddit)": 252,
+      "Reddit (r/Parenting)": 284,
+      "Reddit (r/stopdrinking)": 660,
+      "Reddit (r/teenagers)": 500,
+      "Xiaohongshu": 201,
+      "Zhihu": 1466
+    },
+    "zh_search_cards": 779,
+    "zh_full_posts_or_answers": 888,
+    "zh_year_unverified": 779
+  },
+  "thematic_counts": {
+    "1_dual_track_schism": {
+      "zh_obedience_test_power_pua_docs": 39,
+      "zh_obedience_by_platform": {
+        "Xiaohongshu": 5,
+        "Zhihu": 34
+      },
+      "zh_political_economy_stock_era_docs": 17,
+      "zh_xieshiyan_academic_coercion_docs": 14,
+      "zh_tipsy_sweet_wine_lexicon_docs": 251,
+      "zh_tipsy_by_platform": {
+        "Xiaohongshu": 95,
+        "Zhihu": 156
+      },
+      "zh_100ml_minispirits_thread_n": 43
+    },
+    "2_tipsy_study_and_self_medication": {
+      "zh_exact_tipsy_study_and_exam_cognitive_docs": 17,
+      "zh_exact_tipsy_study_ids": [
+        "ZH_0440",
+        "ZH_0493",
+        "ZH_0503",
+        "ZH_0510",
+        "ZH_0532",
+        "ZH_0536",
+        "ZH_0554",
+        "ZH_1382",
+        "ZH_1387",
+        "ZH_1419",
+        "ZH_1437",
+        "ZH_1601",
+        "ZH_1604",
+        "ZH_1609",
+        "ZH_1614",
+        "ZH_1619",
+        "ZH_1654"
+      ],
+      "zh_sleep_self_medication_docs": 25,
+      "zh_zao_c_wan_a_alcohol_docs_excl_skincare": 14,
+      "zh_gaokao_17yo_2beers_thread_n": 8,
+      "zh_gaokao_17yo_2beers_reassured_n": 8
+    },
+    "3_commercial_beverageization_and_astroturf": {
+      "zh_q5_total_docs": 240,
+      "zh_q5_explicit_beverage_comparison_docs": 36,
+      "zh_q5_female_targeted_docs": 42,
+      "zh_q5_low_price_entry_docs": 26
+    },
+    "4_cross_cultural_legal_mirror": {
+      "zh_cn_vs_us_thread_n": 60,
+      "zh_cn_vs_us_genetic_or_food_immunity_n": 7,
+      "zh_explicit_false_not_illegal_claims_n": 3,
+      "zh_false_not_illegal_ids": [
+        "ZH_0770",
+        "ZH_0829",
+        "ZH_1523"
+      ],
+      "zh_outdated_2006_art37_citations_n": 2,
+      "zh_outdated_2006_art37_ids": [
+        "ZH_0771",
+        "ZH_1546"
+      ],
+      "zh_updated_2021_art59_citations_n": 1,
+      "zh_updated_2021_art59_ids": [
+        "ZH_0055"
+      ],
+      "en_europe_comparison_docs": 59
+    },
+    "5_family_initiation_spectrum": {
+      "zh_chopstick_dip_and_child_feeding_docs": 31,
+      "en_family_not_normal_thread_n": 38,
+      "en_overheard_teen_daughter_thread_n": 39,
+      "en_teen_son_noticed_thread_n": 18
+    },
+    "6_neurobehavioral_validation": {
+      "zh_15yo_half_can_iq_thread_n": 10,
+      "zh_15yo_half_can_iq_minimized_n": 8,
+      "zh_who_carcinogen_zero_safe_docs": 13,
+      "en_alcohol_mind_warp_thread_n": 13,
+      "en_habitual_evening_drinks_thread_n": 36,
+      "en_high_functioning_thread_n": 17
+    },
+    "7_sober_minority_and_substitution": {
+      "zh_medical_or_external_shield_docs": 30,
+      "zh_na_beverage_substitution_docs": 68,
+      "en_mocktail_soda_seltzer_substitution_docs": 34,
+      "en_medical_or_dd_shield_docs": 26,
+      "en_creative_art_hobby_sober_docs": 27
+    },
+    "8_gender_and_institutional_gaps": {
+      "zh_middle_school_girls_beer_thread_n": 37,
+      "zh_ms_home_safe_or_normal_n": 21,
+      "zh_classroom_4boys_drinking_thread_n": 22
+    }
+  },
+  "age_of_onset_comparison": {
+    "zh_thread_title": "大家好，我想问的是：男生你们多大第一次喝酒？",
+    "zh_total_docs": 27,
+    "zh_self_reports": 24,
+    "zh_first_exposure_brackets": {
+      "<12": 14,
+      "12-15": 5,
+      "18": 3,
+      "16-17": 1,
+      ">18": 1
+    },
+    "zh_pct_under_12_first_exposure": 58.3,
+    "zh_pct_under_18_first_exposure": 83.3,
+    "zh_pct_le_18_first_exposure": 95.8,
+    "zh_first_exposure_stats": {
+      "n_numeric": 22,
+      "mean": 9.8,
+      "sd": 6.29,
+      "median": 8.5,
+      "iqr": [
+        4.5,
+        14.0
+      ],
+      "min": 1.5,
+      "max": 22.0
+    },
+    "zh_autonomous_drinking_stats": {
+      "n_numeric": 21,
+      "mean": 13.05,
+      "sd": 4.73,
+      "median": 13.5,
+      "iqr": [
+        9.5,
+        16.0
+      ],
+      "min": 4.5,
+      "max": 22.0
+    },
+    "zh_two_stage_ids": [
+      "ZH_0590",
+      "ZH_0596",
+      "ZH_0600",
+      "ZH_0604",
+      "ZH_0612",
+      "ZH_0613"
+    ],
+    "en_thread_title": "How old were you when you first started drinking?",
+    "en_total_docs": 58,
+    "en_self_reports": 43,
+    "en_first_exposure_brackets": {
+      "12-15": 19,
+      "<12": 9,
+      "unquantified_minor": 1,
+      "18-20": 6,
+      ">=21": 5,
+      "16-17": 3
+    },
+    "en_pct_under_12": 20.9,
+    "en_pct_le_15": 67.4,
+    "en_pct_under_18": 74.4,
+    "en_pct_under_21": 88.4,
+    "en_first_exposure_stats": {
+      "n_numeric": 42,
+      "mean": 14.49,
+      "sd": 4.49,
+      "median": 14.5,
+      "iqr": [
+        12.0,
+        17.75
+      ],
+      "min": 5.0,
+      "max": 25.0
+    }
+  },
+  "en_expansion_addendum": {
+    "en_addendum_range": "EN_1697..EN_3989",
+    "en_addendum_total_docs": 2293,
+    "en_addendum_by_platform": {
+      "Reddit (r/AskReddit)": 187,
+      "Reddit (r/Parenting)": 70,
+      "Reddit (r/stopdrinking)": 829,
+      "Reddit (r/teenagers)": 1207
+    },
+    "en_addendum_by_cluster": {
+      "Q1": 326,
+      "Q2": 401,
+      "Q3": 336,
+      "Q4": 353,
+      "Q5": 309,
+      "Q6": 272,
+      "Q7": 296
+    },
+    "en_addendum_curated_17_target_threads_total_docs": 350,
+    "en_addendum_daily_checkin_pledge_docs": 631,
+    "target_thread_counts": {
+      "A_hard_seltzer_and_sparkling_substitution": {
+        "subtotal_docs": 76,
+        "hard_seltzer_in_now_n": 11,
+        "truly_unruly_8pct_alternatives_n": 11,
+        "fruity_sparkling_seltzer_water_n": 8,
+        "teens_these_days_boundary_reversal_n": 46,
+        "addendum_hard_seltzer_or_8pct_mentions_docs": 23,
+        "addendum_na_seltzer_mocktail_sub_docs": 38,
+        "full_en_3989_na_beverage_sub_docs": 63
+      },
+      "B_binge_regret_and_mental_health_self_medication": {
+        "subtotal_docs": 122,
+        "college_binge_impact_regret_n": 25,
+        "alcohol_cause_of_mental_health_issues_n": 71,
+        "preexisting_mental_health_coping_n": 26,
+        "addendum_mental_health_adhd_selfmed_docs": 210
+      },
+      "C_western_teen_sober_minority_and_normalization": {
+        "subtotal_docs": 72,
+        "never_went_to_single_party_n": 44,
+        "refuse_to_go_to_parties_rant_n": 17,
+        "why_is_drinking_normalized_n": 6,
+        "first_party_with_alcohol_age13_n": 5
+      },
+      "D_parental_normalization_and_boundary_mirror": {
+        "subtotal_docs": 80,
+        "do_your_parents_let_you_drink_n": 25,
+        "parents_think_cant_say_no_infantilised_n": 13,
+        "age17_parents_letting_me_drink_n": 13,
+        "cool_family_lets_me_drink_n": 12,
+        "adults_drinking_at_kids_events_n": 9,
+        "underage_drinking_with_parent_n": 8
+      }
+    }
+  },
+  "corpus_hygiene_audit": {
+    "en_low_relevance_large_threads": [
+      {
+        "platform": "Reddit (r/Parenting)",
+        "query_cluster": "Q5",
+        "title": "7yo Daughter is obese....what can we do?",
+        "n_docs": 82,
+        "alc_keyword_hits": 9,
+        "hit_rate_pct": 11.0
+      },
+      {
+        "platform": "Reddit (r/Parenting)",
+        "query_cluster": "Q5",
+        "title": "I was called an almond mom",
+        "n_docs": 78,
+        "alc_keyword_hits": 13,
+        "hit_rate_pct": 16.7
+      },
+      {
+        "platform": "Reddit (r/AskReddit)",
+        "query_cluster": "Q3",
+        "title": "From foodstamps to Porn Cinemas. Foreign redditors, what can we teach the North Americans ",
+        "n_docs": 67,
+        "alc_keyword_hits": 13,
+        "hit_rate_pct": 19.4
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q7",
+        "title": "UPDATE I might still have to be homeschooled for 9th grade but likely not for 10th!",
+        "n_docs": 66,
+        "alc_keyword_hits": 1,
+        "hit_rate_pct": 1.5
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q7",
+        "title": "Hello, r/Teenagers. Teacher here. I wanted to give you an honest accounting of which annoy",
+        "n_docs": 48,
+        "alc_keyword_hits": 3,
+        "hit_rate_pct": 6.2
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q4",
+        "title": "Soon, I will be turning 20. In my teenage years, I faced it all: drug addiction, heartbrea",
+        "n_docs": 48,
+        "alc_keyword_hits": 5,
+        "hit_rate_pct": 10.4
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q7",
+        "title": "I became a legal adult when I 16 years old. If you or someone you know lives in an abusive",
+        "n_docs": 47,
+        "alc_keyword_hits": 2,
+        "hit_rate_pct": 4.3
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q4",
+        "title": "I'm by no means a teenager, I'm married with kids and lurk mostly on this sub because you ",
+        "n_docs": 39,
+        "alc_keyword_hits": 3,
+        "hit_rate_pct": 7.7
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q7",
+        "title": "I am in my last hour as a teenager. I wanted to pour my heart out to you all and give some",
+        "n_docs": 24,
+        "alc_keyword_hits": 1,
+        "hit_rate_pct": 4.2
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q7",
+        "title": "STOP SEXUALIZING TEENAGE GIRLS",
+        "n_docs": 22,
+        "alc_keyword_hits": 3,
+        "hit_rate_pct": 13.6
+      }
+    ],
+    "en_low_relevance_docs_total": 521,
+    "en_low_relevance_share_of_en_pct": 30.7,
+    "en_addendum_low_relevance_large_threads_count": 27,
+    "en_addendum_low_relevance_docs_total": 1023,
+    "en_addendum_low_relevance_share_of_addendum_pct": 44.6,
+    "en_full_3989_low_relevance_large_threads_count": 37,
+    "en_full_3989_low_relevance_docs_total": 1544,
+    "en_full_3989_low_relevance_share_of_en_pct": 38.7,
+    "en_addendum_low_relevance_top10_threads": [
+      {
+        "platform": "Reddit (r/Parenting)",
+        "query_cluster": "Q4",
+        "title": "Daughter (15f) very embarrassed because her teacher refused to let her go to the toilet",
+        "n_docs": 69,
+        "alc_keyword_hits": 2,
+        "hit_rate_pct": 2.9
+      },
+      {
+        "platform": "Reddit (r/AskReddit)",
+        "query_cluster": "Q2",
+        "title": "I'm about to be homeless. What do I need to know? What is some good advice? Please help. (",
+        "n_docs": 66,
+        "alc_keyword_hits": 8,
+        "hit_rate_pct": 12.1
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q2",
+        "title": "Dad destroyed my 2000$ PC",
+        "n_docs": 63,
+        "alc_keyword_hits": 0,
+        "hit_rate_pct": 0.0
+      },
+      {
+        "platform": "Reddit (r/AskReddit)",
+        "query_cluster": "Q2",
+        "title": "Reddit, My dad wants one of my kidneys and I don't know what to do..",
+        "n_docs": 61,
+        "alc_keyword_hits": 5,
+        "hit_rate_pct": 8.2
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q3",
+        "title": "Debunking transphobic and ignorant misinformation on this god-forsaken subreddit.",
+        "n_docs": 58,
+        "alc_keyword_hits": 1,
+        "hit_rate_pct": 1.7
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q1",
+        "title": "a person in my grade killed themselves today",
+        "n_docs": 53,
+        "alc_keyword_hits": 0,
+        "hit_rate_pct": 0.0
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q1",
+        "title": "My non- American ass waiting to hear all the stories about drugs and guns 🍿🤏👁️👄👁️",
+        "n_docs": 48,
+        "alc_keyword_hits": 3,
+        "hit_rate_pct": 6.2
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q3",
+        "title": "i hate my country.",
+        "n_docs": 46,
+        "alc_keyword_hits": 1,
+        "hit_rate_pct": 2.2
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q1",
+        "title": "So... Trump's brother just died, and I just have to say something :|",
+        "n_docs": 42,
+        "alc_keyword_hits": 2,
+        "hit_rate_pct": 4.8
+      },
+      {
+        "platform": "Reddit (r/teenagers)",
+        "query_cluster": "Q3",
+        "title": "Let teens express themselves ffs",
+        "n_docs": 41,
+        "alc_keyword_hits": 2,
+        "hit_rate_pct": 4.9
+      }
+    ],
+    "zh_skincare_zao_c_wan_a_false_positive": [
+      "ZH_0534"
+    ],
+    "zh_q5_search_cards_total": 107,
+    "zh_q5_molizun_or_21pct_astroturf_cards": 16,
+    "zh_q5_molizun_or_21pct_ids": [
+      "ZH_1271",
+      "ZH_1294",
+      "ZH_1297",
+      "ZH_1308",
+      "ZH_1309",
+      "ZH_1317",
+      "ZH_1323",
+      "ZH_1325",
+      "ZH_1327",
+      "ZH_1329",
+      "ZH_1343",
+      "ZH_1350",
+      "ZH_1352",
+      "ZH_1353",
+      "ZH_1365",
+      "ZH_1374"
+    ],
+    "zh_q5_boilerplate_copy_paste_cards": 10,
+    "zh_q5_boilerplate_ids": [
+      "ZH_1271",
+      "ZH_1318",
+      "ZH_1329",
+      "ZH_1337",
+      "ZH_1353",
+      "ZH_1359",
+      "ZH_1364",
+      "ZH_1366",
+      "ZH_1368",
+      "ZH_1373"
+    ],
+    "zh_q7_minor_safety_embedded_alcohol_ads": [
+      "ZH_0682",
+      "ZH_0691",
+      "ZH_0769"
+    ]
+  },
+  "evidence_bank_validation": {
+    "status": "PASS",
+    "insights_count": 10,
+    "core_verified_quotes_checked": 75,
+    "addendum_themes_count": 3,
+    "addendum_verified_quotes_checked": 12,
+    "verified_quotes_checked": 87,
+    "errors": []
+  }
+}

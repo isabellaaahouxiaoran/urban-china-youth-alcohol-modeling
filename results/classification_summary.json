@@ -1,0 +1,3051 @@
+{
+  "prisma_funnel": {
+    "stage0_raw_collected": {
+      "zh": 1743,
+      "en": 4012,
+      "total": 5755
+    },
+    "stage1_dedup_and_bot_drops": {
+      "zh_dropped": 76,
+      "en_dropped": 23,
+      "total_dropped": 99,
+      "breakdown": {
+        "zh_non_text_or_image_only": 2,
+        "zh_duplicate_canonical_url": 64,
+        "zh2_substring_of_zh1_fulltext": 7,
+        "zh_duplicate_exact_text": 3,
+        "en_duplicate_exact_text": 20,
+        "en_bot_or_automod": 3
+      }
+    },
+    "stage1_merged_deduped": {
+      "zh": 1667,
+      "en": 3989,
+      "total": 5656
+    },
+    "stage2_screening_breakdown": {
+      "zh": {
+        "clinical_edu_popsci": 55,
+        "commercial_soft_ad": 96,
+        "off_topic_noise": 146,
+        "organic_alcohol_discourse": 1370
+      },
+      "en": {
+        "clinical_edu_popsci": 1,
+        "off_topic_noise": 1736,
+        "organic_alcohol_discourse": 2252
+      },
+      "total": {
+        "clinical_edu_popsci": 56,
+        "commercial_soft_ad": 96,
+        "off_topic_noise": 1882,
+        "organic_alcohol_discourse": 3622
+      }
+    },
+    "stage2_excluded_off_topic_noise": {
+      "zh": 146,
+      "en": 1736,
+      "total": 1882,
+      "off_topic_reasons": {
+        "en_mixed_thread_no_substantive_alcohol": 264,
+        "en_off_topic_thread": 1465,
+        "en_redacted_or_deleted": 1,
+        "en_subthread_non_alcohol_tangent": 6,
+        "zh_literary_poem_noise": 1,
+        "zh_no_alcohol_in_title_or_text": 8,
+        "zh_non_alcohol_brainfog_metaphor": 1,
+        "zh_puzzle_product_noise": 1,
+        "zh_search_card_Q1_no_alcohol_context": 6,
+        "zh_search_card_Q1_smoking_only": 3,
+        "zh_search_card_Q2_no_alcohol_context": 28,
+        "zh_search_card_Q2_smoking_only": 1,
+        "zh_search_card_Q4_no_alcohol_context": 17,
+        "zh_search_card_Q6_no_alcohol_context": 73,
+        "zh_search_card_Q6_smoking_only": 1,
+        "zh_search_card_Q7_no_alcohol_context": 2,
+        "zh_skincare_zaocwana": 1,
+        "zh_smoking_only_no_alcohol": 3
+      },
+      "en_off_topic_by_thread": {
+        "7yo Daughter is obese....what can we do?": 82,
+        "I was called an almond mom": 78,
+        "Daughter (15f) very embarrassed because her teacher refused to let her go to the toilet": 69,
+        "UPDATE I might still have to be homeschooled for 9th grade but likely not for 10th!": 66,
+        "I'm about to be homeless. What do I need to know? What is some good advice? Please help. (I am not asking for your money, I need genuine advice)": 66,
+        "From foodstamps to Porn Cinemas. Foreign redditors, what can we teach the North Americans about our childhoods? I'll start...": 65,
+        "Dad destroyed my 2000$ PC": 63,
+        "Debunking transphobic and ignorant misinformation on this god-forsaken subreddit.": 58,
+        "Reddit, My dad wants one of my kidneys and I don't know what to do..": 55,
+        "a person in my grade killed themselves today": 53,
+        "Hello, r/Teenagers. Teacher here. I wanted to give you an honest accounting of which annoying parts of remote learning (turning on mics, cameras, dress code, etc.) are real and which ones are bullshit.": 48,
+        "My non- American ass waiting to hear all the stories about drugs and guns 🍿🤏👁️👄👁️": 48,
+        "As a 22 year old former teenager, please, please, please stay away from Weed/Pot": 48,
+        "I became a legal adult when I 16 years old. If you or someone you know lives in an abusive household, this is your ticket out. This is a detailed guide to emancipation, and my story. You don’t have to wait until you’re 18 to stop living a shitty life.": 47,
+        "i hate my country.": 46,
+        "Soon, I will be turning 20. In my teenage years, I faced it all: drug addiction, heartbreak, depression, pregnancy, and more. Here's my advice to you.": 44,
+        "So... Trump's brother just died, and I just have to say something :|": 42,
+        "Let teens express themselves ffs": 41,
+        "I'm by no means a teenager, I'm married with kids and lurk mostly on this sub because you kids are inspiring in a lot of cases. But I just wanted to stop by to remind you all of some things that I wish someone had told me growing up--": 39,
+        "Girls like boys who are... (Guide for boys)": 38,
+        "How do I bypass these rules from my strict mom": 37,
+        "I found out that my 10 year old brother is homophobic today!!!": 36,
+        "19F please don’t end up like me.": 33,
+        "My “stepmom” just gave me this": 31,
+        "I'm a substitute teacher and I'm here to answer your questions about teachers, education, school, or whatever! AMA!": 31,
+        "Do yall got any scars and how'd you get them": 30,
+        "I'm an adult who works with youth and I would like some input.": 30,
+        "GUYS I PULLED HER": 28,
+        "The amount of racism to Asian people has to stop.": 28,
+        "Hi from Ukraine": 27,
+        "I hate my family, being at home": 26,
+        "(PLEASE READ) Being a furry isn't bad.": 26,
+        "I am in my last hour as a teenager. I wanted to pour my heart out to you all and give some advice that I have learned. I hope this helps you": 24,
+        "Adults, why would you recommend teenagers to avoid partying?": 23,
+        "STOP SEXUALIZING TEENAGE GIRLS": 22,
+        "Well r/teenagers, it’s been a fun ride. After today I will officially be 20 years old. To celebrate the milestone, here’s 20 bits of advice I wish I had when I had just become a teenager (turning 13)": 22,
+        "I'm a prior-service enlisted Military Intelligence Systems Maintainer/Integrator, and /r/Army mod. Ask me anything about being enlisted, service in the U.S. Army, or anything else!": 20,
+        "TEEN 2.0 BOOK ON YOUTH RIGHTS.": 18,
+        "I turned 20 this weekend. This will be my last post on this subreddit. It is all of the useful advice I wish I was told when I became a teenager. So long!": 18,
+        "Let’s start strong ❤️": 15,
+        "Humanity is so fucked up..": 11,
+        "I've become a god at my school.": 11,
+        "List of the shit we've been through (so far) in 2020": 10,
+        "What to do if parents never let you go to parties even after 16?": 9,
+        "I will be turning 20 in an hour. Farewell r/teenagers": 8,
+        "The people who didnt party in highschool, what did you do instead?": 8,
+        "Transphobic unemployed Karen is back at my school": 6,
+        "High School Peer Pressure": 6,
+        "[Advice] How do I resist peer pressure?": 6,
+        "How I lost my virginity to a trap": 4,
+        "What did you do because of peer pressure?": 3,
+        "How is it possible to quit alcohol with the social pressure of parties at university?": 2,
+        "How do you respond to peer pressure coming from large social groups?": 2,
+        "To all teens here who drink underage": 2,
+        "Underage drinking is cool but...": 2,
+        "bartending is hard work": 2,
+        "i am once again asking for methods to get alcohol underage 🙏": 1,
+        "One of the most stressful things to do as a teenager is sneaking downstairs in the middle of the night for a drink or a snack. Wish me luck!": 1,
+        "I have Officially been sober for 1 whole year!": 1,
+        "Y'all remember that game in school where every one has to say a word in order to create a story? Lets do that": 1,
+        "How to get a girlfriend: Advice from a girl.": 1,
+        "Responding to hate on the internet (my story)": 1,
+        "My parents don’t let me drink coffee at home": 1,
+        "What happened at family dinner that you will never forget?": 1,
+        "[Mod] Coronavirus Megathread": 1,
+        "Teenagers having sex needs to stop. Like now.": 1,
+        "Advice for teens from a young adult": 1,
+        "For the teens with jobs who only have adult co workers, do you socialize with them?": 1,
+        "31 pieces of advice that I have learned during my time as a teenager (19 now).": 1,
+        "Welp, I'm officially 20 years old as of today, thus, I am leaving this subreddit. Here are a few tips.": 1,
+        "I'm 25. Please don't make my mistakes.": 1,
+        "Hey kids, here's some financial advice from a 30 Y.O": 1,
+        "Info for both boys and girls...": 1,
+        "Question to drinking/party teens": 1,
+        "fuck all of you who pretend to care about mental health": 1,
+        "OH MY GOD I JUST REALIZED SOMETHING IM REALLY EXCITED ABOUT": 1,
+        "My family members have low IQ (trying not to be rude) and I am having trouble dealing with it, anybody else in my shoes?": 1,
+        "If you could choose the next evolutionary step for Humans, what would it be?": 1,
+        "Having anxiety about husband spanking our son": 1
+      }
+    },
+    "stage2_quarantined_commercial_soft_ad": {
+      "zh": 96,
+      "en": 0,
+      "total": 96
+    },
+    "stage2_retained_relevant_all": {
+      "zh": 1425,
+      "en": 2253,
+      "total": 3678,
+      "retention_pct_of_stage1": {
+        "zh": 85.48,
+        "en": 56.48,
+        "total": 65.03
+      }
+    },
+    "stage2_retained_clean_organic": {
+      "zh": 1370,
+      "en": 2252,
+      "total": 3622,
+      "retention_pct_of_stage1": {
+        "zh": 82.18,
+        "en": 56.46,
+        "total": 64.04
+      }
+    },
+    "stage2_separated_clinical_edu_popsci": {
+      "zh": 55,
+      "en": 1,
+      "total": 56
+    }
+  },
+  "crosstabs": {
+    "content_type_x_language_x_platform_x_query_cluster": {
+      "en": {
+        "Reddit (r/AskReddit)": {
+          "Q1": {
+            "organic_alcohol_discourse": 68
+          },
+          "Q2": {
+            "off_topic_noise": 123,
+            "organic_alcohol_discourse": 6
+          },
+          "Q3": {
+            "off_topic_noise": 65,
+            "organic_alcohol_discourse": 44
+          },
+          "Q4": {
+            "off_topic_noise": 47,
+            "organic_alcohol_discourse": 86
+          }
+        },
+        "Reddit (r/Parenting)": {
+          "Q3": {
+            "organic_alcohol_discourse": 98
+          },
+          "Q4": {
+            "off_topic_noise": 70,
+            "organic_alcohol_discourse": 26
+          },
+          "Q5": {
+            "off_topic_noise": 160
+          }
+        },
+        "Reddit (r/stopdrinking)": {
+          "Q1": {
+            "organic_alcohol_discourse": 131
+          },
+          "Q2": {
+            "organic_alcohol_discourse": 188
+          },
+          "Q5": {
+            "organic_alcohol_discourse": 366
+          },
+          "Q6": {
+            "organic_alcohol_discourse": 556
+          },
+          "Q7": {
+            "organic_alcohol_discourse": 248
+          }
+        },
+        "Reddit (r/teenagers)": {
+          "Q1": {
+            "off_topic_noise": 323,
+            "organic_alcohol_discourse": 40
+          },
+          "Q2": {
+            "off_topic_noise": 158,
+            "organic_alcohol_discourse": 155
+          },
+          "Q3": {
+            "off_topic_noise": 313,
+            "organic_alcohol_discourse": 23
+          },
+          "Q4": {
+            "off_topic_noise": 216,
+            "organic_alcohol_discourse": 119
+          },
+          "Q5": {
+            "off_topic_noise": 4,
+            "organic_alcohol_discourse": 56
+          },
+          "Q7": {
+            "clinical_edu_popsci": 1,
+            "off_topic_noise": 257,
+            "organic_alcohol_discourse": 42
+          }
+        }
+      },
+      "zh": {
+        "Xiaohongshu": {
+          "Q1": {
+            "clinical_edu_popsci": 6,
+            "off_topic_noise": 2,
+            "organic_alcohol_discourse": 2
+          },
+          "Q2": {
+            "off_topic_noise": 1,
+            "organic_alcohol_discourse": 13
+          },
+          "Q3": {
+            "off_topic_noise": 2,
+            "organic_alcohol_discourse": 25
+          },
+          "Q4": {
+            "commercial_soft_ad": 1,
+            "off_topic_noise": 1,
+            "organic_alcohol_discourse": 3
+          },
+          "Q5": {
+            "commercial_soft_ad": 10,
+            "organic_alcohol_discourse": 50
+          },
+          "Q6": {
+            "clinical_edu_popsci": 8,
+            "commercial_soft_ad": 5,
+            "off_topic_noise": 7,
+            "organic_alcohol_discourse": 52
+          },
+          "Q7": {
+            "clinical_edu_popsci": 12,
+            "off_topic_noise": 1
+          }
+        },
+        "Zhihu": {
+          "Q1": {
+            "clinical_edu_popsci": 4,
+            "off_topic_noise": 9,
+            "organic_alcohol_discourse": 196
+          },
+          "Q2": {
+            "clinical_edu_popsci": 3,
+            "commercial_soft_ad": 9,
+            "off_topic_noise": 30,
+            "organic_alcohol_discourse": 202
+          },
+          "Q3": {
+            "commercial_soft_ad": 1,
+            "organic_alcohol_discourse": 173
+          },
+          "Q4": {
+            "off_topic_noise": 17,
+            "organic_alcohol_discourse": 213
+          },
+          "Q5": {
+            "clinical_edu_popsci": 1,
+            "commercial_soft_ad": 68,
+            "organic_alcohol_discourse": 111
+          },
+          "Q6": {
+            "clinical_edu_popsci": 3,
+            "commercial_soft_ad": 1,
+            "off_topic_noise": 74,
+            "organic_alcohol_discourse": 93
+          },
+          "Q7": {
+            "clinical_edu_popsci": 18,
+            "commercial_soft_ad": 1,
+            "off_topic_noise": 2,
+            "organic_alcohol_discourse": 237
+          }
+        }
+      }
+    },
+    "primary_theme_x_language_x_platform_relevant_all": {
+      "en": {
+        "Reddit (r/AskReddit)": {
+          "T01_Family_Festival_Initiation": 11,
+          "T03_Peer_Party_KTV_Conformity": 93,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 1,
+          "T05_Academic_Cognitive_SelfMedication": 3,
+          "T07_Early_Onset_Dependence_Trajectory": 12,
+          "T08_Acute_Harm_Safety_Consequences": 7,
+          "T09_Chronic_Neuro_Health_Risk": 7,
+          "T10_Law_Enforcement_Policy_Gap": 65,
+          "T11_Mocktail_Sober_Substitution": 4,
+          "T12_Rebellion_Identity_Coolness": 1
+        },
+        "Reddit (r/Parenting)": {
+          "T01_Family_Festival_Initiation": 92,
+          "T03_Peer_Party_KTV_Conformity": 14,
+          "T06_Emotional_Escapism_Coping": 1,
+          "T07_Early_Onset_Dependence_Trajectory": 5,
+          "T08_Acute_Harm_Safety_Consequences": 5,
+          "T10_Law_Enforcement_Policy_Gap": 7
+        },
+        "Reddit (r/stopdrinking)": {
+          "T01_Family_Festival_Initiation": 250,
+          "T03_Peer_Party_KTV_Conformity": 1,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 14,
+          "T05_Academic_Cognitive_SelfMedication": 5,
+          "T06_Emotional_Escapism_Coping": 100,
+          "T07_Early_Onset_Dependence_Trajectory": 1017,
+          "T08_Acute_Harm_Safety_Consequences": 33,
+          "T09_Chronic_Neuro_Health_Risk": 3,
+          "T10_Law_Enforcement_Policy_Gap": 5,
+          "T11_Mocktail_Sober_Substitution": 60,
+          "T12_Rebellion_Identity_Coolness": 1
+        },
+        "Reddit (r/teenagers)": {
+          "T01_Family_Festival_Initiation": 132,
+          "T03_Peer_Party_KTV_Conformity": 104,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 2,
+          "T06_Emotional_Escapism_Coping": 7,
+          "T07_Early_Onset_Dependence_Trajectory": 55,
+          "T08_Acute_Harm_Safety_Consequences": 17,
+          "T09_Chronic_Neuro_Health_Risk": 14,
+          "T10_Law_Enforcement_Policy_Gap": 87,
+          "T11_Mocktail_Sober_Substitution": 1,
+          "T12_Rebellion_Identity_Coolness": 17
+        }
+      },
+      "zh": {
+        "Xiaohongshu": {
+          "T01_Family_Festival_Initiation": 4,
+          "T02_Anti_Jiuzhuo_Obedience_Rejection": 37,
+          "T03_Peer_Party_KTV_Conformity": 3,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 72,
+          "T05_Academic_Cognitive_SelfMedication": 9,
+          "T06_Emotional_Escapism_Coping": 19,
+          "T07_Early_Onset_Dependence_Trajectory": 6,
+          "T08_Acute_Harm_Safety_Consequences": 3,
+          "T09_Chronic_Neuro_Health_Risk": 17,
+          "T10_Law_Enforcement_Policy_Gap": 1
+        },
+        "Zhihu": {
+          "T01_Family_Festival_Initiation": 168,
+          "T02_Anti_Jiuzhuo_Obedience_Rejection": 294,
+          "T03_Peer_Party_KTV_Conformity": 125,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 110,
+          "T05_Academic_Cognitive_SelfMedication": 63,
+          "T06_Emotional_Escapism_Coping": 72,
+          "T07_Early_Onset_Dependence_Trajectory": 64,
+          "T08_Acute_Harm_Safety_Consequences": 81,
+          "T09_Chronic_Neuro_Health_Risk": 150,
+          "T10_Law_Enforcement_Policy_Gap": 83,
+          "T11_Mocktail_Sober_Substitution": 4,
+          "T12_Rebellion_Identity_Coolness": 40
+        }
+      }
+    },
+    "primary_theme_x_language_x_platform_clean_organic": {
+      "en": {
+        "Reddit (r/AskReddit)": {
+          "T01_Family_Festival_Initiation": 11,
+          "T03_Peer_Party_KTV_Conformity": 93,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 1,
+          "T05_Academic_Cognitive_SelfMedication": 3,
+          "T07_Early_Onset_Dependence_Trajectory": 12,
+          "T08_Acute_Harm_Safety_Consequences": 7,
+          "T09_Chronic_Neuro_Health_Risk": 7,
+          "T10_Law_Enforcement_Policy_Gap": 65,
+          "T11_Mocktail_Sober_Substitution": 4,
+          "T12_Rebellion_Identity_Coolness": 1
+        },
+        "Reddit (r/Parenting)": {
+          "T01_Family_Festival_Initiation": 92,
+          "T03_Peer_Party_KTV_Conformity": 14,
+          "T06_Emotional_Escapism_Coping": 1,
+          "T07_Early_Onset_Dependence_Trajectory": 5,
+          "T08_Acute_Harm_Safety_Consequences": 5,
+          "T10_Law_Enforcement_Policy_Gap": 7
+        },
+        "Reddit (r/stopdrinking)": {
+          "T01_Family_Festival_Initiation": 250,
+          "T03_Peer_Party_KTV_Conformity": 1,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 14,
+          "T05_Academic_Cognitive_SelfMedication": 5,
+          "T06_Emotional_Escapism_Coping": 100,
+          "T07_Early_Onset_Dependence_Trajectory": 1017,
+          "T08_Acute_Harm_Safety_Consequences": 33,
+          "T09_Chronic_Neuro_Health_Risk": 3,
+          "T10_Law_Enforcement_Policy_Gap": 5,
+          "T11_Mocktail_Sober_Substitution": 60,
+          "T12_Rebellion_Identity_Coolness": 1
+        },
+        "Reddit (r/teenagers)": {
+          "T01_Family_Festival_Initiation": 132,
+          "T03_Peer_Party_KTV_Conformity": 104,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 2,
+          "T06_Emotional_Escapism_Coping": 7,
+          "T07_Early_Onset_Dependence_Trajectory": 55,
+          "T08_Acute_Harm_Safety_Consequences": 17,
+          "T09_Chronic_Neuro_Health_Risk": 13,
+          "T10_Law_Enforcement_Policy_Gap": 87,
+          "T11_Mocktail_Sober_Substitution": 1,
+          "T12_Rebellion_Identity_Coolness": 17
+        }
+      },
+      "zh": {
+        "Xiaohongshu": {
+          "T01_Family_Festival_Initiation": 4,
+          "T02_Anti_Jiuzhuo_Obedience_Rejection": 37,
+          "T03_Peer_Party_KTV_Conformity": 3,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 72,
+          "T05_Academic_Cognitive_SelfMedication": 7,
+          "T06_Emotional_Escapism_Coping": 14,
+          "T07_Early_Onset_Dependence_Trajectory": 4,
+          "T08_Acute_Harm_Safety_Consequences": 2,
+          "T09_Chronic_Neuro_Health_Risk": 2
+        },
+        "Zhihu": {
+          "T01_Family_Festival_Initiation": 167,
+          "T02_Anti_Jiuzhuo_Obedience_Rejection": 294,
+          "T03_Peer_Party_KTV_Conformity": 124,
+          "T04_LowABV_Sweet_Tipsy_Lifestyle": 110,
+          "T05_Academic_Cognitive_SelfMedication": 63,
+          "T06_Emotional_Escapism_Coping": 70,
+          "T07_Early_Onset_Dependence_Trajectory": 63,
+          "T08_Acute_Harm_Safety_Consequences": 80,
+          "T09_Chronic_Neuro_Health_Risk": 131,
+          "T10_Law_Enforcement_Policy_Gap": 79,
+          "T11_Mocktail_Sober_Substitution": 4,
+          "T12_Rebellion_Identity_Coolness": 40
+        }
+      }
+    },
+    "stance_x_language_x_primary_theme_clean_organic": {
+      "en": {
+        "T01_Family_Festival_Initiation": {
+          "ambivalent_pragmatic": 58,
+          "critical_anti_coercion": 25,
+          "harm_warning_recovery": 262,
+          "neutral_informational": 129,
+          "normalizing_pro": 11
+        },
+        "T03_Peer_Party_KTV_Conformity": {
+          "ambivalent_pragmatic": 56,
+          "critical_anti_coercion": 33,
+          "harm_warning_recovery": 25,
+          "neutral_informational": 64,
+          "normalizing_pro": 34
+        },
+        "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+          "harm_warning_recovery": 15,
+          "neutral_informational": 2
+        },
+        "T05_Academic_Cognitive_SelfMedication": {
+          "harm_warning_recovery": 5,
+          "neutral_informational": 2,
+          "normalizing_pro": 1
+        },
+        "T06_Emotional_Escapism_Coping": {
+          "ambivalent_pragmatic": 2,
+          "harm_warning_recovery": 101,
+          "neutral_informational": 5
+        },
+        "T07_Early_Onset_Dependence_Trajectory": {
+          "ambivalent_pragmatic": 9,
+          "critical_anti_coercion": 5,
+          "harm_warning_recovery": 1050,
+          "neutral_informational": 17,
+          "normalizing_pro": 8
+        },
+        "T08_Acute_Harm_Safety_Consequences": {
+          "ambivalent_pragmatic": 18,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 38,
+          "neutral_informational": 4,
+          "normalizing_pro": 1
+        },
+        "T09_Chronic_Neuro_Health_Risk": {
+          "ambivalent_pragmatic": 5,
+          "critical_anti_coercion": 2,
+          "harm_warning_recovery": 15,
+          "neutral_informational": 1
+        },
+        "T10_Law_Enforcement_Policy_Gap": {
+          "ambivalent_pragmatic": 39,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 53,
+          "neutral_informational": 52,
+          "normalizing_pro": 19
+        },
+        "T11_Mocktail_Sober_Substitution": {
+          "ambivalent_pragmatic": 4,
+          "harm_warning_recovery": 60,
+          "neutral_informational": 1
+        },
+        "T12_Rebellion_Identity_Coolness": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 6,
+          "neutral_informational": 9,
+          "normalizing_pro": 1
+        }
+      },
+      "zh": {
+        "T01_Family_Festival_Initiation": {
+          "ambivalent_pragmatic": 23,
+          "critical_anti_coercion": 18,
+          "harm_warning_recovery": 20,
+          "neutral_informational": 85,
+          "normalizing_pro": 25
+        },
+        "T02_Anti_Jiuzhuo_Obedience_Rejection": {
+          "ambivalent_pragmatic": 65,
+          "critical_anti_coercion": 132,
+          "harm_warning_recovery": 17,
+          "neutral_informational": 105,
+          "normalizing_pro": 12
+        },
+        "T03_Peer_Party_KTV_Conformity": {
+          "ambivalent_pragmatic": 20,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 8,
+          "neutral_informational": 90,
+          "normalizing_pro": 8
+        },
+        "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+          "ambivalent_pragmatic": 21,
+          "harm_warning_recovery": 10,
+          "neutral_informational": 27,
+          "normalizing_pro": 124
+        },
+        "T05_Academic_Cognitive_SelfMedication": {
+          "ambivalent_pragmatic": 12,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 3,
+          "neutral_informational": 51,
+          "normalizing_pro": 3
+        },
+        "T06_Emotional_Escapism_Coping": {
+          "ambivalent_pragmatic": 16,
+          "harm_warning_recovery": 16,
+          "neutral_informational": 35,
+          "normalizing_pro": 17
+        },
+        "T07_Early_Onset_Dependence_Trajectory": {
+          "ambivalent_pragmatic": 11,
+          "harm_warning_recovery": 21,
+          "neutral_informational": 31,
+          "normalizing_pro": 4
+        },
+        "T08_Acute_Harm_Safety_Consequences": {
+          "ambivalent_pragmatic": 37,
+          "harm_warning_recovery": 19,
+          "neutral_informational": 20,
+          "normalizing_pro": 6
+        },
+        "T09_Chronic_Neuro_Health_Risk": {
+          "ambivalent_pragmatic": 20,
+          "harm_warning_recovery": 98,
+          "neutral_informational": 10,
+          "normalizing_pro": 5
+        },
+        "T10_Law_Enforcement_Policy_Gap": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 29,
+          "neutral_informational": 43,
+          "normalizing_pro": 4
+        },
+        "T11_Mocktail_Sober_Substitution": {
+          "harm_warning_recovery": 3,
+          "neutral_informational": 1
+        },
+        "T12_Rebellion_Identity_Coolness": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 10,
+          "neutral_informational": 24,
+          "normalizing_pro": 3
+        }
+      }
+    },
+    "stance_x_language_x_primary_theme_relevant_all": {
+      "en": {
+        "T01_Family_Festival_Initiation": {
+          "ambivalent_pragmatic": 58,
+          "critical_anti_coercion": 25,
+          "harm_warning_recovery": 262,
+          "neutral_informational": 129,
+          "normalizing_pro": 11
+        },
+        "T03_Peer_Party_KTV_Conformity": {
+          "ambivalent_pragmatic": 56,
+          "critical_anti_coercion": 33,
+          "harm_warning_recovery": 25,
+          "neutral_informational": 64,
+          "normalizing_pro": 34
+        },
+        "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+          "harm_warning_recovery": 15,
+          "neutral_informational": 2
+        },
+        "T05_Academic_Cognitive_SelfMedication": {
+          "harm_warning_recovery": 5,
+          "neutral_informational": 2,
+          "normalizing_pro": 1
+        },
+        "T06_Emotional_Escapism_Coping": {
+          "ambivalent_pragmatic": 2,
+          "harm_warning_recovery": 101,
+          "neutral_informational": 5
+        },
+        "T07_Early_Onset_Dependence_Trajectory": {
+          "ambivalent_pragmatic": 9,
+          "critical_anti_coercion": 5,
+          "harm_warning_recovery": 1050,
+          "neutral_informational": 17,
+          "normalizing_pro": 8
+        },
+        "T08_Acute_Harm_Safety_Consequences": {
+          "ambivalent_pragmatic": 18,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 38,
+          "neutral_informational": 4,
+          "normalizing_pro": 1
+        },
+        "T09_Chronic_Neuro_Health_Risk": {
+          "ambivalent_pragmatic": 5,
+          "critical_anti_coercion": 2,
+          "harm_warning_recovery": 16,
+          "neutral_informational": 1
+        },
+        "T10_Law_Enforcement_Policy_Gap": {
+          "ambivalent_pragmatic": 39,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 53,
+          "neutral_informational": 52,
+          "normalizing_pro": 19
+        },
+        "T11_Mocktail_Sober_Substitution": {
+          "ambivalent_pragmatic": 4,
+          "harm_warning_recovery": 60,
+          "neutral_informational": 1
+        },
+        "T12_Rebellion_Identity_Coolness": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 6,
+          "neutral_informational": 9,
+          "normalizing_pro": 1
+        }
+      },
+      "zh": {
+        "T01_Family_Festival_Initiation": {
+          "ambivalent_pragmatic": 23,
+          "critical_anti_coercion": 18,
+          "harm_warning_recovery": 21,
+          "neutral_informational": 85,
+          "normalizing_pro": 25
+        },
+        "T02_Anti_Jiuzhuo_Obedience_Rejection": {
+          "ambivalent_pragmatic": 65,
+          "critical_anti_coercion": 132,
+          "harm_warning_recovery": 17,
+          "neutral_informational": 105,
+          "normalizing_pro": 12
+        },
+        "T03_Peer_Party_KTV_Conformity": {
+          "ambivalent_pragmatic": 20,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 9,
+          "neutral_informational": 90,
+          "normalizing_pro": 8
+        },
+        "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+          "ambivalent_pragmatic": 21,
+          "harm_warning_recovery": 10,
+          "neutral_informational": 27,
+          "normalizing_pro": 124
+        },
+        "T05_Academic_Cognitive_SelfMedication": {
+          "ambivalent_pragmatic": 12,
+          "critical_anti_coercion": 1,
+          "harm_warning_recovery": 5,
+          "neutral_informational": 51,
+          "normalizing_pro": 3
+        },
+        "T06_Emotional_Escapism_Coping": {
+          "ambivalent_pragmatic": 16,
+          "harm_warning_recovery": 20,
+          "neutral_informational": 38,
+          "normalizing_pro": 17
+        },
+        "T07_Early_Onset_Dependence_Trajectory": {
+          "ambivalent_pragmatic": 11,
+          "harm_warning_recovery": 24,
+          "neutral_informational": 31,
+          "normalizing_pro": 4
+        },
+        "T08_Acute_Harm_Safety_Consequences": {
+          "ambivalent_pragmatic": 37,
+          "harm_warning_recovery": 21,
+          "neutral_informational": 20,
+          "normalizing_pro": 6
+        },
+        "T09_Chronic_Neuro_Health_Risk": {
+          "ambivalent_pragmatic": 21,
+          "harm_warning_recovery": 131,
+          "neutral_informational": 10,
+          "normalizing_pro": 5
+        },
+        "T10_Law_Enforcement_Policy_Gap": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 34,
+          "neutral_informational": 43,
+          "normalizing_pro": 4
+        },
+        "T11_Mocktail_Sober_Substitution": {
+          "harm_warning_recovery": 3,
+          "neutral_informational": 1
+        },
+        "T12_Rebellion_Identity_Coolness": {
+          "ambivalent_pragmatic": 3,
+          "harm_warning_recovery": 10,
+          "neutral_informational": 24,
+          "normalizing_pro": 3
+        }
+      }
+    },
+    "risk_awareness_x_language_x_query_cluster_clean_organic": {
+      "en": {
+        "Q1": {
+          "acute_behavioral_only": 22,
+          "both_acute_and_chronic": 4,
+          "chronic_neuro_organ_only": 51,
+          "none": 162
+        },
+        "Q2": {
+          "acute_behavioral_only": 20,
+          "both_acute_and_chronic": 19,
+          "chronic_neuro_organ_only": 60,
+          "none": 250
+        },
+        "Q3": {
+          "acute_behavioral_only": 25,
+          "both_acute_and_chronic": 8,
+          "chronic_neuro_organ_only": 22,
+          "none": 110
+        },
+        "Q4": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 4,
+          "chronic_neuro_organ_only": 20,
+          "none": 180
+        },
+        "Q5": {
+          "acute_behavioral_only": 32,
+          "both_acute_and_chronic": 11,
+          "chronic_neuro_organ_only": 60,
+          "none": 319
+        },
+        "Q6": {
+          "acute_behavioral_only": 54,
+          "both_acute_and_chronic": 25,
+          "chronic_neuro_organ_only": 93,
+          "none": 384
+        },
+        "Q7": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 9,
+          "chronic_neuro_organ_only": 22,
+          "none": 232
+        }
+      },
+      "zh": {
+        "Q1": {
+          "acute_behavioral_only": 44,
+          "both_acute_and_chronic": 3,
+          "chronic_neuro_organ_only": 16,
+          "none": 135
+        },
+        "Q2": {
+          "acute_behavioral_only": 28,
+          "both_acute_and_chronic": 7,
+          "chronic_neuro_organ_only": 6,
+          "none": 174
+        },
+        "Q3": {
+          "acute_behavioral_only": 22,
+          "both_acute_and_chronic": 7,
+          "chronic_neuro_organ_only": 8,
+          "none": 161
+        },
+        "Q4": {
+          "acute_behavioral_only": 36,
+          "both_acute_and_chronic": 6,
+          "chronic_neuro_organ_only": 2,
+          "none": 172
+        },
+        "Q5": {
+          "acute_behavioral_only": 24,
+          "both_acute_and_chronic": 2,
+          "chronic_neuro_organ_only": 6,
+          "none": 129
+        },
+        "Q6": {
+          "acute_behavioral_only": 20,
+          "both_acute_and_chronic": 8,
+          "chronic_neuro_organ_only": 16,
+          "none": 101
+        },
+        "Q7": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 34,
+          "chronic_neuro_organ_only": 84,
+          "none": 92
+        }
+      }
+    },
+    "risk_awareness_x_language_x_query_cluster_relevant_all": {
+      "en": {
+        "Q1": {
+          "acute_behavioral_only": 22,
+          "both_acute_and_chronic": 4,
+          "chronic_neuro_organ_only": 51,
+          "none": 162
+        },
+        "Q2": {
+          "acute_behavioral_only": 20,
+          "both_acute_and_chronic": 19,
+          "chronic_neuro_organ_only": 60,
+          "none": 250
+        },
+        "Q3": {
+          "acute_behavioral_only": 25,
+          "both_acute_and_chronic": 8,
+          "chronic_neuro_organ_only": 22,
+          "none": 110
+        },
+        "Q4": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 4,
+          "chronic_neuro_organ_only": 20,
+          "none": 180
+        },
+        "Q5": {
+          "acute_behavioral_only": 32,
+          "both_acute_and_chronic": 11,
+          "chronic_neuro_organ_only": 60,
+          "none": 319
+        },
+        "Q6": {
+          "acute_behavioral_only": 54,
+          "both_acute_and_chronic": 25,
+          "chronic_neuro_organ_only": 93,
+          "none": 384
+        },
+        "Q7": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 9,
+          "chronic_neuro_organ_only": 23,
+          "none": 232
+        }
+      },
+      "zh": {
+        "Q1": {
+          "acute_behavioral_only": 45,
+          "both_acute_and_chronic": 8,
+          "chronic_neuro_organ_only": 20,
+          "none": 135
+        },
+        "Q2": {
+          "acute_behavioral_only": 28,
+          "both_acute_and_chronic": 8,
+          "chronic_neuro_organ_only": 8,
+          "none": 174
+        },
+        "Q3": {
+          "acute_behavioral_only": 22,
+          "both_acute_and_chronic": 7,
+          "chronic_neuro_organ_only": 8,
+          "none": 161
+        },
+        "Q4": {
+          "acute_behavioral_only": 36,
+          "both_acute_and_chronic": 6,
+          "chronic_neuro_organ_only": 2,
+          "none": 172
+        },
+        "Q5": {
+          "acute_behavioral_only": 24,
+          "both_acute_and_chronic": 3,
+          "chronic_neuro_organ_only": 6,
+          "none": 129
+        },
+        "Q6": {
+          "acute_behavioral_only": 21,
+          "both_acute_and_chronic": 11,
+          "chronic_neuro_organ_only": 22,
+          "none": 102
+        },
+        "Q7": {
+          "acute_behavioral_only": 27,
+          "both_acute_and_chronic": 48,
+          "chronic_neuro_organ_only": 98,
+          "none": 94
+        }
+      }
+    },
+    "age_focus_x_language_clean_organic": {
+      "en": {
+        "adolescent_direct": 374,
+        "college_young_adult": 117,
+        "general_adult_or_cultural": 1191,
+        "parental_intergenerational": 570
+      },
+      "zh": {
+        "adolescent_direct": 320,
+        "college_young_adult": 166,
+        "general_adult_or_cultural": 578,
+        "parental_intergenerational": 306
+      }
+    },
+    "age_focus_x_language_relevant_all": {
+      "en": {
+        "adolescent_direct": 375,
+        "college_young_adult": 117,
+        "general_adult_or_cultural": 1191,
+        "parental_intergenerational": 570
+      },
+      "zh": {
+        "adolescent_direct": 346,
+        "college_young_adult": 167,
+        "general_adult_or_cultural": 599,
+        "parental_intergenerational": 313
+      }
+    },
+    "age_focus_x_language_x_platform_relevant_all": {
+      "en": {
+        "Reddit (r/AskReddit)": {
+          "adolescent_direct": 83,
+          "college_young_adult": 59,
+          "general_adult_or_cultural": 34,
+          "parental_intergenerational": 28
+        },
+        "Reddit (r/Parenting)": {
+          "parental_intergenerational": 124
+        },
+        "Reddit (r/stopdrinking)": {
+          "adolescent_direct": 11,
+          "college_young_adult": 58,
+          "general_adult_or_cultural": 1157,
+          "parental_intergenerational": 263
+        },
+        "Reddit (r/teenagers)": {
+          "adolescent_direct": 281,
+          "parental_intergenerational": 155
+        }
+      },
+      "zh": {
+        "Xiaohongshu": {
+          "adolescent_direct": 13,
+          "college_young_adult": 34,
+          "general_adult_or_cultural": 106,
+          "parental_intergenerational": 18
+        },
+        "Zhihu": {
+          "adolescent_direct": 333,
+          "college_young_adult": 133,
+          "general_adult_or_cultural": 493,
+          "parental_intergenerational": 295
+        }
+      }
+    }
+  },
+  "commercial_ad_audit": {
+    "total_commercial_soft_ads": 96,
+    "infiltration_rates": {
+      "zh": {
+        "ad_count": 96,
+        "total": 1667,
+        "non_off_topic": 1521,
+        "pct_of_all": 5.76,
+        "pct_of_non_off_topic": 6.31,
+        "by_query_cluster": {
+          "Q1": {
+            "ad_count": 0,
+            "total": 219,
+            "non_off_topic": 208,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q2": {
+            "ad_count": 9,
+            "total": 258,
+            "non_off_topic": 227,
+            "pct_of_all": 3.49,
+            "pct_of_non_off_topic": 3.96
+          },
+          "Q3": {
+            "ad_count": 1,
+            "total": 201,
+            "non_off_topic": 199,
+            "pct_of_all": 0.5,
+            "pct_of_non_off_topic": 0.5
+          },
+          "Q4": {
+            "ad_count": 1,
+            "total": 235,
+            "non_off_topic": 217,
+            "pct_of_all": 0.43,
+            "pct_of_non_off_topic": 0.46
+          },
+          "Q5": {
+            "ad_count": 78,
+            "total": 240,
+            "non_off_topic": 240,
+            "pct_of_all": 32.5,
+            "pct_of_non_off_topic": 32.5
+          },
+          "Q6": {
+            "ad_count": 6,
+            "total": 243,
+            "non_off_topic": 162,
+            "pct_of_all": 2.47,
+            "pct_of_non_off_topic": 3.7
+          },
+          "Q7": {
+            "ad_count": 1,
+            "total": 271,
+            "non_off_topic": 268,
+            "pct_of_all": 0.37,
+            "pct_of_non_off_topic": 0.37
+          }
+        },
+        "by_platform": {
+          "Xiaohongshu": {
+            "ad_count": 16,
+            "total": 201,
+            "pct_of_all": 7.96,
+            "by_query_cluster": {
+              "Q1": {
+                "ad_count": 0,
+                "total": 10,
+                "pct_of_all": 0.0
+              },
+              "Q2": {
+                "ad_count": 0,
+                "total": 14,
+                "pct_of_all": 0.0
+              },
+              "Q3": {
+                "ad_count": 0,
+                "total": 27,
+                "pct_of_all": 0.0
+              },
+              "Q4": {
+                "ad_count": 1,
+                "total": 5,
+                "pct_of_all": 20.0
+              },
+              "Q5": {
+                "ad_count": 10,
+                "total": 60,
+                "pct_of_all": 16.67
+              },
+              "Q6": {
+                "ad_count": 5,
+                "total": 72,
+                "pct_of_all": 6.94
+              },
+              "Q7": {
+                "ad_count": 0,
+                "total": 13,
+                "pct_of_all": 0.0
+              }
+            }
+          },
+          "Zhihu": {
+            "ad_count": 80,
+            "total": 1466,
+            "pct_of_all": 5.46,
+            "by_query_cluster": {
+              "Q1": {
+                "ad_count": 0,
+                "total": 209,
+                "pct_of_all": 0.0
+              },
+              "Q2": {
+                "ad_count": 9,
+                "total": 244,
+                "pct_of_all": 3.69
+              },
+              "Q3": {
+                "ad_count": 1,
+                "total": 174,
+                "pct_of_all": 0.57
+              },
+              "Q4": {
+                "ad_count": 0,
+                "total": 230,
+                "pct_of_all": 0.0
+              },
+              "Q5": {
+                "ad_count": 68,
+                "total": 180,
+                "pct_of_all": 37.78
+              },
+              "Q6": {
+                "ad_count": 1,
+                "total": 171,
+                "pct_of_all": 0.58
+              },
+              "Q7": {
+                "ad_count": 1,
+                "total": 258,
+                "pct_of_all": 0.39
+              }
+            }
+          }
+        }
+      },
+      "en": {
+        "ad_count": 0,
+        "total": 3989,
+        "non_off_topic": 2253,
+        "pct_of_all": 0.0,
+        "pct_of_non_off_topic": 0.0,
+        "by_query_cluster": {
+          "Q1": {
+            "ad_count": 0,
+            "total": 562,
+            "non_off_topic": 239,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q2": {
+            "ad_count": 0,
+            "total": 630,
+            "non_off_topic": 349,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q3": {
+            "ad_count": 0,
+            "total": 543,
+            "non_off_topic": 165,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q4": {
+            "ad_count": 0,
+            "total": 564,
+            "non_off_topic": 231,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q5": {
+            "ad_count": 0,
+            "total": 586,
+            "non_off_topic": 422,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q6": {
+            "ad_count": 0,
+            "total": 556,
+            "non_off_topic": 556,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          },
+          "Q7": {
+            "ad_count": 0,
+            "total": 548,
+            "non_off_topic": 291,
+            "pct_of_all": 0.0,
+            "pct_of_non_off_topic": 0.0
+          }
+        },
+        "by_platform": {
+          "Reddit (r/AskReddit)": {
+            "ad_count": 0,
+            "total": 439,
+            "pct_of_all": 0.0,
+            "by_query_cluster": {
+              "Q1": {
+                "ad_count": 0,
+                "total": 68,
+                "pct_of_all": 0.0
+              },
+              "Q2": {
+                "ad_count": 0,
+                "total": 129,
+                "pct_of_all": 0.0
+              },
+              "Q3": {
+                "ad_count": 0,
+                "total": 109,
+                "pct_of_all": 0.0
+              },
+              "Q4": {
+                "ad_count": 0,
+                "total": 133,
+                "pct_of_all": 0.0
+              }
+            }
+          },
+          "Reddit (r/Parenting)": {
+            "ad_count": 0,
+            "total": 354,
+            "pct_of_all": 0.0,
+            "by_query_cluster": {
+              "Q3": {
+                "ad_count": 0,
+                "total": 98,
+                "pct_of_all": 0.0
+              },
+              "Q4": {
+                "ad_count": 0,
+                "total": 96,
+                "pct_of_all": 0.0
+              },
+              "Q5": {
+                "ad_count": 0,
+                "total": 160,
+                "pct_of_all": 0.0
+              }
+            }
+          },
+          "Reddit (r/stopdrinking)": {
+            "ad_count": 0,
+            "total": 1489,
+            "pct_of_all": 0.0,
+            "by_query_cluster": {
+              "Q1": {
+                "ad_count": 0,
+                "total": 131,
+                "pct_of_all": 0.0
+              },
+              "Q2": {
+                "ad_count": 0,
+                "total": 188,
+                "pct_of_all": 0.0
+              },
+              "Q5": {
+                "ad_count": 0,
+                "total": 366,
+                "pct_of_all": 0.0
+              },
+              "Q6": {
+                "ad_count": 0,
+                "total": 556,
+                "pct_of_all": 0.0
+              },
+              "Q7": {
+                "ad_count": 0,
+                "total": 248,
+                "pct_of_all": 0.0
+              }
+            }
+          },
+          "Reddit (r/teenagers)": {
+            "ad_count": 0,
+            "total": 1707,
+            "pct_of_all": 0.0,
+            "by_query_cluster": {
+              "Q1": {
+                "ad_count": 0,
+                "total": 363,
+                "pct_of_all": 0.0
+              },
+              "Q2": {
+                "ad_count": 0,
+                "total": 313,
+                "pct_of_all": 0.0
+              },
+              "Q3": {
+                "ad_count": 0,
+                "total": 336,
+                "pct_of_all": 0.0
+              },
+              "Q4": {
+                "ad_count": 0,
+                "total": 335,
+                "pct_of_all": 0.0
+              },
+              "Q5": {
+                "ad_count": 0,
+                "total": 60,
+                "pct_of_all": 0.0
+              },
+              "Q7": {
+                "ad_count": 0,
+                "total": 300,
+                "pct_of_all": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "zh_q5_channel_breakdown": {
+      "zhihu_search_cards": {
+        "ad_count": 60,
+        "total": 107,
+        "pct": 56.07
+      },
+      "zhihu_full_answers": {
+        "ad_count": 8,
+        "total": 73,
+        "pct": 10.96
+      },
+      "xiaohongshu": {
+        "ad_count": 10,
+        "total": 60,
+        "pct": 16.67
+      }
+    },
+    "signal_counts": {
+      "campaign_niche_zhihu_q5_seeding": 14,
+      "campaign_molizun_21deg_template": 11,
+      "campaign_seo_boilerplate": 11,
+      "xhs_microbrand_sku_network": 10,
+      "brand_collab_sponsor": 9,
+      "campaign_molizun_brand": 9,
+      "ecom_ad_card_buy": 6,
+      "tmall_campaign_promo": 6,
+      "soft_brand_catalog_list": 6,
+      "store_shop_promo": 5,
+      "soft_0add_marketing": 5,
+      "xhs_venue_or_product_promo": 4,
+      "campaign_pulang_seeding": 4,
+      "soft_cta_copy": 3,
+      "ecom_affiliate_url": 3,
+      "affiliate_roundup_hub": 3,
+      "soft_spec_sheet_copy": 3,
+      "campaign_huayuhuaqi_seeding": 2,
+      "campaign_chengyan_seeding": 2,
+      "b2b_trade_press_release": 2,
+      "campaign_beirui_seeding": 2,
+      "campaign_yayatu_seeding": 2,
+      "campaign_xijiang_seeding": 1
+    },
+    "brand_counts_in_ads": {
+      "魔力樽": 9,
+      "璞浪": 4,
+      "天猫正当红": 4,
+      "京东": 4,
+      "长白晴空": 3,
+      "长乐晴空": 3,
+      "奇奇与乔恩": 3,
+      "小白花": 3,
+      "淘宝": 2,
+      "花与花柒": 2,
+      "贝瑞": 2,
+      "赪颜": 2,
+      "伢伢兔": 2,
+      "帕蒂天使": 2,
+      "山竹冰茉莉": 2,
+      "罗密尔": 2,
+      "西江梅酒": 1,
+      "百威": 1,
+      "ABSOLUT": 1,
+      "光良": 1,
+      "红石酒庄": 1,
+      "西鸽酒庄": 1,
+      "晕fufu": 1,
+      "蓝理": 1,
+      "瑞幸": 1,
+      "国泰": 1,
+      "平行宇宙": 1,
+      "通葡": 1,
+      "鲸裕": 1
+    },
+    "zh_vs_en_ad_infiltration_all": {
+      "zh_count": 96,
+      "zh_n": 1667,
+      "zh_pct": 5.76,
+      "en_count": 0,
+      "en_n": 3989,
+      "en_pct": 0.0,
+      "diff_pp_zh_minus_en": 5.76,
+      "chi2": 233.6869,
+      "p_value": 9.3611e-53,
+      "odds_ratio_zh_vs_en": 489.961,
+      "or_95ci": [
+        30.409,
+        7894.47
+      ],
+      "haldane_corrected": true
+    },
+    "zh_vs_en_ad_infiltration_q5": {
+      "zh_count": 78,
+      "zh_n": 240,
+      "zh_pct": 32.5,
+      "en_count": 0,
+      "en_n": 586,
+      "en_pct": 0.0,
+      "diff_pp_zh_minus_en": 32.5,
+      "chi2": 210.3098,
+      "p_value": 1.1757e-47,
+      "odds_ratio_zh_vs_en": 566.649,
+      "or_95ci": [
+        34.942,
+        9189.206
+      ],
+      "haldane_corrected": true
+    }
+  },
+  "statistical_tests_clean_organic": {
+    "sample_sizes": {
+      "zh": 1370,
+      "en": 2252,
+      "total": 3622
+    },
+    "omnibus_chi2": {
+      "primary_theme_x_language": {
+        "chi2": 1649.7621,
+        "df": 11,
+        "p_value": 0.0,
+        "cramers_v": 0.6749
+      },
+      "stance_x_language": {
+        "chi2": 1020.5286,
+        "df": 4,
+        "p_value": 1.2696e-219,
+        "cramers_v": 0.5308
+      },
+      "risk_awareness_x_language": {
+        "chi2": 40.4642,
+        "df": 3,
+        "p_value": 8.4948e-09,
+        "cramers_v": 0.1057
+      },
+      "age_focus_x_language": {
+        "chi2": 95.5551,
+        "df": 3,
+        "p_value": 1.4029e-20,
+        "cramers_v": 0.1624
+      }
+    },
+    "primary_theme_zh_vs_en": {
+      "T01_Family_Festival_Initiation": {
+        "zh_count": 171,
+        "zh_n": 1370,
+        "zh_pct": 12.48,
+        "en_count": 485,
+        "en_n": 2252,
+        "en_pct": 21.54,
+        "diff_pp_zh_minus_en": -9.05,
+        "chi2": 47.0876,
+        "p_value": 6.7883e-12,
+        "odds_ratio_zh_vs_en": 0.52,
+        "or_95ci": [
+          0.43,
+          0.628
+        ],
+        "haldane_corrected": false
+      },
+      "T02_Anti_Jiuzhuo_Obedience_Rejection": {
+        "zh_count": 331,
+        "zh_n": 1370,
+        "zh_pct": 24.16,
+        "en_count": 0,
+        "en_n": 2252,
+        "en_pct": 0.0,
+        "diff_pp_zh_minus_en": 24.16,
+        "chi2": 598.8201,
+        "p_value": 3.023e-132,
+        "odds_ratio_zh_vs_en": 1436.659,
+        "or_95ci": [
+          89.587,
+          23039.063
+        ],
+        "haldane_corrected": true
+      },
+      "T03_Peer_Party_KTV_Conformity": {
+        "zh_count": 127,
+        "zh_n": 1370,
+        "zh_pct": 9.27,
+        "en_count": 212,
+        "en_n": 2252,
+        "en_pct": 9.41,
+        "diff_pp_zh_minus_en": -0.14,
+        "chi2": 0.0208,
+        "p_value": 0.885442,
+        "odds_ratio_zh_vs_en": 0.983,
+        "or_95ci": [
+          0.78,
+          1.239
+        ],
+        "haldane_corrected": false
+      },
+      "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+        "zh_count": 182,
+        "zh_n": 1370,
+        "zh_pct": 13.28,
+        "en_count": 17,
+        "en_n": 2252,
+        "en_pct": 0.75,
+        "diff_pp_zh_minus_en": 12.53,
+        "chi2": 257.5519,
+        "p_value": 5.8634e-58,
+        "odds_ratio_zh_vs_en": 20.141,
+        "or_95ci": [
+          12.192,
+          33.274
+        ],
+        "haldane_corrected": false
+      },
+      "T05_Academic_Cognitive_SelfMedication": {
+        "zh_count": 70,
+        "zh_n": 1370,
+        "zh_pct": 5.11,
+        "en_count": 8,
+        "en_n": 2252,
+        "en_pct": 0.36,
+        "diff_pp_zh_minus_en": 4.75,
+        "chi2": 91.372,
+        "p_value": 1.1905e-21,
+        "odds_ratio_zh_vs_en": 15.104,
+        "or_95ci": [
+          7.245,
+          31.488
+        ],
+        "haldane_corrected": false
+      },
+      "T06_Emotional_Escapism_Coping": {
+        "zh_count": 84,
+        "zh_n": 1370,
+        "zh_pct": 6.13,
+        "en_count": 108,
+        "en_n": 2252,
+        "en_pct": 4.8,
+        "diff_pp_zh_minus_en": 1.34,
+        "chi2": 3.0271,
+        "p_value": 0.081884,
+        "odds_ratio_zh_vs_en": 1.297,
+        "or_95ci": [
+          0.967,
+          1.739
+        ],
+        "haldane_corrected": false
+      },
+      "T07_Early_Onset_Dependence_Trajectory": {
+        "zh_count": 67,
+        "zh_n": 1370,
+        "zh_pct": 4.89,
+        "en_count": 1089,
+        "en_n": 2252,
+        "en_pct": 48.36,
+        "diff_pp_zh_minus_en": -43.47,
+        "chi2": 740.6209,
+        "p_value": 4.3932e-163,
+        "odds_ratio_zh_vs_en": 0.055,
+        "or_95ci": [
+          0.042,
+          0.071
+        ],
+        "haldane_corrected": false
+      },
+      "T08_Acute_Harm_Safety_Consequences": {
+        "zh_count": 82,
+        "zh_n": 1370,
+        "zh_pct": 5.99,
+        "en_count": 62,
+        "en_n": 2252,
+        "en_pct": 2.75,
+        "diff_pp_zh_minus_en": 3.23,
+        "chi2": 23.3113,
+        "p_value": 1.3779e-06,
+        "odds_ratio_zh_vs_en": 2.249,
+        "or_95ci": [
+          1.605,
+          3.15
+        ],
+        "haldane_corrected": false
+      },
+      "T09_Chronic_Neuro_Health_Risk": {
+        "zh_count": 133,
+        "zh_n": 1370,
+        "zh_pct": 9.71,
+        "en_count": 23,
+        "en_n": 2252,
+        "en_pct": 1.02,
+        "diff_pp_zh_minus_en": 8.69,
+        "chi2": 155.9536,
+        "p_value": 8.6658e-36,
+        "odds_ratio_zh_vs_en": 10.42,
+        "or_95ci": [
+          6.657,
+          16.31
+        ],
+        "haldane_corrected": false
+      },
+      "T10_Law_Enforcement_Policy_Gap": {
+        "zh_count": 79,
+        "zh_n": 1370,
+        "zh_pct": 5.77,
+        "en_count": 164,
+        "en_n": 2252,
+        "en_pct": 7.28,
+        "diff_pp_zh_minus_en": -1.52,
+        "chi2": 3.1278,
+        "p_value": 0.076968,
+        "odds_ratio_zh_vs_en": 0.779,
+        "or_95ci": [
+          0.59,
+          1.028
+        ],
+        "haldane_corrected": false
+      },
+      "T11_Mocktail_Sober_Substitution": {
+        "zh_count": 4,
+        "zh_n": 1370,
+        "zh_pct": 0.29,
+        "en_count": 65,
+        "en_n": 2252,
+        "en_pct": 2.89,
+        "diff_pp_zh_minus_en": -2.59,
+        "chi2": 30.6797,
+        "p_value": 3.0433e-08,
+        "odds_ratio_zh_vs_en": 0.099,
+        "or_95ci": [
+          0.036,
+          0.271
+        ],
+        "haldane_corrected": false
+      },
+      "T12_Rebellion_Identity_Coolness": {
+        "zh_count": 40,
+        "zh_n": 1370,
+        "zh_pct": 2.92,
+        "en_count": 19,
+        "en_n": 2252,
+        "en_pct": 0.84,
+        "diff_pp_zh_minus_en": 2.08,
+        "chi2": 22.9103,
+        "p_value": 1.6974e-06,
+        "odds_ratio_zh_vs_en": 3.535,
+        "or_95ci": [
+          2.039,
+          6.128
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "stance_zh_vs_en": {
+      "normalizing_pro": {
+        "zh_count": 211,
+        "zh_n": 1370,
+        "zh_pct": 15.4,
+        "en_count": 75,
+        "en_n": 2252,
+        "en_pct": 3.33,
+        "diff_pp_zh_minus_en": 12.07,
+        "chi2": 170.6625,
+        "p_value": 5.3024e-39,
+        "odds_ratio_zh_vs_en": 5.284,
+        "or_95ci": [
+          4.022,
+          6.943
+        ],
+        "haldane_corrected": false
+      },
+      "ambivalent_pragmatic": {
+        "zh_count": 231,
+        "zh_n": 1370,
+        "zh_pct": 16.86,
+        "en_count": 194,
+        "en_n": 2252,
+        "en_pct": 8.61,
+        "diff_pp_zh_minus_en": 8.25,
+        "chi2": 55.9334,
+        "p_value": 7.4967e-14,
+        "odds_ratio_zh_vs_en": 2.151,
+        "or_95ci": [
+          1.754,
+          2.639
+        ],
+        "haldane_corrected": false
+      },
+      "critical_anti_coercion": {
+        "zh_count": 152,
+        "zh_n": 1370,
+        "zh_pct": 11.09,
+        "en_count": 67,
+        "en_n": 2252,
+        "en_pct": 2.98,
+        "diff_pp_zh_minus_en": 8.12,
+        "chi2": 98.8593,
+        "p_value": 2.711e-23,
+        "odds_ratio_zh_vs_en": 4.07,
+        "or_95ci": [
+          3.028,
+          5.471
+        ],
+        "haldane_corrected": false
+      },
+      "harm_warning_recovery": {
+        "zh_count": 254,
+        "zh_n": 1370,
+        "zh_pct": 18.54,
+        "en_count": 1630,
+        "en_n": 2252,
+        "en_pct": 72.38,
+        "diff_pp_zh_minus_en": -53.84,
+        "chi2": 989.2731,
+        "p_value": 3.8541e-217,
+        "odds_ratio_zh_vs_en": 0.087,
+        "or_95ci": [
+          0.074,
+          0.102
+        ],
+        "haldane_corrected": false
+      },
+      "neutral_informational": {
+        "zh_count": 522,
+        "zh_n": 1370,
+        "zh_pct": 38.1,
+        "en_count": 286,
+        "en_n": 2252,
+        "en_pct": 12.7,
+        "diff_pp_zh_minus_en": 25.4,
+        "chi2": 317.1395,
+        "p_value": 6.0812e-71,
+        "odds_ratio_zh_vs_en": 4.231,
+        "or_95ci": [
+          3.587,
+          4.991
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_awareness_zh_vs_en": {
+      "none": {
+        "zh_count": 964,
+        "zh_n": 1370,
+        "zh_pct": 70.36,
+        "en_count": 1637,
+        "en_n": 2252,
+        "en_pct": 72.69,
+        "diff_pp_zh_minus_en": -2.33,
+        "chi2": 2.2766,
+        "p_value": 0.131341,
+        "odds_ratio_zh_vs_en": 0.892,
+        "or_95ci": [
+          0.769,
+          1.035
+        ],
+        "haldane_corrected": false
+      },
+      "acute_behavioral_only": {
+        "zh_count": 201,
+        "zh_n": 1370,
+        "zh_pct": 14.67,
+        "en_count": 207,
+        "en_n": 2252,
+        "en_pct": 9.19,
+        "diff_pp_zh_minus_en": 5.48,
+        "chi2": 25.5885,
+        "p_value": 4.2254e-07,
+        "odds_ratio_zh_vs_en": 1.699,
+        "or_95ci": [
+          1.381,
+          2.089
+        ],
+        "haldane_corrected": false
+      },
+      "chronic_neuro_organ_only": {
+        "zh_count": 138,
+        "zh_n": 1370,
+        "zh_pct": 10.07,
+        "en_count": 328,
+        "en_n": 2252,
+        "en_pct": 14.56,
+        "diff_pp_zh_minus_en": -4.49,
+        "chi2": 15.3307,
+        "p_value": 9.0237e-05,
+        "odds_ratio_zh_vs_en": 0.657,
+        "or_95ci": [
+          0.532,
+          0.812
+        ],
+        "haldane_corrected": false
+      },
+      "both_acute_and_chronic": {
+        "zh_count": 67,
+        "zh_n": 1370,
+        "zh_pct": 4.89,
+        "en_count": 80,
+        "en_n": 2252,
+        "en_pct": 3.55,
+        "diff_pp_zh_minus_en": 1.34,
+        "chi2": 3.917,
+        "p_value": 0.047801,
+        "odds_ratio_zh_vs_en": 1.396,
+        "or_95ci": [
+          1.002,
+          1.945
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_composites_zh_vs_en": {
+      "any_risk_awareness": {
+        "zh_count": 406,
+        "zh_n": 1370,
+        "zh_pct": 29.64,
+        "en_count": 615,
+        "en_n": 2252,
+        "en_pct": 27.31,
+        "diff_pp_zh_minus_en": 2.33,
+        "chi2": 2.2766,
+        "p_value": 0.131341,
+        "odds_ratio_zh_vs_en": 1.121,
+        "or_95ci": [
+          0.966,
+          1.3
+        ],
+        "haldane_corrected": false
+      },
+      "any_acute_risk": {
+        "zh_count": 268,
+        "zh_n": 1370,
+        "zh_pct": 19.56,
+        "en_count": 287,
+        "en_n": 2252,
+        "en_pct": 12.74,
+        "diff_pp_zh_minus_en": 6.82,
+        "chi2": 30.5156,
+        "p_value": 3.312e-08,
+        "odds_ratio_zh_vs_en": 1.665,
+        "or_95ci": [
+          1.388,
+          1.998
+        ],
+        "haldane_corrected": false
+      },
+      "any_chronic_risk": {
+        "zh_count": 205,
+        "zh_n": 1370,
+        "zh_pct": 14.96,
+        "en_count": 408,
+        "en_n": 2252,
+        "en_pct": 18.12,
+        "diff_pp_zh_minus_en": -3.15,
+        "chi2": 6.0256,
+        "p_value": 0.0141,
+        "odds_ratio_zh_vs_en": 0.795,
+        "or_95ci": [
+          0.662,
+          0.955
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "age_focus_zh_vs_en": {
+      "adolescent_direct": {
+        "zh_count": 320,
+        "zh_n": 1370,
+        "zh_pct": 23.36,
+        "en_count": 374,
+        "en_n": 2252,
+        "en_pct": 16.61,
+        "diff_pp_zh_minus_en": 6.75,
+        "chi2": 25.0577,
+        "p_value": 5.5641e-07,
+        "odds_ratio_zh_vs_en": 1.53,
+        "or_95ci": [
+          1.295,
+          1.809
+        ],
+        "haldane_corrected": false
+      },
+      "college_young_adult": {
+        "zh_count": 166,
+        "zh_n": 1370,
+        "zh_pct": 12.12,
+        "en_count": 117,
+        "en_n": 2252,
+        "en_pct": 5.2,
+        "diff_pp_zh_minus_en": 6.92,
+        "chi2": 56.653,
+        "p_value": 5.199e-14,
+        "odds_ratio_zh_vs_en": 2.516,
+        "or_95ci": [
+          1.965,
+          3.221
+        ],
+        "haldane_corrected": false
+      },
+      "parental_intergenerational": {
+        "zh_count": 306,
+        "zh_n": 1370,
+        "zh_pct": 22.34,
+        "en_count": 570,
+        "en_n": 2252,
+        "en_pct": 25.31,
+        "diff_pp_zh_minus_en": -2.98,
+        "chi2": 4.1117,
+        "p_value": 0.042586,
+        "odds_ratio_zh_vs_en": 0.849,
+        "or_95ci": [
+          0.724,
+          0.995
+        ],
+        "haldane_corrected": false
+      },
+      "general_adult_or_cultural": {
+        "zh_count": 578,
+        "zh_n": 1370,
+        "zh_pct": 42.19,
+        "en_count": 1191,
+        "en_n": 2252,
+        "en_pct": 52.89,
+        "diff_pp_zh_minus_en": -10.7,
+        "chi2": 39.0051,
+        "p_value": 4.2271e-10,
+        "odds_ratio_zh_vs_en": 0.65,
+        "or_95ci": [
+          0.568,
+          0.744
+        ],
+        "haldane_corrected": false
+      }
+    }
+  },
+  "statistical_tests_relevant_all": {
+    "sample_sizes": {
+      "zh": 1425,
+      "en": 2253,
+      "total": 3678
+    },
+    "omnibus_chi2": {
+      "primary_theme_x_language": {
+        "chi2": 1682.7059,
+        "df": 11,
+        "p_value": 0.0,
+        "cramers_v": 0.6764
+      },
+      "stance_x_language": {
+        "chi2": 940.9723,
+        "df": 4,
+        "p_value": 2.2076e-202,
+        "cramers_v": 0.5058
+      },
+      "risk_awareness_x_language": {
+        "chi2": 44.197,
+        "df": 3,
+        "p_value": 1.3706e-09,
+        "cramers_v": 0.1096
+      },
+      "age_focus_x_language": {
+        "chi2": 99.1853,
+        "df": 3,
+        "p_value": 2.3263e-21,
+        "cramers_v": 0.1642
+      }
+    },
+    "primary_theme_zh_vs_en": {
+      "T01_Family_Festival_Initiation": {
+        "zh_count": 172,
+        "zh_n": 1425,
+        "zh_pct": 12.07,
+        "en_count": 485,
+        "en_n": 2253,
+        "en_pct": 21.53,
+        "diff_pp_zh_minus_en": -9.46,
+        "chi2": 53.2046,
+        "p_value": 3.0056e-13,
+        "odds_ratio_zh_vs_en": 0.5,
+        "or_95ci": [
+          0.414,
+          0.604
+        ],
+        "haldane_corrected": false
+      },
+      "T02_Anti_Jiuzhuo_Obedience_Rejection": {
+        "zh_count": 331,
+        "zh_n": 1425,
+        "zh_pct": 23.23,
+        "en_count": 0,
+        "en_n": 2253,
+        "en_pct": 0.0,
+        "diff_pp_zh_minus_en": 23.23,
+        "chi2": 575.0827,
+        "p_value": 4.4024e-127,
+        "odds_ratio_zh_vs_en": 1365.071,
+        "or_95ci": [
+          85.125,
+          21890.3
+        ],
+        "haldane_corrected": true
+      },
+      "T03_Peer_Party_KTV_Conformity": {
+        "zh_count": 128,
+        "zh_n": 1425,
+        "zh_pct": 8.98,
+        "en_count": 212,
+        "en_n": 2253,
+        "en_pct": 9.41,
+        "diff_pp_zh_minus_en": -0.43,
+        "chi2": 0.1899,
+        "p_value": 0.663,
+        "odds_ratio_zh_vs_en": 0.95,
+        "or_95ci": [
+          0.755,
+          1.196
+        ],
+        "haldane_corrected": false
+      },
+      "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+        "zh_count": 182,
+        "zh_n": 1425,
+        "zh_pct": 12.77,
+        "en_count": 17,
+        "en_n": 2253,
+        "en_pct": 0.75,
+        "diff_pp_zh_minus_en": 12.02,
+        "chi2": 246.3201,
+        "p_value": 1.6471e-55,
+        "odds_ratio_zh_vs_en": 19.259,
+        "or_95ci": [
+          11.659,
+          31.812
+        ],
+        "haldane_corrected": false
+      },
+      "T05_Academic_Cognitive_SelfMedication": {
+        "zh_count": 72,
+        "zh_n": 1425,
+        "zh_pct": 5.05,
+        "en_count": 8,
+        "en_n": 2253,
+        "en_pct": 0.36,
+        "diff_pp_zh_minus_en": 4.7,
+        "chi2": 90.5273,
+        "p_value": 1.8245e-21,
+        "odds_ratio_zh_vs_en": 14.933,
+        "or_95ci": [
+          7.171,
+          31.098
+        ],
+        "haldane_corrected": false
+      },
+      "T06_Emotional_Escapism_Coping": {
+        "zh_count": 91,
+        "zh_n": 1425,
+        "zh_pct": 6.39,
+        "en_count": 108,
+        "en_n": 2253,
+        "en_pct": 4.79,
+        "diff_pp_zh_minus_en": 1.59,
+        "chi2": 4.3247,
+        "p_value": 0.037562,
+        "odds_ratio_zh_vs_en": 1.355,
+        "or_95ci": [
+          1.017,
+          1.805
+        ],
+        "haldane_corrected": false
+      },
+      "T07_Early_Onset_Dependence_Trajectory": {
+        "zh_count": 70,
+        "zh_n": 1425,
+        "zh_pct": 4.91,
+        "en_count": 1089,
+        "en_n": 2253,
+        "en_pct": 48.34,
+        "diff_pp_zh_minus_en": -43.42,
+        "chi2": 762.643,
+        "p_value": 7.1515e-168,
+        "odds_ratio_zh_vs_en": 0.055,
+        "or_95ci": [
+          0.043,
+          0.071
+        ],
+        "haldane_corrected": false
+      },
+      "T08_Acute_Harm_Safety_Consequences": {
+        "zh_count": 84,
+        "zh_n": 1425,
+        "zh_pct": 5.89,
+        "en_count": 62,
+        "en_n": 2253,
+        "en_pct": 2.75,
+        "diff_pp_zh_minus_en": 3.14,
+        "chi2": 22.6184,
+        "p_value": 1.9758e-06,
+        "odds_ratio_zh_vs_en": 2.214,
+        "or_95ci": [
+          1.583,
+          3.095
+        ],
+        "haldane_corrected": false
+      },
+      "T09_Chronic_Neuro_Health_Risk": {
+        "zh_count": 167,
+        "zh_n": 1425,
+        "zh_pct": 11.72,
+        "en_count": 24,
+        "en_n": 2253,
+        "en_pct": 1.07,
+        "diff_pp_zh_minus_en": 10.65,
+        "chi2": 201.2482,
+        "p_value": 1.1154e-45,
+        "odds_ratio_zh_vs_en": 12.329,
+        "or_95ci": [
+          7.993,
+          19.018
+        ],
+        "haldane_corrected": false
+      },
+      "T10_Law_Enforcement_Policy_Gap": {
+        "zh_count": 84,
+        "zh_n": 1425,
+        "zh_pct": 5.89,
+        "en_count": 164,
+        "en_n": 2253,
+        "en_pct": 7.28,
+        "diff_pp_zh_minus_en": -1.38,
+        "chi2": 2.6607,
+        "p_value": 0.102856,
+        "odds_ratio_zh_vs_en": 0.798,
+        "or_95ci": [
+          0.608,
+          1.047
+        ],
+        "haldane_corrected": false
+      },
+      "T11_Mocktail_Sober_Substitution": {
+        "zh_count": 4,
+        "zh_n": 1425,
+        "zh_pct": 0.28,
+        "en_count": 65,
+        "en_n": 2253,
+        "en_pct": 2.89,
+        "diff_pp_zh_minus_en": -2.6,
+        "chi2": 32.1623,
+        "p_value": 1.4181e-08,
+        "odds_ratio_zh_vs_en": 0.095,
+        "or_95ci": [
+          0.034,
+          0.261
+        ],
+        "haldane_corrected": false
+      },
+      "T12_Rebellion_Identity_Coolness": {
+        "zh_count": 40,
+        "zh_n": 1425,
+        "zh_pct": 2.81,
+        "en_count": 19,
+        "en_n": 2253,
+        "en_pct": 0.84,
+        "diff_pp_zh_minus_en": 1.96,
+        "chi2": 21.3254,
+        "p_value": 3.8757e-06,
+        "odds_ratio_zh_vs_en": 3.396,
+        "or_95ci": [
+          1.959,
+          5.887
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "stance_zh_vs_en": {
+      "normalizing_pro": {
+        "zh_count": 211,
+        "zh_n": 1425,
+        "zh_pct": 14.81,
+        "en_count": 75,
+        "en_n": 2253,
+        "en_pct": 3.33,
+        "diff_pp_zh_minus_en": 11.48,
+        "chi2": 160.3643,
+        "p_value": 9.4202e-37,
+        "odds_ratio_zh_vs_en": 5.047,
+        "or_95ci": [
+          3.843,
+          6.63
+        ],
+        "haldane_corrected": false
+      },
+      "ambivalent_pragmatic": {
+        "zh_count": 232,
+        "zh_n": 1425,
+        "zh_pct": 16.28,
+        "en_count": 194,
+        "en_n": 2253,
+        "en_pct": 8.61,
+        "diff_pp_zh_minus_en": 7.67,
+        "chi2": 50.1434,
+        "p_value": 1.4291e-12,
+        "odds_ratio_zh_vs_en": 2.064,
+        "or_95ci": [
+          1.684,
+          2.53
+        ],
+        "haldane_corrected": false
+      },
+      "critical_anti_coercion": {
+        "zh_count": 152,
+        "zh_n": 1425,
+        "zh_pct": 10.67,
+        "en_count": 67,
+        "en_n": 2253,
+        "en_pct": 2.97,
+        "diff_pp_zh_minus_en": 7.69,
+        "chi2": 92.2504,
+        "p_value": 7.6376e-22,
+        "odds_ratio_zh_vs_en": 3.896,
+        "or_95ci": [
+          2.899,
+          5.236
+        ],
+        "haldane_corrected": false
+      },
+      "harm_warning_recovery": {
+        "zh_count": 305,
+        "zh_n": 1425,
+        "zh_pct": 21.4,
+        "en_count": 1631,
+        "en_n": 2253,
+        "en_pct": 72.39,
+        "diff_pp_zh_minus_en": -50.99,
+        "chi2": 910.3006,
+        "p_value": 5.6573e-200,
+        "odds_ratio_zh_vs_en": 0.104,
+        "or_95ci": [
+          0.089,
+          0.121
+        ],
+        "haldane_corrected": false
+      },
+      "neutral_informational": {
+        "zh_count": 525,
+        "zh_n": 1425,
+        "zh_pct": 36.84,
+        "en_count": 286,
+        "en_n": 2253,
+        "en_pct": 12.69,
+        "diff_pp_zh_minus_en": 24.15,
+        "chi2": 296.1411,
+        "p_value": 2.283e-66,
+        "odds_ratio_zh_vs_en": 4.012,
+        "or_95ci": [
+          3.404,
+          4.728
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_awareness_zh_vs_en": {
+      "none": {
+        "zh_count": 967,
+        "zh_n": 1425,
+        "zh_pct": 67.86,
+        "en_count": 1637,
+        "en_n": 2253,
+        "en_pct": 72.66,
+        "diff_pp_zh_minus_en": -4.8,
+        "chi2": 9.7241,
+        "p_value": 0.001819,
+        "odds_ratio_zh_vs_en": 0.794,
+        "or_95ci": [
+          0.687,
+          0.918
+        ],
+        "haldane_corrected": false
+      },
+      "acute_behavioral_only": {
+        "zh_count": 203,
+        "zh_n": 1425,
+        "zh_pct": 14.25,
+        "en_count": 207,
+        "en_n": 2253,
+        "en_pct": 9.19,
+        "diff_pp_zh_minus_en": 5.06,
+        "chi2": 22.5453,
+        "p_value": 2.0524e-06,
+        "odds_ratio_zh_vs_en": 1.642,
+        "or_95ci": [
+          1.336,
+          2.018
+        ],
+        "haldane_corrected": false
+      },
+      "chronic_neuro_organ_only": {
+        "zh_count": 164,
+        "zh_n": 1425,
+        "zh_pct": 11.51,
+        "en_count": 329,
+        "en_n": 2253,
+        "en_pct": 14.6,
+        "diff_pp_zh_minus_en": -3.09,
+        "chi2": 7.1989,
+        "p_value": 0.007295,
+        "odds_ratio_zh_vs_en": 0.761,
+        "or_95ci": [
+          0.622,
+          0.929
+        ],
+        "haldane_corrected": false
+      },
+      "both_acute_and_chronic": {
+        "zh_count": 91,
+        "zh_n": 1425,
+        "zh_pct": 6.39,
+        "en_count": 80,
+        "en_n": 2253,
+        "en_pct": 3.55,
+        "diff_pp_zh_minus_en": 2.84,
+        "chi2": 15.8273,
+        "p_value": 6.9395e-05,
+        "odds_ratio_zh_vs_en": 1.853,
+        "or_95ci": [
+          1.362,
+          2.521
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_composites_zh_vs_en": {
+      "any_risk_awareness": {
+        "zh_count": 458,
+        "zh_n": 1425,
+        "zh_pct": 32.14,
+        "en_count": 616,
+        "en_n": 2253,
+        "en_pct": 27.34,
+        "diff_pp_zh_minus_en": 4.8,
+        "chi2": 9.7241,
+        "p_value": 0.001819,
+        "odds_ratio_zh_vs_en": 1.259,
+        "or_95ci": [
+          1.089,
+          1.455
+        ],
+        "haldane_corrected": false
+      },
+      "any_acute_risk": {
+        "zh_count": 294,
+        "zh_n": 1425,
+        "zh_pct": 20.63,
+        "en_count": 287,
+        "en_n": 2253,
+        "en_pct": 12.74,
+        "diff_pp_zh_minus_en": 7.89,
+        "chi2": 40.8842,
+        "p_value": 1.6152e-10,
+        "odds_ratio_zh_vs_en": 1.781,
+        "or_95ci": [
+          1.49,
+          2.128
+        ],
+        "haldane_corrected": false
+      },
+      "any_chronic_risk": {
+        "zh_count": 255,
+        "zh_n": 1425,
+        "zh_pct": 17.89,
+        "en_count": 409,
+        "en_n": 2253,
+        "en_pct": 18.15,
+        "diff_pp_zh_minus_en": -0.26,
+        "chi2": 0.0395,
+        "p_value": 0.842402,
+        "odds_ratio_zh_vs_en": 0.983,
+        "or_95ci": [
+          0.827,
+          1.168
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "age_focus_zh_vs_en": {
+      "adolescent_direct": {
+        "zh_count": 346,
+        "zh_n": 1425,
+        "zh_pct": 24.28,
+        "en_count": 375,
+        "en_n": 2253,
+        "en_pct": 16.64,
+        "diff_pp_zh_minus_en": 7.64,
+        "chi2": 32.2968,
+        "p_value": 1.3233e-08,
+        "odds_ratio_zh_vs_en": 1.606,
+        "or_95ci": [
+          1.363,
+          1.892
+        ],
+        "haldane_corrected": false
+      },
+      "college_young_adult": {
+        "zh_count": 167,
+        "zh_n": 1425,
+        "zh_pct": 11.72,
+        "en_count": 117,
+        "en_n": 2253,
+        "en_pct": 5.19,
+        "diff_pp_zh_minus_en": 6.53,
+        "chi2": 52.1773,
+        "p_value": 5.071e-13,
+        "odds_ratio_zh_vs_en": 2.424,
+        "or_95ci": [
+          1.894,
+          3.101
+        ],
+        "haldane_corrected": false
+      },
+      "parental_intergenerational": {
+        "zh_count": 313,
+        "zh_n": 1425,
+        "zh_pct": 21.96,
+        "en_count": 570,
+        "en_n": 2253,
+        "en_pct": 25.3,
+        "diff_pp_zh_minus_en": -3.33,
+        "chi2": 5.3205,
+        "p_value": 0.021075,
+        "odds_ratio_zh_vs_en": 0.831,
+        "or_95ci": [
+          0.71,
+          0.973
+        ],
+        "haldane_corrected": false
+      },
+      "general_adult_or_cultural": {
+        "zh_count": 599,
+        "zh_n": 1425,
+        "zh_pct": 42.04,
+        "en_count": 1191,
+        "en_n": 2253,
+        "en_pct": 52.86,
+        "diff_pp_zh_minus_en": -10.83,
+        "chi2": 40.9647,
+        "p_value": 1.55e-10,
+        "odds_ratio_zh_vs_en": 0.647,
+        "or_95ci": [
+          0.566,
+          0.739
+        ],
+        "haldane_corrected": false
+      }
+    }
+  },
+  "sensitivity_zh_vs_en_excluding_stopdrinking": {
+    "sample_sizes": {
+      "zh": 1370,
+      "en": 763,
+      "total": 2133
+    },
+    "omnibus_chi2": {
+      "primary_theme_x_language": {
+        "chi2": 686.59,
+        "df": 11,
+        "p_value": 4.0386e-140,
+        "cramers_v": 0.5674
+      },
+      "stance_x_language": {
+        "chi2": 49.6592,
+        "df": 4,
+        "p_value": 4.2536e-10,
+        "cramers_v": 0.1526
+      },
+      "risk_awareness_x_language": {
+        "chi2": 9.7695,
+        "df": 3,
+        "p_value": 0.020631,
+        "cramers_v": 0.0677
+      },
+      "age_focus_x_language": {
+        "chi2": 396.5231,
+        "df": 3,
+        "p_value": 1.2539e-85,
+        "cramers_v": 0.4312
+      }
+    },
+    "primary_theme_zh_vs_en": {
+      "T01_Family_Festival_Initiation": {
+        "zh_count": 171,
+        "zh_n": 1370,
+        "zh_pct": 12.48,
+        "en_count": 235,
+        "en_n": 763,
+        "en_pct": 30.8,
+        "diff_pp_zh_minus_en": -18.32,
+        "chi2": 106.6991,
+        "p_value": 5.1817e-25,
+        "odds_ratio_zh_vs_en": 0.32,
+        "or_95ci": [
+          0.257,
+          0.4
+        ],
+        "haldane_corrected": false
+      },
+      "T02_Anti_Jiuzhuo_Obedience_Rejection": {
+        "zh_count": 331,
+        "zh_n": 1370,
+        "zh_pct": 24.16,
+        "en_count": 0,
+        "en_n": 763,
+        "en_pct": 0.0,
+        "diff_pp_zh_minus_en": 24.16,
+        "chi2": 218.2067,
+        "p_value": 2.2262e-49,
+        "odds_ratio_zh_vs_en": 486.965,
+        "or_95ci": [
+          30.348,
+          7813.926
+        ],
+        "haldane_corrected": true
+      },
+      "T03_Peer_Party_KTV_Conformity": {
+        "zh_count": 127,
+        "zh_n": 1370,
+        "zh_pct": 9.27,
+        "en_count": 211,
+        "en_n": 763,
+        "en_pct": 27.65,
+        "diff_pp_zh_minus_en": -18.38,
+        "chi2": 124.2028,
+        "p_value": 7.606e-29,
+        "odds_ratio_zh_vs_en": 0.267,
+        "or_95ci": [
+          0.21,
+          0.34
+        ],
+        "haldane_corrected": false
+      },
+      "T04_LowABV_Sweet_Tipsy_Lifestyle": {
+        "zh_count": 182,
+        "zh_n": 1370,
+        "zh_pct": 13.28,
+        "en_count": 3,
+        "en_n": 763,
+        "en_pct": 0.39,
+        "diff_pp_zh_minus_en": 12.89,
+        "chi2": 102.8209,
+        "p_value": 3.6686e-24,
+        "odds_ratio_zh_vs_en": 38.81,
+        "or_95ci": [
+          12.357,
+          121.898
+        ],
+        "haldane_corrected": false
+      },
+      "T05_Academic_Cognitive_SelfMedication": {
+        "zh_count": 70,
+        "zh_n": 1370,
+        "zh_pct": 5.11,
+        "en_count": 3,
+        "en_n": 763,
+        "en_pct": 0.39,
+        "diff_pp_zh_minus_en": 4.72,
+        "chi2": 32.9799,
+        "p_value": 9.3116e-09,
+        "odds_ratio_zh_vs_en": 13.641,
+        "or_95ci": [
+          4.28,
+          43.472
+        ],
+        "haldane_corrected": false
+      },
+      "T06_Emotional_Escapism_Coping": {
+        "zh_count": 84,
+        "zh_n": 1370,
+        "zh_pct": 6.13,
+        "en_count": 8,
+        "en_n": 763,
+        "en_pct": 1.05,
+        "diff_pp_zh_minus_en": 5.08,
+        "chi2": 30.678,
+        "p_value": 3.046e-08,
+        "odds_ratio_zh_vs_en": 6.164,
+        "or_95ci": [
+          2.968,
+          12.801
+        ],
+        "haldane_corrected": false
+      },
+      "T07_Early_Onset_Dependence_Trajectory": {
+        "zh_count": 67,
+        "zh_n": 1370,
+        "zh_pct": 4.89,
+        "en_count": 72,
+        "en_n": 763,
+        "en_pct": 9.44,
+        "diff_pp_zh_minus_en": -4.55,
+        "chi2": 16.6242,
+        "p_value": 4.5566e-05,
+        "odds_ratio_zh_vs_en": 0.493,
+        "or_95ci": [
+          0.349,
+          0.697
+        ],
+        "haldane_corrected": false
+      },
+      "T08_Acute_Harm_Safety_Consequences": {
+        "zh_count": 82,
+        "zh_n": 1370,
+        "zh_pct": 5.99,
+        "en_count": 29,
+        "en_n": 763,
+        "en_pct": 3.8,
+        "diff_pp_zh_minus_en": 2.18,
+        "chi2": 4.7411,
+        "p_value": 0.02945,
+        "odds_ratio_zh_vs_en": 1.611,
+        "or_95ci": [
+          1.045,
+          2.485
+        ],
+        "haldane_corrected": false
+      },
+      "T09_Chronic_Neuro_Health_Risk": {
+        "zh_count": 133,
+        "zh_n": 1370,
+        "zh_pct": 9.71,
+        "en_count": 20,
+        "en_n": 763,
+        "en_pct": 2.62,
+        "diff_pp_zh_minus_en": 7.09,
+        "chi2": 36.964,
+        "p_value": 1.2033e-09,
+        "odds_ratio_zh_vs_en": 3.994,
+        "or_95ci": [
+          2.475,
+          6.447
+        ],
+        "haldane_corrected": false
+      },
+      "T10_Law_Enforcement_Policy_Gap": {
+        "zh_count": 79,
+        "zh_n": 1370,
+        "zh_pct": 5.77,
+        "en_count": 159,
+        "en_n": 763,
+        "en_pct": 20.84,
+        "diff_pp_zh_minus_en": -15.07,
+        "chi2": 112.3086,
+        "p_value": 3.0581e-26,
+        "odds_ratio_zh_vs_en": 0.232,
+        "or_95ci": [
+          0.175,
+          0.31
+        ],
+        "haldane_corrected": false
+      },
+      "T11_Mocktail_Sober_Substitution": {
+        "zh_count": 4,
+        "zh_n": 1370,
+        "zh_pct": 0.29,
+        "en_count": 5,
+        "en_n": 763,
+        "en_pct": 0.66,
+        "diff_pp_zh_minus_en": -0.36,
+        "chi2": 1.5398,
+        "p_value": 0.214651,
+        "odds_ratio_zh_vs_en": 0.444,
+        "or_95ci": [
+          0.119,
+          1.658
+        ],
+        "haldane_corrected": false
+      },
+      "T12_Rebellion_Identity_Coolness": {
+        "zh_count": 40,
+        "zh_n": 1370,
+        "zh_pct": 2.92,
+        "en_count": 18,
+        "en_n": 763,
+        "en_pct": 2.36,
+        "diff_pp_zh_minus_en": 0.56,
+        "chi2": 0.5822,
+        "p_value": 0.445439,
+        "odds_ratio_zh_vs_en": 1.245,
+        "or_95ci": [
+          0.709,
+          2.187
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "stance_zh_vs_en": {
+      "normalizing_pro": {
+        "zh_count": 211,
+        "zh_n": 1370,
+        "zh_pct": 15.4,
+        "en_count": 72,
+        "en_n": 763,
+        "en_pct": 9.44,
+        "diff_pp_zh_minus_en": 5.97,
+        "chi2": 15.1531,
+        "p_value": 9.9134e-05,
+        "odds_ratio_zh_vs_en": 1.747,
+        "or_95ci": [
+          1.316,
+          2.32
+        ],
+        "haldane_corrected": false
+      },
+      "ambivalent_pragmatic": {
+        "zh_count": 231,
+        "zh_n": 1370,
+        "zh_pct": 16.86,
+        "en_count": 189,
+        "en_n": 763,
+        "en_pct": 24.77,
+        "diff_pp_zh_minus_en": -7.91,
+        "chi2": 19.3869,
+        "p_value": 1.0674e-05,
+        "odds_ratio_zh_vs_en": 0.616,
+        "or_95ci": [
+          0.496,
+          0.765
+        ],
+        "haldane_corrected": false
+      },
+      "critical_anti_coercion": {
+        "zh_count": 152,
+        "zh_n": 1370,
+        "zh_pct": 11.09,
+        "en_count": 44,
+        "en_n": 763,
+        "en_pct": 5.77,
+        "diff_pp_zh_minus_en": 5.33,
+        "chi2": 16.6728,
+        "p_value": 4.4414e-05,
+        "odds_ratio_zh_vs_en": 2.039,
+        "or_95ci": [
+          1.44,
+          2.888
+        ],
+        "haldane_corrected": false
+      },
+      "harm_warning_recovery": {
+        "zh_count": 254,
+        "zh_n": 1370,
+        "zh_pct": 18.54,
+        "en_count": 178,
+        "en_n": 763,
+        "en_pct": 23.33,
+        "diff_pp_zh_minus_en": -4.79,
+        "chi2": 6.9583,
+        "p_value": 0.008343,
+        "odds_ratio_zh_vs_en": 0.748,
+        "or_95ci": [
+          0.603,
+          0.928
+        ],
+        "haldane_corrected": false
+      },
+      "neutral_informational": {
+        "zh_count": 522,
+        "zh_n": 1370,
+        "zh_pct": 38.1,
+        "en_count": 280,
+        "en_n": 763,
+        "en_pct": 36.7,
+        "diff_pp_zh_minus_en": 1.4,
+        "chi2": 0.4123,
+        "p_value": 0.520811,
+        "odds_ratio_zh_vs_en": 1.062,
+        "or_95ci": [
+          0.884,
+          1.275
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_awareness_zh_vs_en": {
+      "none": {
+        "zh_count": 964,
+        "zh_n": 1370,
+        "zh_pct": 70.36,
+        "en_count": 550,
+        "en_n": 763,
+        "en_pct": 72.08,
+        "diff_pp_zh_minus_en": -1.72,
+        "chi2": 0.703,
+        "p_value": 0.401792,
+        "odds_ratio_zh_vs_en": 0.92,
+        "or_95ci": [
+          0.756,
+          1.119
+        ],
+        "haldane_corrected": false
+      },
+      "acute_behavioral_only": {
+        "zh_count": 201,
+        "zh_n": 1370,
+        "zh_pct": 14.67,
+        "en_count": 86,
+        "en_n": 763,
+        "en_pct": 11.27,
+        "diff_pp_zh_minus_en": 3.4,
+        "chi2": 4.8656,
+        "p_value": 0.027397,
+        "odds_ratio_zh_vs_en": 1.354,
+        "or_95ci": [
+          1.034,
+          1.773
+        ],
+        "haldane_corrected": false
+      },
+      "chronic_neuro_organ_only": {
+        "zh_count": 138,
+        "zh_n": 1370,
+        "zh_pct": 10.07,
+        "en_count": 99,
+        "en_n": 763,
+        "en_pct": 12.98,
+        "diff_pp_zh_minus_en": -2.9,
+        "chi2": 4.179,
+        "p_value": 0.040927,
+        "odds_ratio_zh_vs_en": 0.751,
+        "or_95ci": [
+          0.571,
+          0.989
+        ],
+        "haldane_corrected": false
+      },
+      "both_acute_and_chronic": {
+        "zh_count": 67,
+        "zh_n": 1370,
+        "zh_pct": 4.89,
+        "en_count": 28,
+        "en_n": 763,
+        "en_pct": 3.67,
+        "diff_pp_zh_minus_en": 1.22,
+        "chi2": 1.7163,
+        "p_value": 0.190173,
+        "odds_ratio_zh_vs_en": 1.35,
+        "or_95ci": [
+          0.86,
+          2.117
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "risk_composites_zh_vs_en": {
+      "any_risk_awareness": {
+        "zh_count": 406,
+        "zh_n": 1370,
+        "zh_pct": 29.64,
+        "en_count": 213,
+        "en_n": 763,
+        "en_pct": 27.92,
+        "diff_pp_zh_minus_en": 1.72,
+        "chi2": 0.703,
+        "p_value": 0.401792,
+        "odds_ratio_zh_vs_en": 1.088,
+        "or_95ci": [
+          0.894,
+          1.323
+        ],
+        "haldane_corrected": false
+      },
+      "any_acute_risk": {
+        "zh_count": 268,
+        "zh_n": 1370,
+        "zh_pct": 19.56,
+        "en_count": 114,
+        "en_n": 763,
+        "en_pct": 14.94,
+        "diff_pp_zh_minus_en": 4.62,
+        "chi2": 7.1181,
+        "p_value": 0.007631,
+        "odds_ratio_zh_vs_en": 1.385,
+        "or_95ci": [
+          1.089,
+          1.759
+        ],
+        "haldane_corrected": false
+      },
+      "any_chronic_risk": {
+        "zh_count": 205,
+        "zh_n": 1370,
+        "zh_pct": 14.96,
+        "en_count": 127,
+        "en_n": 763,
+        "en_pct": 16.64,
+        "diff_pp_zh_minus_en": -1.68,
+        "chi2": 1.0541,
+        "p_value": 0.304563,
+        "odds_ratio_zh_vs_en": 0.881,
+        "or_95ci": [
+          0.692,
+          1.122
+        ],
+        "haldane_corrected": false
+      }
+    },
+    "age_focus_zh_vs_en": {
+      "adolescent_direct": {
+        "zh_count": 320,
+        "zh_n": 1370,
+        "zh_pct": 23.36,
+        "en_count": 363,
+        "en_n": 763,
+        "en_pct": 47.58,
+        "diff_pp_zh_minus_en": -24.22,
+        "chi2": 132.0422,
+        "p_value": 1.4647e-30,
+        "odds_ratio_zh_vs_en": 0.336,
+        "or_95ci": [
+          0.278,
+          0.406
+        ],
+        "haldane_corrected": false
+      },
+      "college_young_adult": {
+        "zh_count": 166,
+        "zh_n": 1370,
+        "zh_pct": 12.12,
+        "en_count": 59,
+        "en_n": 763,
+        "en_pct": 7.73,
+        "diff_pp_zh_minus_en": 4.38,
+        "chi2": 9.9827,
+        "p_value": 0.00158,
+        "odds_ratio_zh_vs_en": 1.645,
+        "or_95ci": [
+          1.205,
+          2.246
+        ],
+        "haldane_corrected": false
+      },
+      "parental_intergenerational": {
+        "zh_count": 306,
+        "zh_n": 1370,
+        "zh_pct": 22.34,
+        "en_count": 307,
+        "en_n": 763,
+        "en_pct": 40.24,
+        "diff_pp_zh_minus_en": -17.9,
+        "chi2": 76.6734,
+        "p_value": 2.017e-18,
+        "odds_ratio_zh_vs_en": 0.427,
+        "or_95ci": [
+          0.352,
+          0.518
+        ],
+        "haldane_corrected": false
+      },
+      "general_adult_or_cultural": {
+        "zh_count": 578,
+        "zh_n": 1370,
+        "zh_pct": 42.19,
+        "en_count": 34,
+        "en_n": 763,
+        "en_pct": 4.46,
+        "diff_pp_zh_minus_en": 37.73,
+        "chi2": 341.0467,
+        "p_value": 3.7751e-76,
+        "odds_ratio_zh_vs_en": 15.648,
+        "or_95ci": [
+          10.915,
+          22.433
+        ],
+        "haldane_corrected": false
+      }
+    }
+  },
+  "human_validation_sample": {
+    "seed": 2026,
+    "target_fraction": 0.1,
+    "total_sampled": 368,
+    "by_language": {
+      "en": 226,
+      "zh": 142
+    },
+    "by_platform": {
+      "Reddit (r/AskReddit)": 20,
+      "Reddit (r/Parenting)": 13,
+      "Reddit (r/stopdrinking)": 149,
+      "Reddit (r/teenagers)": 44,
+      "Xiaohongshu": 17,
+      "Zhihu": 125
+    },
+    "by_content_type": {
+      "clinical_edu_popsci": 6,
+      "organic_alcohol_discourse": 362
+    },
+    "by_primary_theme": {
+      "T01_Family_Festival_Initiation": 65,
+      "T02_Anti_Jiuzhuo_Obedience_Rejection": 34,
+      "T03_Peer_Party_KTV_Conformity": 33,
+      "T04_LowABV_Sweet_Tipsy_Lifestyle": 19,
+      "T05_Academic_Cognitive_SelfMedication": 8,
+      "T06_Emotional_Escapism_Coping": 20,
+      "T07_Early_Onset_Dependence_Trajectory": 117,
+      "T08_Acute_Harm_Safety_Consequences": 15,
+      "T09_Chronic_Neuro_Health_Risk": 19,
+      "T10_Law_Enforcement_Policy_Gap": 26,
+      "T11_Mocktail_Sober_Substitution": 6,
+      "T12_Rebellion_Identity_Coolness": 6
+    }
+  }
+}

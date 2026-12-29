@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Alcohol Study Corpus Clipper (BASIS SZ)",
+  "version": "1.1.0",
+  "description": "One-click human-in-the-loop research clipper for Chinese & English public youth-drinking discourse (UTF-8 CSV export with auto PII redaction & Q1-Q7 quota tracking).",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Open Corpus Clipper Side Panel",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "sidePanel",
+    "contextMenus",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "commands": {
+    "clip-current-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+C",
+        "mac": "Alt+Shift+C"
+      },
+      "description": "Capture highlighted text or main post into the Corpus Clipper Side Panel"
+    }
+  }
+}

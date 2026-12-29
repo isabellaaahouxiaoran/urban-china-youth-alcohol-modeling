@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "project": "Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China",
+    "workstream": "WS3: Applied Mathematics Modeler",
+    "version": "1.1.0",
+    "description": "Externalized parameter configuration for Model 1 (4D CLD Dynamical System) and Model 2 (Allostasis & PFC-Discounting Decision Utility), synchronized with WS1 empirical bounds in 01_literature_and_parameters/calibrated_parameters.json. Re-run simulate_models.py deterministically after any parameter edit.",
+    "random_seed": 2026,
+    "ws1_empirical_anchors": {
+      "china_national_youth_2021_N57336": "Huang et al. (2025/2026), World J Pediatr: 44.1% lifetime, 32.7% past-year, 11.2% past-30d drinking; 51.0% family gatherings, 68.9% private home drinking, 31.2% early onset <=13 yrs vs 1.6% past-month drunkenness.",
+      "pro_alcohol_ad_exposure_2021": "Ji et al. (2024), AJPH (N=57,336): 66.8% past-30d pro-alcohol ad exposure (80.1% among current drinkers), anchoring baseline exogenous cultural normalization N0 = 0.68.",
+      "shenzhen_urban_youth_N2505": "Liu et al. (2025), Front Public Health: 26.07% past-year drinking in Bao'an District, Shenzhen.",
+      "early_onset_dependence_multiplier": "Grant & Dawson (1997) ~4x (>40% vs ~10%) and Hingson et al. (2006) ~5.2x (47% vs 9%), anchoring cooperative neuroplastic tipping dynamics.",
+      "adolescent_pfc_and_discounting": "NIAAA / Casey et al. (2008) / Amlung et al. (2017, r=0.14): protracted PFC maturation until age ~25, anchoring gamma_PFC_teen = 0.30 vs gamma_PFC_adult = 0.90 (within WS1 phi_PFC_teen range [0.30, 0.65]).",
+      "intervention_benchmarks": "Didactic lecture near-zero effect (Foxcroft & Tsertsvadze, 2011; Onrust et al., 2016) -> u_edu=0.08; KTV/retail enforcement capped by 68.9% home consumption (Elder et al., 2007 vs Huang et al., 2025/2026) -> u_comp=0.10; peer-led OR=0.80 (MacArthur et al., 2016), participatory self-persuasion (Aronson, 1999; Loman et al., 2018), substance-free reinforcement (Murphy et al., 2019), and multi-component synergy [10%-35%] (Foxcroft & Tsertsvadze, 2011)."
+    }
+  },
+  "shared_neurodevelopmental": {
+    "gamma_PFC_teen": 0.30,
+    "gamma_PFC_adult": 0.90,
+    "notes": "Prefrontal cortex intertemporal chronic-risk weighting factor (0 < gamma_PFC <= 1), grounding NIAAA adolescent PFC immaturity consistently across Models 1 and 2."
+  },
+  "model1_cld_ode": {
+    "parameters": {
+      "alpha_S": 0.08,
+      "S0": 0.45,
+      "alpha_N": 0.50,
+      "alpha_H": 4.10,
+      "rho": 1.00,
+      "delta_D": 1.40,
+      "beta_R": 2.15,
+      "gamma_PFC": 0.30,
+      "beta_C": 0.62,
+      "c0": 0.15,
+      "mu_H": 2.80,
+      "r0": 0.35,
+      "kappa_E": 2.40,
+      "kappa_D": 0.25,
+      "psi_N": 2.45,
+      "delta_R": 0.32,
+      "eta_N": 0.65,
+      "eta_H": 0.45,
+      "gamma_0": 1.45,
+      "N0": 0.68,
+      "gamma_D": 0.48,
+      "delta_N": 0.65,
+      "beta_N": 2.10,
+      "beta_NR": 0.45,
+      "sigma_0": 0.012,
+      "sigma_H": 3.35,
+      "K_D": 0.68,
+      "n_Hill": 5,
+      "delta_H": 0.58,
+      "beta_HC": 0.65
+    },
+    "parameter_roles": {
+      "alpha_S": "Academic/social stress coping drive into drinking D",
+      "S0": "Baseline urban academic & social stress index",
+      "alpha_N": "Cultural normalization & social-currency drive into drinking D (Loop R2)",
+      "alpha_H": "Neurobiological habit & allostatic craving drive into drinking D (Loop R1)",
+      "rho": "Adolescent mesolimbic dopamine reward sensitivity / neuroplastic vulnerability (1.0 = typical teen)",
+      "delta_D": "Intrinsic behavioral self-regulation / natural cessation rate",
+      "beta_R": "Chronic-risk awareness braking strength on drinking (Loop B1)",
+      "gamma_PFC": "Prefrontal cortex future-risk weighting factor (immature teen = 0.30)",
+      "beta_C": "BME support, supervision & compliance braking strength (Loop B3)",
+      "c0": "Baseline existing supervision/compliance prior to new interventions",
+      "mu_H": "Compliance erosion coefficient due to addiction/habit tendencies H (Section 4)",
+      "r0": "Ambient baseline chronic health-risk information inflow",
+      "kappa_E": "Active risk-education salience conversion rate (u_edu -> R)",
+      "kappa_D": "Experiential risk feedback from visible drinking harms/academic impairment (Loop B1)",
+      "psi_N": "Cultural normalization risk-perception inhibition factor (Section 3, Loop R3)",
+      "delta_R": "Natural cognitive salience decay rate of risk awareness",
+      "eta_N": "Active erosion of risk salience by normalized festive/family drinking cues",
+      "eta_H": "Habit-driven cognitive rationalization / denial eroding chronic risk awareness (Loop R4)",
+      "gamma_0": "Exogenous cultural baseline transmission rate (Spring Festival & yingchou rituals)",
+      "N0": "Exogenous urban Chinese cultural normalization index (0.68 typical baseline; 0.92 festival/peer peak)",
+      "gamma_D": "Endogenous peer-prevalence social proof feedback (D -> N, Loop R2)",
+      "delta_N": "Natural secular relaxation rate of perceived drinking norms",
+      "beta_N": "Cultural/peer norm-reframing effectiveness (social media challenge + mocktail normalization)",
+      "beta_NR": "Counter-norming effect of internalized chronic-risk awareness on perceived peer norms",
+      "sigma_0": "Mild linear anticipatory conditioning rate from occasional drinking",
+      "sigma_H": "Maximal nonlinear mesolimbic sensitization & allostatic remodeling rate (Loop R1)",
+      "K_D": "Half-saturation drinking threshold for cooperative neuroplastic habit lock-in",
+      "n_Hill": "Hill cooperativity exponent for threshold-like allostatic habit transition (fixed integer)",
+      "delta_H": "Natural homeostatic recovery / habit extinction rate",
+      "beta_HC": "Behavioral/BME support acceleration of habit extinction & healthy coping substitution"
+    },
+    "scenarios": {
+      "Baseline": {
+        "u": [0.00, 0.00, 0.00],
+        "label": "Baseline (Status Quo)",
+        "description": "No new intervention beyond existing 2006/2021 statutory baseline and ambient health classes."
+      },
+      "Passive Textbook": {
+        "u": [0.08, 0.00, 0.00],
+        "label": "Passive Textbook Only",
+        "description": "Didactic school health textbook (Life Safety and Health Education); broad reach but very low emotional salience."
+      },
+      "KTV Enforcement": {
+        "u": [0.00, 0.00, 0.10],
+        "label": "KTV Enforcement Only",
+        "description": "Periodic spot checks at KTVs/bars; weak effective compliance due to venue substitution, no tracking, and zero effect on family gatherings."
+      },
+      "Active Art Education": {
+        "u": [0.70, 0.15, 0.05],
+        "label": "Active Art Education Only",
+        "description": "Teen art competition and public urban exhibition (Section 7); high participatory risk salience plus modest peer norm shift."
+      },
+      "Integrated Portfolio": {
+        "u": [0.80, 0.75, 0.65],
+        "label": "Integrated Portfolio (Art + Norm + Support)",
+        "description": "Unified Section 7 + Section 8 portfolio: Art Exhibition + Social Media Norm Challenge + Mocktail Mixology + School/Family Support Loop."
+      }
+    },
+    "stress_test_environments": {
+      "high_festival_N0": 0.92,
+      "high_reward_rho": 1.25
+    },
+    "simulation": {
+      "dt": 0.02,
+      "t_max": 25.0,
+      "shock_ic": [0.32, 0.18, 0.62, 0.10],
+      "entrenched_ic": [0.65, 0.18, 0.65, 0.65],
+      "bifurcation_grid": {
+        "N0_min": 0.10,
+        "N0_max": 1.00,
+        "N0_points": 91,
+        "rho_min": 0.50,
+        "rho_max": 1.45,
+        "rho_points": 96
+      },
+      "monte_carlo": {
+        "n_trials": 1000,
+        "perturbation_halfwidth": 0.25,
+        "fixed_integer_params": ["n_Hill"]
+      }
+    }
+  },
+  "model2_utility": {
+    "parameters": {
+      "alpha_N": 0.65,
+      "alpha_S": 0.85,
+      "S": 0.70,
+      "kappa": 2.20,
+      "c0": 1.10,
+      "eta": 0.45,
+      "psi": 2.35,
+      "gamma_PFC_teen": 0.30,
+      "gamma_PFC_adult": 0.90
+    },
+    "parameter_roles": {
+      "alpha_N": "Marginal immediate social-currency reward weight of cultural normalization N",
+      "alpha_S": "Marginal immediate allostatic relief weight of stress/anxiety load S",
+      "S": "Urban adolescent academic & social-anxiety allostatic load",
+      "kappa": "Concavity / mesolimbic diminishing-returns rate of immediate reward ln(1 + kappa*d)",
+      "c0": "Objective long-term chronic health harm quadratic coefficient",
+      "eta": "Immediate acute physiological/situational cost coefficient",
+      "psi": "Exponential cultural risk-suppression coefficient: beta_eff = beta * exp(-psi * N)",
+      "gamma_PFC_teen": "Adolescent prefrontal intertemporal risk-weighting factor",
+      "gamma_PFC_adult": "Adult prefrontal intertemporal risk-weighting factor"
+    },
+    "policy_points": {
+      "N_high": 0.80,
+      "N_low": 0.30,
+      "beta_baseline": 0.25,
+      "beta_passive": 0.45,
+      "beta_active": 1.45
+    },
+    "monte_carlo": {
+      "n_trials": 1000,
+      "perturbation_halfwidth": 0.25
+    }
+  }
+}

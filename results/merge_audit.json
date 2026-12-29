@@ -1,0 +1,84 @@
+{
+  "stage0_raw_counts": {
+    "member_1_zh": 815,
+    "member_1_zh_2": 928,
+    "raw_zh_total": 1743,
+    "member_2_en_full": 4012,
+    "raw_all_total": 5755
+  },
+  "drops": {
+    "zh_non_text_or_image_only": 2,
+    "zh_duplicate_canonical_url": 64,
+    "zh2_substring_of_zh1_fulltext": 7,
+    "zh_duplicate_exact_text": 3,
+    "en_duplicate_exact_text": 20,
+    "en_bot_or_automod": 3
+  },
+  "pii_redactions": {
+    "search_card_author_prefixes_stripped": 842,
+    "inline_pii_tokens_redacted": 52
+  },
+  "dropped_records_sample": [
+    {
+      "source": "member_1_zh",
+      "orig_id": "ZH_1_006",
+      "reason": "non_text_or_image_only"
+    },
+    {
+      "source": "member_1_zh",
+      "orig_id": "ZH_1_372",
+      "reason": "non_text_or_image_only"
+    },
+    {
+      "source": "member_2_en",
+      "orig_id": "EN_2_557",
+      "reason": "bot_or_automod"
+    },
+    {
+      "source": "member_2_en",
+      "orig_id": "EN_2_558",
+      "reason": "bot_or_automod"
+    },
+    {
+      "source": "member_2_en",
+      "orig_id": "EN_2_1295",
+      "reason": "bot_or_automod"
+    }
+  ],
+  "stage1_merged_counts": {
+    "zh_total": 1667,
+    "zh_from_member_1_zh": 813,
+    "zh_from_member_1_zh_2": 854,
+    "zh_platforms": {
+      "Zhihu": 1466,
+      "Xiaohongshu": 201
+    },
+    "zh_query_clusters": {
+      "Q1": 219,
+      "Q2": 258,
+      "Q3": 201,
+      "Q4": 235,
+      "Q5": 240,
+      "Q6": 243,
+      "Q7": 271
+    },
+    "zh_year_verified_count": 888,
+    "en_total": 3989,
+    "en_platforms": {
+      "Reddit (r/teenagers)": 1707,
+      "Reddit (r/stopdrinking)": 1489,
+      "Reddit (r/Parenting)": 354,
+      "Reddit (r/AskReddit)": 439
+    },
+    "en_query_clusters": {
+      "Q1": 562,
+      "Q2": 630,
+      "Q3": 543,
+      "Q4": 564,
+      "Q5": 586,
+      "Q6": 556,
+      "Q7": 548
+    },
+    "all_total": 5656
+  }
+}

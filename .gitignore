@@ -1,0 +1,19 @@
+# Protect raw social media data from accidental public upload
+local_data/
+raw/
+*member_1_zh*.csv
+*member_2_en*.csv
+*merged_all_corpus*.csv
+*merged_zh_corpus*.csv
+*classified_corpus*.csv
+*clean_organic_corpus*.csv
+*relevant_all_corpus*.csv
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.log
+_tmp_verify/

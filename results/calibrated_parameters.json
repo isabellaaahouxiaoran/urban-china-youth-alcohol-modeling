@@ -1,0 +1,491 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "workstream": "WS1_Literature_and_Epidemiology",
+    "project_title": "Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China",
+    "epistemological_rule": "Empirical statistics (section 'empirical_statistics') are strictly separated from dimensionless model calibration bounds (sections 'ws3_dynamical_and_utility_calibration' and 'ws4_ahp_lagrange_and_pilot_calibration'). Zero fabricated statistics or citations."
+  },
+  "original_paper_audit": {
+    "critical_corrections": [
+      {
+        "id": "AUDIT_POLICY_2020",
+        "severity": "critical",
+        "original_claim": "The last significant policy change by the government to reduce teenage drinking was setting the legal drinking age to 18 years old during 2006 in the Law on Protection of Minors (Sec. 1, L24).",
+        "corrected_fact": "China enacted a major revision of the Law on the Protection of Minors on October 17, 2020 (effective June 1, 2021): Art. 17(4) prohibits parents/guardians from allowing or instigating minors to drink; Art. 59 bans alcohol retail outlets near schools/kindergartens, prohibits sales to minors, mandates warning signage and ID checks, and bans drinking in minor venues; Art. 123 sets fines up to RMB 50,000 (or RMB 50,000-500,000 and license revocation for serious violations). China also enacted the 2015 Advertising Law (Arts. 23 & 40) and October 2021 MOE curriculum guidelines.",
+        "source": "NPC Standing Committee (2020), Law of the PRC on the Protection of Minors (effective June 1, 2021)"
+      },
+      {
+        "id": "AUDIT_SINGER_1992",
+        "severity": "minor_bibliographic",
+        "original_claim": "Why did Juan Garcia Have a Drinking Problem? (Sec. 1, L22)",
+        "corrected_fact": "Exact title is 'Why does Juan García have a drinking problem? The perspective of critical medical anthropology', Medical Anthropology, 14(1), 77-108 (1992).",
+        "doi": "10.1080/01459740.1992.9966067"
+      },
+      {
+        "id": "AUDIT_GRANT_DAWSON_1997",
+        "severity": "verified_with_precision_note",
+        "original_claim": "Youth who begin drinking before age 15 are four times more likely to develop alcohol dependence than those who begin drinking at or after age 21 (Grant & Dawson, 1997; NRC/IOM, 2004).",
+        "corrected_fact": "Verified: Grant & Dawson (1997) reported >40% lifetime DSM-IV alcohol dependence for initiation <=14 yrs vs ~10% for >=20 yrs (~4x), summarized by NRC/IOM (2004, DOI: 10.17226/10729) for <15 vs >=21. Replicated in NESARC (Hingson et al., 2006, DOI: 10.1001/archpedi.160.7.739): 47% (<=14) vs 9% (>=21).",
+        "doi": "10.1016/S0899-3289(97)90009-2"
+      },
+      {
+        "id": "AUDIT_MOE_2021",
+        "severity": "moderate_institutional",
+        "original_claim": "health textbook Life Safety and Health Education for primary and secondary schools (Sec. 6, L102)",
+        "corrected_fact": "MOE issued national curriculum guidelines 'Guidelines for Incorporating Life Safety and Health Education into Primary and Secondary School Curricula' (Doc. 教材函〔2021〕3号, Oct 26, 2021; 5 domains, 30 core points), primarily embedded in Physical Education & Health rather than a single standalone textbook. Explicitly includes middle-school refusal and high-school harm-mechanism requirements; the core weakness is didactic delivery and exam marginalization.",
+        "source": "Ministry of Education of the PRC (2021)"
+      },
+      {
+        "id": "AUDIT_NIAAA_PHRASING",
+        "severity": "moderate_scientific",
+        "original_claim": "teenagers are hard-wired for alcohol (Sec. 5, L88)",
+        "corrected_fact": "Reframe via dual-systems/imbalance neurodevelopment: protracted prefrontal cortex maturation into mid-20s combined with heightened mesolimbic reward sensitivity and reduced sensitivity to alcohol's aversive sedative cues creates heightened vulnerability (not alcohol-specific hard-wiring).",
+        "url": "https://www.niaaa.nih.gov/publications/alcohol-and-adolescent-brain"
+      },
+      {
+        "id": "AUDIT_INTERNAL_CONTRADICTIONS",
+        "severity": "structural",
+        "items": [
+          "Sec. 4 (L74) vs Sec. 10 (L146) risk-perception contradiction -> resolved as acute/stereotypical awareness vs chronic risk blindness.",
+          "Sec. 7/10 (Art Competition) vs Sec. 8 (Influencer/Social Media/Mocktails) mismatch -> resolved via WS4 multi-channel portfolio.",
+          "Sec. 2 & 4 'Casual Loop Diagram' typo -> 'Causal Loop Diagram'.",
+          "Sec. 1 Fig. 2 caption ('student with diabetes') mismatched with preceding obesity narrative.",
+          "Sec. 5 vs Sec. 9 problem-statement iteration numbering mismatch."
+        ]
+      }
+    ]
+  },
+  "legal_policy_timeline_china": [
+    {
+      "year": 2005,
+      "effective_date": "2006-01-01",
+      "law": "Measures for the Administration of Alcohol Circulation (Ministry of Commerce Order No. 25)",
+      "key_provisions": "Alcohol circulation registration, traceability, and prohibition of retail alcohol sales to minors."
+    },
+    {
+      "year": 2006,
+      "effective_date": "2007-06-01",
+      "law": "Law on the Protection of Minors (2006 Revision, Art. 37)",
+      "key_provisions": "Prohibited selling tobacco/alcohol to minors (<18), required prominent signage and ID checks, banned smoking/drinking in schools and minor venues."
+    },
+    {
+      "year": 2015,
+      "effective_date": "2015-09-01",
+      "law": "Advertising Law of the PRC (2015 Revision, Arts. 23 & 40)",
+      "key_provisions": "Art. 23 prohibits alcohol ads inducing drinking, showing drinking acts, or claiming stress/health benefits; Art. 40 bans alcohol ads in mass media directed at minors."
+    },
+    {
+      "year": 2020,
+      "effective_date": "2021-06-01",
+      "law": "Law on the Protection of Minors (2020 Second Revision, Arts. 17, 59, 123)",
+      "key_provisions": "Art. 17(4) forbids parents/guardians from allowing or instigating minor drinking; Art. 59 bans alcohol retail outlets near schools/kindergartens, prohibits sales to minors, mandates warning signs and ID checks, and bans drinking in minor venues; Art. 123 imposes fines up to RMB 50,000 (RMB 50,000-500,000 and license revocation for serious violations)."
+    },
+    {
+      "year": 2021,
+      "effective_date": "2021-10-26",
+      "law": "MOE Guidelines for Incorporating Life Safety and Health Education into Primary and Secondary School Curricula (教材函〔2021〕3号)",
+      "key_provisions": "5 domains, 30 core points integrated via PE & Health; middle school requires refusing drinking/smoking/drugs; high school requires deep understanding of physiological harm mechanisms of alcohol."
+    }
+  ],
+  "empirical_statistics": {
+    "verification_status": "empirically_verified_primary_or_meta_analytic",
+    "china_adolescent_epidemiology": {
+      "national_2021_lifetime_prevalence": {
+        "value": 0.441,
+        "unit": "proportion",
+        "sample_size": 57336,
+        "population": "China national students grades 7-12 (ages 13-18; 59.4% urban, 48.3% female)",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_past_year_prevalence": {
+        "value": 0.327,
+        "unit": "proportion",
+        "sample_size": 57336,
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_past_30d_prevalence": {
+        "value": 0.112,
+        "unit": "proportion",
+        "sample_size": 57336,
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_drunkenness_lifetime": {
+        "value": 0.121,
+        "unit": "proportion",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_drunkenness_past_year": {
+        "value": 0.059,
+        "unit": "proportion",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_drunkenness_past_30d": {
+        "value": 0.016,
+        "unit": "proportion",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_early_initiation_age_le_13": {
+        "value": 0.312,
+        "unit": "proportion",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_context_family_gatherings": {
+        "value": 0.510,
+        "unit": "proportion_of_drinking_episodes",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_location_private_homes": {
+        "value": 0.689,
+        "unit": "proportion_of_drinking_locations",
+        "year": 2021,
+        "source": "Huang et al. (2025/2026), World Journal of Pediatrics",
+        "doi": "10.1007/s12519-025-00994-4"
+      },
+      "national_2021_pro_alcohol_ad_exposure_overall": {
+        "value": 0.668,
+        "unit": "proportion_past_30d",
+        "channels": {
+          "tv": 0.518,
+          "internet": 0.436,
+          "outdoor_billboards": 0.420
+        },
+        "among_current_drinkers": 0.801,
+        "sample_size": 57336,
+        "year": 2021,
+        "source": "Ji et al. (2024), American Journal of Public Health",
+        "doi": "10.2105/AJPH.2024.307680"
+      },
+      "shenzhen_urban_past_year_prevalence": {
+        "value": 0.2607,
+        "unit": "proportion",
+        "sample_size": 2505,
+        "mean_age": 14.36,
+        "population": "Bao'an District, Shenzhen urban middle/high school adolescents (ages 12-17)",
+        "sleep_disturbance_odds_ratio": 1.89,
+        "year": 2021,
+        "source": "Liu et al. (2025), Frontiers in Public Health",
+        "doi": "10.3389/fpubh.2025.1564292"
+      },
+      "meta_analysis_2007_2015_past_30d": {
+        "middle_school_male": 0.236,
+        "middle_school_female": 0.153,
+        "high_school_male": 0.365,
+        "high_school_female": 0.212,
+        "vocational_high_school_male": 0.447,
+        "vocational_high_school_female": 0.288,
+        "studies_included": 26,
+        "unit": "proportion",
+        "source": "Feng & Newman (2016), Archives of Public Health",
+        "doi": "10.1186/s13690-016-0157-5"
+      }
+    },
+    "china_adult_burden_context": {
+      "aud_12_month_prevalence": {
+        "value": 0.018,
+        "unit": "proportion",
+        "source": "Huang et al. (2019), The Lancet Psychiatry",
+        "doi": "10.1016/S2215-0366(18)30511-X"
+      },
+      "aud_lifetime_prevalence": {
+        "value": 0.044,
+        "unit": "proportion",
+        "source": "Huang et al. (2019), The Lancet Psychiatry",
+        "doi": "10.1016/S2215-0366(18)30511-X"
+      },
+      "ckb_diseases_positively_associated_men": {
+        "value": 61,
+        "newly_linked_beyond_who_list": 33,
+        "cohort_size": 512000,
+        "followup_years": 12,
+        "source": "Im et al. (2023), Nature Medicine",
+        "doi": "10.1038/s41591-023-02383-8"
+      },
+      "gbd_2020_global_harmful_drinkers_age_15_39_share": {
+        "value": 0.591,
+        "male_share": 0.769,
+        "tmrel_ages_15_39": "near_zero",
+        "source": "GBD 2020 Alcohol Collaborators (2022), The Lancet",
+        "doi": "10.1016/S0140-6736(22)00847-9"
+      },
+      "who_2024_global_deaths_annual": {
+        "value": 2600000,
+        "share_of_all_deaths": 0.047,
+        "global_youth_15_19_current_drinking": 0.22,
+        "global_per_capita_litres_2019": 5.5,
+        "source": "WHO (2024), Global Status Report on Alcohol and Health and Treatment of Substance Use Disorders"
+      }
+    },
+    "western_adolescent_benchmarks": {
+      "us_yrbs_2023": {
+        "current_30d_overall": 0.22,
+        "current_30d_female": 0.24,
+        "current_30d_male": 0.20,
+        "first_drink_before_age_13": 0.133,
+        "historical_2013_current_30d": 0.35,
+        "population": "U.S. high school students (Grades 9-12)",
+        "source": "CDC (2024), YRBS Data Summary & Trends Report: 2013-2023"
+      },
+      "us_mtf_2024": {
+        "past_12m_8th_grade": 0.13,
+        "past_12m_10th_grade": 0.26,
+        "past_12m_12th_grade": 0.42,
+        "binge_2wk_8th_grade": 0.023,
+        "binge_2wk_10th_grade": 0.075,
+        "binge_2wk_12th_grade": 0.15,
+        "source": "Miech et al. (2024), Monitoring the Future, University of Michigan / NIDA"
+      },
+      "europe_espad_2024": {
+        "lifetime_prevalence": 0.73,
+        "lifetime_2019": 0.82,
+        "past_30d_prevalence": 0.42,
+        "past_30d_2019": 0.48,
+        "hed_past_30d": 0.31,
+        "hed_2019": 0.35,
+        "countries": 37,
+        "population": "European students aged 15-16",
+        "source": "ESPAD Group / EUDA (2025), ESPAD Report 2024"
+      }
+    },
+    "developmental_neuroscience_and_risk": {
+      "early_onset_dependence_risk_nlaes_1997": {
+        "onset_le_14_lifetime_dependence": 0.40,
+        "onset_ge_20_lifetime_dependence": 0.10,
+        "relative_risk_ratio": 4.0,
+        "source": "Grant & Dawson (1997), Journal of Substance Abuse; NRC/IOM (2004)",
+        "doi": "10.1016/S0899-3289(97)90009-2"
+      },
+      "early_onset_dependence_risk_nesarc_2006": {
+        "onset_le_14_lifetime_dependence": 0.47,
+        "onset_ge_21_lifetime_dependence": 0.09,
+        "unadjusted_ratio": 5.22,
+        "sample_size": 43093,
+        "source": "Hingson, Heeren, & Winter (2006), Arch Pediatr Adolesc Med",
+        "doi": "10.1001/archpedi.160.7.739"
+      },
+      "delay_discounting_addiction_meta_correlation": {
+        "r": 0.14,
+        "p_value": "<1e-14",
+        "source": "Amlung et al. (2017), Addiction",
+        "doi": "10.1111/add.13535"
+      },
+      "pfc_maturation_completion_age_years": {
+        "value": 25,
+        "range": [24, 26],
+        "source": "NIAAA, Alcohol and the Adolescent Brain; Casey et al. (2008); Spear (2018)"
+      }
+    },
+    "intervention_effect_sizes": {
+      "school_based_rct_overall_hedges_g": {
+        "value": 0.22,
+        "p_value": "<0.01",
+        "note": "Continuous outcomes across school RCTs; interactive/skills programs drive efficacy while passive didactic lectures yield near-zero effects.",
+        "source": "Strøm et al. (2014), Subst Abuse Treat Prev Policy",
+        "doi": "10.1186/1747-597X-9-48"
+      },
+      "peer_led_alcohol_prevention_or": {
+        "odds_ratio": 0.80,
+        "ci_95": [0.65, 0.99],
+        "p_value": 0.036,
+        "source": "MacArthur et al. (2016), Addiction",
+        "doi": "10.1111/add.13224"
+      },
+      "social_norms_info_alone_smd": {
+        "value": -0.08,
+        "note": "Small drinking-quantity SMD; authors noted minimal practical impact standalone.",
+        "source": "Foxcroft et al. (2015), Cochrane Database Syst Rev",
+        "doi": "10.1002/14651858.CD006748.pub4"
+      },
+      "sfas_substance_free_reinforcement_within_d": {
+        "short_term_problem_dw": 0.98,
+        "durable_followup_months": 16,
+        "note": "Behavioral economic Substance-Free Activity Session (SFAS) supplement; strongest gains in low baseline substance-free reinforcement subgroups.",
+        "source": "Murphy et al. (2012, 2019), Journal of Consulting and Clinical Psychology",
+        "doi": "10.1037/ccp0000412"
+      },
+      "retail_enhanced_enforcement_sales_reduction": {
+        "median_reduction_proportion": 0.42,
+        "note": "Reduces commercial sales to minors, but does not directly address China's 68.9% private-home consumption context.",
+        "source": "Elder et al. (2007), Community Preventive Services Task Force",
+        "doi": "10.15620/cdc/164159"
+      }
+    }
+  },
+  "ws3_dynamical_and_utility_calibration": {
+    "parameter_type": "dimensionless_model_calibration_range",
+    "usage_note": "Derived for 4D CLD ODE stability/bifurcation analysis and Allostasis/PFC utility modeling. Sweep across [min, max] in Monte Carlo sensitivity checks; do not report these bounds as raw empirical measurements.",
+    "parameters": {
+      "alpha_N_cultural_normalization_coupling": {
+        "symbol": "alpha_N",
+        "min": 0.35,
+        "nominal": 0.55,
+        "max": 0.75,
+        "empirical_anchor": "51.0% family gatherings, 68.9% home drinking (Huang et al., 2025/2026); 66.8% ad exposure (Ji et al., 2024)"
+      },
+      "gamma_NR_norm_risk_suppression": {
+        "symbol": "gamma_NR",
+        "min": 0.30,
+        "nominal": 0.50,
+        "max": 0.70,
+        "empirical_anchor": "31.2% early onset <=13 yrs paired with suppressed perceived chronic harm"
+      },
+      "phi_PFC_adolescent": {
+        "symbol": "phi_PFC_teen",
+        "min": 0.30,
+        "nominal": 0.45,
+        "max": 0.65,
+        "adult_reference": [0.80, 0.90, 1.00],
+        "empirical_anchor": "Delayed PFC maturation until mid-20s (NIAAA; Steinberg, 2008; Casey et al., 2008)"
+      },
+      "beta_D_escalation_early_onset": {
+        "symbol": "beta_D_early",
+        "min": 0.25,
+        "nominal": 0.40,
+        "max": 0.65,
+        "adult_onset_reference": [0.06, 0.10, 0.16],
+        "empirical_anchor": "~4x-5.2x adult dependence multiplier for onset <=14 vs >=21 (Grant & Dawson, 1997; Hingson et al., 2006)"
+      },
+      "k_disc_adolescent_per_year": {
+        "symbol": "k_disc_teen",
+        "min": 0.15,
+        "nominal": 0.30,
+        "max": 0.55,
+        "adult_reference": [0.03, 0.06, 0.10],
+        "empirical_anchor": "Steeper adolescent delay discounting (Steinberg et al., 2009; Bickel et al., 2014; Amlung et al., 2017 r=0.14)"
+      },
+      "tau_chronic_horizon_years": {
+        "symbol": "tau_chronic",
+        "min": 10,
+        "nominal": 15,
+        "max": 25,
+        "empirical_anchor": "Lag from teen initiation to adult AUD / CKB chronic disease onset (Im et al., 2023; Huang et al., 2019)"
+      },
+      "eta_didactic_passive_info": {
+        "symbol": "eta_didactic",
+        "min": 0.02,
+        "nominal": 0.06,
+        "max": 0.12,
+        "empirical_anchor": "Near-zero behavioral efficacy of didactic/info-only curricula (Foxcroft & Tsertsvadze, 2011; Onrust et al., 2016)"
+      },
+      "eta_create_self_persuasion": {
+        "symbol": "eta_create",
+        "min": 0.20,
+        "nominal": 0.35,
+        "max": 0.50,
+        "empirical_anchor": "Self-persuasion & participatory arts internalization (Aronson, 1999; Loman et al., 2018; Bungay & Vella-Burrows, 2013)"
+      },
+      "eta_peer_norm_shift": {
+        "symbol": "eta_peer",
+        "min": 0.15,
+        "nominal": 0.25,
+        "max": 0.38,
+        "empirical_anchor": "Peer-led alcohol prevention OR=0.80 (MacArthur et al., 2016); influencer amplification (Kostygina et al., 2020)"
+      },
+      "sigma_sub_behavioral_alternative": {
+        "symbol": "sigma_sub",
+        "min": 0.18,
+        "nominal": 0.32,
+        "max": 0.48,
+        "empirical_anchor": "Substance-free reinforcement substitution (Murphy et al., 2012, 2019; Acuff et al., 2019)"
+      },
+      "psi_syn_cross_channel_synergy": {
+        "symbol": "psi_syn",
+        "min": 0.10,
+        "nominal": 0.22,
+        "max": 0.35,
+        "empirical_anchor": "Multi-component prevention synergy (Foxcroft & Tsertsvadze, 2011 CD009307)"
+      },
+      "delta_decay_participatory": {
+        "symbol": "delta_part",
+        "min": 0.08,
+        "nominal": 0.15,
+        "max": 0.30,
+        "standalone_viral_reference": [0.35, 0.55, 0.75],
+        "empirical_anchor": "16-month durability of SFAS/participatory vs short-lived viral/spot-check effects"
+      }
+    }
+  },
+  "ws4_ahp_lagrange_and_pilot_calibration": {
+    "parameter_type": "decision_and_portfolio_calibration_range",
+    "ethical_constraints": {
+      "w_alcohol_distributors": 0.0,
+      "rationale": "Explicitly codifies original paper Section 10 (L154) prioritization of adolescent health over alcohol seller profit."
+    },
+    "interventions": {
+      "art_competition_exhibition": {
+        "effect_size_d_equiv": [0.22, 0.32, 0.45],
+        "urban_reach_prop": [0.15, 0.28, 0.45],
+        "relative_cost_index_1_to_10": 2.5,
+        "student_feasibility_0_to_1": 0.88,
+        "decay_half_life_months": [9, 13, 18],
+        "mechanism": "Self-persuasion & chronic-risk cognitive internalization (Aronson, 1999; Loman et al., 2018; Bungay & Vella-Burrows, 2013)"
+      },
+      "social_media_peer_challenge": {
+        "effect_size_d_equiv": [0.10, 0.18, 0.28],
+        "urban_reach_prop": [0.55, 0.75, 0.90],
+        "relative_cost_index_1_to_10": 1.0,
+        "student_feasibility_0_to_1": 0.95,
+        "decay_half_life_months": [1.5, 2.5, 4.0],
+        "mechanism": "Peer-led norm diffusion (MacArthur et al., 2016 OR=0.80) moderated by short attention half-life"
+      },
+      "mocktail_zero_proof_workshops": {
+        "effect_size_d_equiv": [0.20, 0.30, 0.42],
+        "urban_reach_prop": [0.10, 0.20, 0.32],
+        "relative_cost_index_1_to_10": 3.5,
+        "student_feasibility_0_to_1": 0.72,
+        "decay_half_life_months": [6, 10, 14],
+        "mechanism": "Immediate allostatic/social substance-free reinforcement (Murphy et al., 2012, 2019; Acuff et al., 2019); framed as botanical/tea craft to avoid alcohol-cue mimicry (Holmes et al., 2022)"
+      },
+      "influencer_celebrity_partnerships": {
+        "effect_size_d_equiv": [0.18, 0.28, 0.40],
+        "urban_reach_prop": [0.70, 0.85, 0.95],
+        "relative_cost_index_1_to_10": 9.0,
+        "student_feasibility_0_to_1": 0.18,
+        "decay_half_life_months": [3, 5, 7],
+        "mechanism": "Mass youth/parent parasocial credibility and reach (Kostygina et al., 2020; Hoffman & Tan, 2013, 2015)"
+      },
+      "school_curriculum_interactive_upgrade": {
+        "effect_size_d_equiv": [0.08, 0.18, 0.26],
+        "urban_reach_prop": [0.80, 0.92, 0.98],
+        "relative_cost_index_1_to_10": 2.0,
+        "student_feasibility_0_to_1": 0.55,
+        "decay_half_life_months": [4, 6, 9],
+        "mechanism": "Upgrading 2021 MOE Life Safety & Health Education from didactic to interactive (Strøm et al., 2014 g=0.22; Onrust et al., 2016)"
+      },
+      "retail_age_enforcement_art59": {
+        "effect_size_d_equiv": [0.12, 0.20, 0.30],
+        "urban_reach_prop": [0.30, 0.45, 0.60],
+        "relative_cost_index_1_to_10": 7.5,
+        "student_feasibility_0_to_1": 0.10,
+        "decay_half_life_months": [2, 4, 6],
+        "mechanism": "Enhanced retail compliance checks (Elder et al., 2007 42% sales drop), capped by 68.9% private-home supply (Huang et al., 2025/2026)"
+      }
+    },
+    "shenzhen_pilot_statistical_design_anchors": {
+      "baseline_past_year_drinking_shenzhen": 0.2607,
+      "baseline_past_year_drinking_national_hs": 0.327,
+      "baseline_early_initiation_le_13": 0.312,
+      "target_alpha": 0.05,
+      "target_power": 0.80,
+      "target_standardized_awareness_effect_d": [0.30, 0.35],
+      "target_past_year_behavior_mde_pp": [0.06, 0.08],
+      "followup_window_months": [6, 12],
+      "empirical_source": "Liu et al. (2025), Frontiers in Public Health (Shenzhen N=2,505); Huang et al. (2025/2026), World J Pediatr (National N=57,336)"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China"
+message: "If you use this working paper, code, or modeling framework, please cite it as below."
+type: software
+authors:
+  - family-names: "Hou"
+    given-names: "Isabella"
+    affiliation: "BASIS International School Shenzhen"
+    website: "https://xiaoranhou.com/"
+  - family-names: "Wang"
+    given-names: "Karina"
+    affiliation: "BASIS International School Shenzhen"
+  - family-names: "Zheng"
+    given-names: "Nicole"
+    affiliation: "BASIS International School Shenzhen"
+  - family-names: "Lin"
+    given-names: "QiQi"
+    affiliation: "BASIS International School Shenzhen"
+  - family-names: "Li"
+    given-names: "Victor"
+    affiliation: "BASIS International School Shenzhen"
+  - family-names: "Zhao"
+    given-names: "Yinching"
+    affiliation: "BASIS International School Shenzhen"
+version: "1.0.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/isabellaaahouxiaoran/urban-china-youth-alcohol-modeling"
+license: MIT
+keywords:
+  - adolescent alcohol use
+  - urban China
+  - singular value decomposition
+  - computational social science
+  - nonlinear dynamical systems
+  - bifurcation analysis
+  - analytic hierarchy process
+  - portfolio optimization
+  - public health
+abstract: >-
+  Working paper and reproducible pure-Python/NumPy research archive combining a
+  5,755-record bilingual social media screening and 9-dimension SVD analysis
+  (3,622 clean organic Zhihu, Xiaohongshu, and Reddit records), a 4D nonlinear
+  dynamical systems model with Jacobian eigenvalue bifurcation and 1,000-trial
+  Latin Hypercube Monte Carlo stress testing, an allostasis-prefrontal utility
+  calculus model proving super-additive intervention synergy, and an ethically
+  constrained AHP-Lagrange portfolio optimization with matched-school pilot
+  power calculations for urban Shenzhen.

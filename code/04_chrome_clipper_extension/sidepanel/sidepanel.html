@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corpus Clipper — BASIS Shenzhen (2-Member)</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Corpus Clipper</h1>
+      <span class="subtitle">双人极速社媒采集器 · BASIS SZ</span>
+    </div>
+    <div class="count-pill" id="totalCountPill">0 条</div>
+  </header>
+
+  <main class="container">
+    <!-- 1. 2-Member Role Selector -->
+    <section class="card">
+      <div class="row-between">
+        <label for="memberSelect" class="field-label">当前分工身份（2 人模式）</label>
+        <span class="muted" id="targetGoalLabel">已完成 0 / 250 条</span>
+      </div>
+      <select id="memberSelect" class="select-input">
+        <option value="ZH">队员 1 — 中文组 (知乎/小红书/微博/B站 · 目标 250 条)</option>
+        <option value="EN">队员 2 — 英文组 (Reddit/Quora · 目标 250 条)</option>
+      </select>
+    </section>
+
+    <!-- 2. Q1-Q7 Quota Progress & Multi-Platform 1-Click Search Launcher -->
+    <section class="card">
+      <div class="row-between">
+        <span class="field-label">关键词组配额 (点击切换 Q1–Q7)</span>
+        <span class="muted">每组均衡防偏倚</span>
+      </div>
+      <div id="quotaGrid" class="quota-grid" role="radiogroup" aria-label="Query Cluster"></div>
+      <div id="queryHint" class="query-hint"></div>
+      <div id="searchButtons" class="search-btn-row"></div>
+    </section>
+
+    <!-- 3. One-Click Capture Bar (Single + Multi-Answer Batch) -->
+    <section class="capture-bar">
+      <div class="capture-btn-grid">
+        <button type="button" id="grabBtn" class="btn-primary">
+          抓取单条 / 选中文本 (Alt+Shift+C)
+        </button>
+        <button type="button" id="batchGrabBtn" class="btn-secondary">
+          批量提取本页多条回答
+        </button>
+      </div>
+      <div id="statusBanner" class="status-banner" role="status" aria-live="polite">
+        用法：单帖划选按 Alt+Shift+C；知乎/Reddit 多回答页直接点「批量提取本页多条回答」，自动过滤广告和短评！
+      </div>
+    </section>
+
+    <!-- 3b. Batch Candidate Preview Drawer (Shown when multi-answer extraction runs) -->
+    <section id="batchSection" class="card batch-card hidden">
+      <div class="row-between">
+        <span class="field-label" id="batchSummaryTitle">本页合格回答预览</span>
+        <button type="button" id="closeBatchBtn" class="btn-link">收起</button>
+      </div>
+      <div class="muted" id="batchCapHint">科研防偏倚提示：同一问题建议最多勾选 5 条高质量回答（已默认预选前 5 条，自动过滤广告、重复和字数不足的短评）。</div>
+      <div id="batchList" class="batch-list"></div>
+      <div class="form-actions">
+        <button type="button" id="saveBatchBtn" class="btn-primary">一键保存已勾选 (0 条)</button>
+        <button type="button" id="toggleAllBatchBtn" class="btn-secondary">全选/反选</button>
+      </div>
+    </section>
+
+    <!-- 4. Auto-Filled Review & Save Form -->
+    <form id="clipForm" class="card form-card" novalidate>
+      <div class="grid-3">
+        <div>
+          <label for="docIdInput" class="field-label">编号</label>
+          <input id="docIdInput" type="text" class="text-input mono" required />
+        </div>
+        <div>
+          <label for="langSelect" class="field-label">语言</label>
+          <select id="langSelect" class="select-input">
+            <option value="zh">zh</option>
+            <option value="en">en</option>
+          </select>
+        </div>
+        <div>
+          <label for="yearInput" class="field-label">年份</label>
+          <input id="yearInput" type="text" class="text-input mono" placeholder="2024" maxlength="4" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label for="platformInput" class="field-label">平台</label>
+          <input id="platformInput" type="text" class="text-input" placeholder="Zhihu / Xiaohongshu / Reddit..." required />
+        </div>
+        <div>
+          <label for="clusterSelect" class="field-label">关键词组</label>
+          <select id="clusterSelect" class="select-input">
+            <option value="Q1">Q1 开放动机</option>
+            <option value="Q2">Q2 家庭/节日</option>
+            <option value="Q3">Q3 酒桌/地位</option>
+            <option value="Q4">Q4 同伴/派对</option>
+            <option value="Q5">Q5 叛逆/果酒</option>
+            <option value="Q6">Q6 压力/解压</option>
+            <option value="Q7">Q7 危害/法律</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <div class="row-between">
+          <label for="urlInput" class="field-label">公开链接 (source_url)</label>
+          <span id="dupBadge" class="badge hidden">重复链接</span>
+        </div>
+        <input id="urlInput" type="url" class="text-input mono small-text" placeholder="https://..." required />
+      </div>
+
+      <div>
+        <label for="titleInput" class="field-label">标题 / 主题 (title_or_context)</label>
+        <input id="titleInput" type="text" class="text-input" placeholder="自动读取网页标题" required />
+      </div>
+
+      <div>
+        <div class="row-between">
+          <label for="textInput" class="field-label">脱敏正文 (text_excerpt)</label>
+          <span id="lengthBadge" class="badge">0 字</span>
+        </div>
+        <textarea id="textInput" rows="5" class="textarea-input" placeholder="自动读取选中段落或主帖正文，自动单行化并脱敏 @用户名 / 校名"></textarea>
+        <div class="row-between micro-bar">
+          <span id="piiInfo" class="muted">自动脱敏就绪</span>
+          <button type="button" id="cleanPiiBtn" class="btn-link">再次清理换行与脱敏</button>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" id="saveBtn" class="btn-primary">保存条目 (Ctrl/⌘+Enter)</button>
+        <button type="button" id="resetFormBtn" class="btn-secondary">清空</button>
+      </div>
+    </form>
+
+    <!-- 5. Export / Import & Saved Records -->
+    <section class="card">
+      <div class="row-between">
+        <span class="field-label">已采集记录 (<span id="savedCountInline">0</span>)</span>
+        <div class="btn-group">
+          <button type="button" id="importCsvBtn" class="btn-secondary small">导入 CSV</button>
+          <button type="button" id="exportCsvBtn" class="btn-primary small">导出 CSV</button>
+        </div>
+      </div>
+      <input type="file" id="importFileInput" accept=".csv,text/csv" class="hidden" />
+
+      <div id="recordsList" class="records-list">
+        <div class="empty-state">尚未保存条目。点击上方平台快捷按钮开搜，划选正文按 Alt+Shift+C 即可秒录。</div>
+      </div>
+
+      <div class="footer-tools">
+        <button type="button" id="clearAllBtn" class="btn-danger-link">清空本组全部记录</button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="confirmClearDialog" class="confirm-dialog">
+    <h3>确认清空全部记录？</h3>
+    <p>建议先点击「导出 CSV」备份。清空后无法恢复。</p>
+    <div class="dialog-actions">
+      <button type="button" id="cancelClearBtn" class="btn-secondary">取消</button>
+      <button type="button" id="confirmClearBtn" class="btn-primary">确认清空</button>
+    </div>
+  </dialog>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

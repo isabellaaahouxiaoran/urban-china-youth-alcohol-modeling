@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "project": "Addressing Teenage Alcohol Use in Urban China (WS4: Decision & Optimization Analysis)",
+    "city_context": "Shenzhen, China (Tier-1 Urban Baseline)",
+    "currency": "RMB (CNY)",
+    "random_seed": 42,
+    "notes": "Distinguishes empirical Shenzhen/China public benchmarks from explicit model calibration parameters. Team AHP judgments can replace baseline_pairwise_matrix via Aczel-Saaty geometric mean aggregation."
+  },
+  "empirical_cost_benchmarks_rmb": {
+    "art_exhibition": {
+      "public_venue_shenzhen_cultural_center_or_community": [0, 0],
+      "kt_board_mount_per_work": [15, 30],
+      "reusable_a3_aluminum_frame_per_work": [20, 35],
+      "reusable_a2_aluminum_frame_per_work": [40, 70],
+      "signage_backdrop_total": [300, 600],
+      "small_50_work_exhibition_total": [1600, 3800],
+      "sources": [
+        "Shenzhen Municipal Cultural Center & Futian District Public Cultural & Sports Development Center 'Shared Citizen Exhibition Hall' public-welfare venue policy",
+        "Tier-1 China exhibition printing/framing market reference ranges (2024-2025)"
+      ]
+    },
+    "social_media_campaign": {
+      "douyin_dou_plus_min_topup": 100,
+      "douyin_dou_plus_untargeted_views_per_100_rmb": [4000, 5000],
+      "douyin_dou_plus_targeted_views_per_100_rmb": [2000, 2500],
+      "campus_wechat_small_account_post": [50, 200],
+      "campus_wechat_regional_hub_post": [300, 1000],
+      "tencent_wechat_official_ad_cpm": [15, 45],
+      "sources": [
+        "Douyin DOU+ official promotion rate benchmarks (2024-2025)",
+        "WeChat Official Account / Tencent Ads & campus media rate benchmarks (2024-2025)"
+      ]
+    },
+    "mocktail_mixology_workshop": {
+      "basic_consumables_per_student": [5.0, 8.0],
+      "refined_workshop_consumables_per_student": [8.0, 15.0],
+      "itemized_2_drinks_per_student": [6.5, 11.0],
+      "planning_unit_cost_all_in_per_student": 12.0,
+      "sources": [
+        "Shenzhen campus mocktail DIY material procurement benchmarks (soda, juice, flavored syrup, fresh citrus/mint, cups)"
+      ]
+    },
+    "infeasible_benchmarks": {
+      "douyin_mid_kol_single_video": [100000, 300000],
+      "douyin_head_kol_10m_single_video": [500000, 800000],
+      "xingtu_platform_fee_pct": 0.05,
+      "minor_protection_law_art123_standard_fine_max": 50000,
+      "minor_protection_law_art123_severe_fine_range": [50000, 500000],
+      "sources": [
+        "Douyin Xingtu (Juliang Xingtu) commercial KOL rate benchmarks (2024-2025)",
+        "Law of the People's Republic of China on the Protection of Minors (2020 Revision, effective June 1, 2021), Articles 17(4), 59 & 123",
+        "Huang et al. (2025/2026), World Journal of Pediatrics (N=57,336): 68.9% private-home drinking limits retail enforcement reach"
+      ]
+    }
+  },
+  "ahp_model": {
+    "saaty_ri_5": 1.12,
+    "cr_threshold": 0.10,
+    "criteria": [
+      {
+        "id": "C1",
+        "name": "Chronic Health Risk Salience",
+        "short_name": "Chronic Risk Salience",
+        "role": "impact",
+        "description": "Ability to communicate long-term chronic/neurodevelopmental harms beyond superficial prohibition."
+      },
+      {
+        "id": "C2",
+        "name": "Cultural & Social-Norm Resonance",
+        "short_name": "Cultural Resonance",
+        "role": "impact",
+        "description": "Alignment with and reframing of Chinese urban family-gathering and socializing (yingchou) drinking norms."
+      },
+      {
+        "id": "C3",
+        "name": "Youth Active Engagement & Peer Diffusion",
+        "short_name": "Youth Engagement",
+        "role": "impact",
+        "description": "Capacity to convert adolescents from passive recipients into active creators and peer norm-diffusers."
+      },
+      {
+        "id": "C4",
+        "name": "Student-Team Execution Feasibility",
+        "short_name": "Team Feasibility",
+        "role": "feasibility",
+        "description": "Practical executability by a 6-student high school team within realistic budget (~10,000 RMB), time (~360 hrs), and authority."
+      },
+      {
+        "id": "C5",
+        "name": "Continuity & Long-Term Persistence",
+        "short_name": "Long-Term Continuity",
+        "role": "impact",
+        "description": "Sustained behavioral/awareness influence beyond a single one-off event."
+      }
+    ],
+    "baseline_pairwise_matrix": [
+      [1.0, 1.0, 2.0, 2.0, 3.0],
+      [1.0, 1.0, 1.0, 2.0, 2.0],
+      [0.5, 1.0, 1.0, 1.0, 2.0],
+      [0.5, 0.5, 1.0, 1.0, 2.0],
+      [0.3333333333333333, 0.5, 0.5, 0.5, 1.0]
+    ],
+    "solutions": [
+      {
+        "id": "S1",
+        "name": "Teen Art Competition & Exhibition",
+        "short_name": "Teen Art Exhibition",
+        "category": "student_portfolio",
+        "scores": [8.6, 8.4, 8.8, 8.2, 8.4],
+        "rationale": "Active artistic creation internalizes chronic risk; public urban exhibition persists across weeks; executable with free Shenzhen public cultural venues."
+      },
+      {
+        "id": "S2",
+        "name": "Social Media Peer Challenge",
+        "short_name": "Social Media Challenge",
+        "category": "student_portfolio",
+        "scores": [7.2, 8.0, 9.0, 9.2, 7.2],
+        "rationale": "Highest feasibility and viral peer-nomination diffusion on WeChat/Douyin; multiple challenge rounds sustain engagement though per-view depth is shallower than art creation."
+      },
+      {
+        "id": "S3",
+        "name": "Mocktail Mixology Classes",
+        "short_name": "Mocktail Mixology",
+        "category": "student_portfolio",
+        "scores": [7.0, 8.8, 8.4, 7.6, 7.4],
+        "rationale": "Directly constructs a culturally enjoyable alcohol-free social ritual at ~12 RMB/student; hands-on skill persists socially though physical reach is bounded by workshop capacity."
+      },
+      {
+        "id": "S4",
+        "name": "Influencer & Celebrity Partnerships",
+        "short_name": "Celebrity Partnerships",
+        "category": "aspirational_low_feasibility",
+        "scores": [9.2, 9.0, 8.4, 1.5, 7.4],
+        "rationale": "Highest persuasive reach and emotional trust among teens (Section 8 top impact), but 100k-800k RMB commercial KOL fees or national-agency PSA gatekeeping make it infeasible for a 6-student team."
+      },
+      {
+        "id": "S5",
+        "name": "Parent Modeling Campaigns",
+        "short_name": "Parent Modeling",
+        "category": "existing_benchmark",
+        "scores": [4.5, 5.2, 3.5, 4.8, 5.8],
+        "rationale": "Constant household proximity, but undermined by entrenched adult festival/yingchou drinking norms and risk of counter-modeling backfire."
+      },
+      {
+        "id": "S6",
+        "name": "Health Textbook (Life Safety & Health Education)",
+        "short_name": "Health Textbook",
+        "category": "existing_benchmark",
+        "scores": [4.8, 2.8, 2.5, 5.0, 6.5],
+        "rationale": "Near-universal school coverage (MOE 2021 guideline), but didactic tone, diluted alcohol coverage, and passive reading fail to shift youth chronic-risk perception."
+      },
+      {
+        "id": "S7",
+        "name": "Community KTV/Bar Spot Checks",
+        "short_name": "KTV/Bar Spot Checks",
+        "category": "existing_benchmark",
+        "scores": [2.2, 3.2, 1.8, 2.0, 3.0],
+        "rationale": "Statutory enforcement under Minor Protection Law Art. 59/123 targets prohibition only, misses family-gathering first exposure, lacks tracking, and is outside student jurisdiction."
+      }
+    ],
+    "monte_carlo": {
+      "n_trials": 1000,
+      "uniform_jitter_pct": 0.20,
+      "dirichlet_concentration": 60.0
+    }
+  },
+  "stakeholder_ethical_model": {
+    "ethical_rule": "BME prioritization constraint (Original Paper Section 10): Teenager health strictly supersedes alcohol commercial profit; w_distributors = 0.0 is enforced.",
+    "governance_blend": {
+      "ahp_weight": 0.70,
+      "stakeholder_weight": 0.30
+    },
+    "stakeholders": [
+      {
+        "id": "ST1",
+        "name": "Teenagers",
+        "weight": 0.35,
+        "core_need": "Non-didactic chronic risk literacy, social belonging, and healthy coping alternatives."
+      },
+      {
+        "id": "ST2",
+        "name": "Parents & Families",
+        "weight": 0.22,
+        "core_need": "Culturally respectful youth protection without disrupting family celebration harmony."
+      },
+      {
+        "id": "ST3",
+        "name": "Schools & Educators",
+        "weight": 0.18,
+        "core_need": "Engaging, curriculum-aligned activities fulfilling MOE 2021 health education goals with low administrative burden."
+      },
+      {
+        "id": "ST4",
+        "name": "Public Health & Medical Professionals",
+        "weight": 0.15,
+        "core_need": "Evidence-based chronic & neurodevelopmental risk framing preventing early initiation (<15 yrs)."
+      },
+      {
+        "id": "ST5",
+        "name": "Policy Enforcers & Regulators",
+        "weight": 0.10,
+        "core_need": "Demand-side norm shifts improving compliance with Minor Protection Law Article 59."
+      },
+      {
+        "id": "ST6",
+        "name": "Alcohol Distributors & Venues",
+        "weight": 0.00,
+        "core_need": "Sustaining commercial beverage sales volume and brand normalization (EXPLICITLY EXCLUDED: w = 0)."
+      }
+    ],
+    "fulfillment_matrix_7x6": {
+      "S1": [8.8, 8.2, 8.6, 8.5, 7.6, 2.0],
+      "S2": [8.6, 7.0, 7.4, 7.4, 7.2, 2.2],
+      "S3": [8.7, 8.0, 7.8, 7.2, 7.0, 2.5],
+      "S4": [8.4, 7.6, 6.2, 8.2, 8.0, 1.5],
+      "S5": [4.2, 5.8, 5.0, 5.2, 5.4, 5.5],
+      "S6": [3.5, 5.0, 7.2, 5.4, 5.8, 7.8],
+      "S7": [2.6, 5.2, 4.4, 3.8, 7.6, 1.2]
+    }
+  },
+  "portfolio_optimization": {
+    "impact_unit": "Risk-Adjusted Effective Adolescent Units (RA-EAUs)",
+    "baseline_budget_rmb": 10000.0,
+    "baseline_hours": 360.0,
+    "team_size_students": 6,
+    "hours_per_student_semester": 60.0,
+    "budget_sweep_rmb": [3000, 4000, 5000, 6000, 7500, 10000, 12500, 15000, 20000, 25000, 30000],
+    "budget_sweep_dense_points": 55,
+    "hours_sweep": [180, 240, 300, 360, 480, 600],
+    "synergy_extension": {
+      "gamma_syn": 0.15,
+      "pair_indices": [0, 1],
+      "description": "Cross-channel digital-to-exhibition synergy between Teen Art Competition (i=1) and Social Media Challenge (i=2), modeling WeChat/Douyin amplification of art submissions and exhibition turnout (Original Paper Section 10)."
+    },
+    "channels": [
+      {
+        "id": "CH1",
+        "solution_id": "S1",
+        "name": "Teen Art Competition & Exhibition",
+        "short_name": "Art Exhibition",
+        "k": 2.00,
+        "alpha": 0.36,
+        "beta": 0.38,
+        "b0": 200.0,
+        "t0": 10.0,
+        "calibration_note": "Balanced cash (frames/printing/signage, free Shenzhen cultural venue) and high curation/docent labor; deepest chronic-risk internalization."
+      },
+      {
+        "id": "CH2",
+        "solution_id": "S2",
+        "name": "Social Media Peer Challenge",
+        "short_name": "Social Media",
+        "k": 4.50,
+        "alpha": 0.24,
+        "beta": 0.42,
+        "b0": 100.0,
+        "t0": 8.0,
+        "calibration_note": "High early cash efficiency via organic reach + DOU+ (100 RMB / 2,000-2,500 targeted views), rapid ad-spend diminishing returns, high creative/editing labor elasticity."
+      },
+      {
+        "id": "CH3",
+        "solution_id": "S3",
+        "name": "Mocktail Mixology Workshops",
+        "short_name": "Mocktail Classes",
+        "k": 1.65,
+        "alpha": 0.40,
+        "beta": 0.30,
+        "b0": 150.0,
+        "t0": 8.0,
+        "calibration_note": "Consumables-driven (~12 RMB/student all-in in Shenzhen) with high experiential depth per participant; physical session capacity limits scale."
+      }
+    ]
+  },
+  "pilot_evaluation_design": {
+    "city": "Shenzhen, China",
+    "target_grades": "Grades 10-11 (Senior High Year 1-2; ages 15-17)",
+    "waves": ["t0 (Baseline, Week 0)", "t1 (Post-Intervention, Week 12)", "t2 (3-Month Persistence Follow-Up, Week 24)"],
+    "alpha_two_sided": 0.05,
+    "target_power": 0.80,
+    "sensitivity_power": 0.90,
+    "effect_sizes_cohen_d": [0.30, 0.40, 0.50],
+    "cluster_sizes_m": [50, 80],
+    "default_cluster_size_m": 50,
+    "icc_values": [0.01, 0.02, 0.03, 0.05],
+    "default_icc": 0.02,
+    "panel_test_retest_r_baseline": 0.50,
+    "panel_test_retest_r_conservative": 0.30,
+    "attrition_rate_3mo": 0.15,
+    "shenzhen_baseline_past_year_drinking_p0": 0.2607,
+    "references": [
+      "Wing, Simon, & Bello-Gomez (2018), Annual Review of Public Health 39:453-469",
+      "Murray & Short (1996), Journal of Drug Education 26(3):207-230 (school-level alcohol ICC 0.01-0.05)",
+      "Liu et al. (2025), Frontiers in Public Health, DOI: 10.3389/fpubh.2025.1564292 (Shenzhen Bao'an N=2,505, past-year drinking 26.07%)",
+      "Huang et al. (2025/2026), World Journal of Pediatrics, DOI: 10.1007/s12519-025-00994-4 (China national N=57,336: 68.9% home drinking, 51.0% family gatherings)",
+      "Strom et al. (2014), Substance Abuse Treatment, Prevention, and Policy (universal alcohol RCT meta-analysis g=0.22)",
+      "MacArthur et al. (2016), Addiction (peer-led alcohol prevention OR=0.80)",
+      "Foxcroft & Tsertsvadze (2011) & Foxcroft et al. (2015), Cochrane Database of Systematic Reviews",
+      "Murphy et al. (2012, 2019), Journal of Consulting and Clinical Psychology (SFAS durability to 16 mo)",
+      "Elder et al. (2007), Community Preventive Services Task Force (enhanced retail checks 42% median sales drop)",
+      "Shenzhen Municipal Education Bureau standard senior high class size (40-50 students/class)"
+    ]
+  }
+}

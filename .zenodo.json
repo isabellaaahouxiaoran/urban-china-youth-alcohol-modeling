@@ -1,0 +1,48 @@
+{
+  "title": "Cultural Normalization, Neurobehavioral Tipping Points, and Optimal Intervention Portfolios for Teenage Alcohol Use in Urban China (Working Paper, Code & Aggregate Data)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>Working paper (Preprint v1.0) and complete pure-Python/NumPy reproducibility archive investigating urban Chinese adolescent alcohol use across four integrated quantitative frameworks:</p><ol><li><strong>Large-Scale Bilingual Social Media Screening, 5-Layer Taxonomy &amp; 9D SVD</strong> (N = 5,755 raw collected -&gt; 5,656 deduplicated, PII-redacted -&gt; 3,622 clean organic records across Zhihu, Xiaohongshu, and four Reddit communities): exposes 56.07% commercial soft-ad infiltration on Zhihu student-targeted fruit-wine searches (with 0.0% chronic-risk mention), a Dual-Track Generational Schism, emergent exam/sleep self-medication (d = +0.680 among adolescents), and monotonic acute-over-chronic semantic risk suppression.</li><li><strong>4D Nonlinear Dynamical Systems &amp; Dual-Track Empirical Stress Testing</strong>: formalizes an 8-loop interdisciplinary Causal Loop Diagram on [0,1]^4 (Jacobian error 3.90e-9), identifies saddle-node collapse (N0_crit = 0.8462), ranks cultural norm reframing #1 via nonlinear eigenvector sensitivity (-1.6369), and proves across 1,000 LHS Monte Carlo trials that only an Integrated Portfolio achieves 0.0% tipping under nominal and compound empirical risk storms (vs. 70.7% baseline).</li><li><strong>Allostasis &amp; Prefrontal-Discounting Decision Calculus</strong>: proves a closed-form Mixed Cross-Partial Synergy Theorem explaining passive textbook failure (-2.36%) vs. joint participatory + norm-reframing reduction (-45.10%, 1.266x synergy; -60.52% with healthy coping substitutes).</li><li><strong>Ethically Constrained AHP &amp; KKT/Lagrange Portfolio Optimization</strong>: derives a globally concave optimal budget/labor portfolio (+21.60% additive / +29.34% synergy over single-channel deployment) and a powered 12-school (600-student) Shenzhen matched-school DiD pilot design.</li></ol><p><em>Privacy Notice:</em> In compliance with PIPL and platform ToS, raw third-party social media post texts are withheld; all modeling code, schemas, Chrome clipper source, 12 monochrome 300-DPI figures, and aggregate statistical outputs are openly archived.</p>",
+  "creators": [
+    {
+      "name": "Hou, Isabella",
+      "affiliation": "BASIS International School Shenzhen"
+    },
+    {
+      "name": "Wang, Karina",
+      "affiliation": "BASIS International School Shenzhen"
+    },
+    {
+      "name": "Zheng, Nicole",
+      "affiliation": "BASIS International School Shenzhen"
+    },
+    {
+      "name": "Lin, QiQi",
+      "affiliation": "BASIS International School Shenzhen"
+    },
+    {
+      "name": "Li, Victor",
+      "affiliation": "BASIS International School Shenzhen"
+    },
+    {
+      "name": "Zhao, Yinching",
+      "affiliation": "BASIS International School Shenzhen"
+    }
+  ],
+  "keywords": [
+    "adolescent alcohol use",
+    "urban China",
+    "singular value decomposition",
+    "computational social science",
+    "nonlinear dynamical systems",
+    "bifurcation analysis",
+    "Monte Carlo simulation",
+    "Lagrange optimization",
+    "analytic hierarchy process",
+    "public health"
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "language": "eng"
+}

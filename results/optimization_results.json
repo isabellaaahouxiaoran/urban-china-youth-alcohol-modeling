@@ -1,0 +1,3039 @@
+{
+  "metadata": {
+    "project": "Addressing Teenage Alcohol Use in Urban China (WS4: Decision & Optimization Analysis)",
+    "city_context": "Shenzhen, China (Tier-1 Urban Baseline)",
+    "currency": "RMB (CNY)",
+    "random_seed": 42,
+    "notes": "Distinguishes empirical Shenzhen/China public benchmarks from explicit model calibration parameters. Team AHP judgments can replace baseline_pairwise_matrix via Aczel-Saaty geometric mean aggregation."
+  },
+  "ahp_and_stakeholder_analysis": {
+    "matrix_source": "baseline_paper_synthesis",
+    "pairwise_matrix": [
+      [
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      [
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        2.0
+      ],
+      [
+        0.3333333333333333,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ]
+    ],
+    "criteria_weights": [
+      {
+        "id": "C1",
+        "name": "Chronic Health Risk Salience",
+        "short_name": "Chronic Risk Salience",
+        "role": "impact",
+        "eigenvector_weight": 0.3046698678565488,
+        "geometric_mean_weight": 0.3064744412863727
+      },
+      {
+        "id": "C2",
+        "name": "Cultural & Social-Norm Resonance",
+        "short_name": "Cultural Resonance",
+        "role": "impact",
+        "eigenvector_weight": 0.24851237023126296,
+        "geometric_mean_weight": 0.2460197716378169
+      },
+      {
+        "id": "C3",
+        "name": "Youth Active Engagement & Peer Diffusion",
+        "short_name": "Youth Engagement",
+        "role": "impact",
+        "eigenvector_weight": 0.18652519242289053,
+        "geometric_mean_weight": 0.18644812178027204
+      },
+      {
+        "id": "C4",
+        "name": "Student-Team Execution Feasibility",
+        "short_name": "Team Feasibility",
+        "role": "feasibility",
+        "eigenvector_weight": 0.16202358079195534,
+        "geometric_mean_weight": 0.16231251744132016
+      },
+      {
+        "id": "C5",
+        "name": "Continuity & Long-Term Persistence",
+        "short_name": "Long-Term Continuity",
+        "role": "impact",
+        "eigenvector_weight": 0.09826898869734223,
+        "geometric_mean_weight": 0.09874514785421823
+      }
+    ],
+    "eigen_diagnostics": {
+      "lambda_max": 5.071347427560581,
+      "CI": 0.017836856890145247,
+      "RI": 1.12,
+      "CR": 0.015925765080486827,
+      "is_consistent_cr_lt_0_10": true,
+      "eigen_residual_linf": 8.881784197001252e-16,
+      "reciprocity_error_linf": 0.0,
+      "group_aggregation_reciprocity_test_err": 1.1102230246251565e-16
+    },
+    "stakeholder_weights": [
+      {
+        "id": "ST1",
+        "name": "Teenagers",
+        "weight": 0.35,
+        "core_need": "Non-didactic chronic risk literacy, social belonging, and healthy coping alternatives."
+      },
+      {
+        "id": "ST2",
+        "name": "Parents & Families",
+        "weight": 0.22,
+        "core_need": "Culturally respectful youth protection without disrupting family celebration harmony."
+      },
+      {
+        "id": "ST3",
+        "name": "Schools & Educators",
+        "weight": 0.18,
+        "core_need": "Engaging, curriculum-aligned activities fulfilling MOE 2021 health education goals with low administrative burden."
+      },
+      {
+        "id": "ST4",
+        "name": "Public Health & Medical Professionals",
+        "weight": 0.15,
+        "core_need": "Evidence-based chronic & neurodevelopmental risk framing preventing early initiation (<15 yrs)."
+      },
+      {
+        "id": "ST5",
+        "name": "Policy Enforcers & Regulators",
+        "weight": 0.1,
+        "core_need": "Demand-side norm shifts improving compliance with Minor Protection Law Article 59."
+      },
+      {
+        "id": "ST6",
+        "name": "Alcohol Distributors & Venues",
+        "weight": 0.0,
+        "core_need": "Sustaining commercial beverage sales volume and brand normalization (EXPLICITLY EXCLUDED: w = 0)."
+      }
+    ],
+    "ethical_constraint_verified_w_distributors_eq_0": true,
+    "solutions_ranked": [
+      {
+        "id": "S1",
+        "name": "Teen Art Competition & Exhibition",
+        "short_name": "Teen Art Exhibition",
+        "category": "student_portfolio",
+        "criterion_scores": {
+          "C1": 8.6,
+          "C2": 8.4,
+          "C3": 8.8,
+          "C4": 8.2,
+          "C5": 8.4
+        },
+        "ahp_composite_score": 8.503139334382073,
+        "ahp_rank": 1,
+        "impact_only_score": 8.561751628606167,
+        "feasibility_score": 8.2,
+        "ethical_stakeholder_score": 8.466999999999999,
+        "ethical_rank": 1,
+        "unconstrained_equal_stakeholder_score": 7.283333333333333,
+        "unconstrained_equal_rank": 1,
+        "ethical_distortion_delta": -1.1836666666666655,
+        "governance_composite_score": 8.49229753406745,
+        "governance_rank": 1,
+        "mc_uniform_20pct": {
+          "mean_score": 8.503110440886775,
+          "sd_score": 0.009710826471355695,
+          "p05_score": 8.487103686911466,
+          "p95_score": 8.519402990292667,
+          "mean_rank": 1.0,
+          "prob_rank_1": 1.0,
+          "prob_top_2": 1.0,
+          "prob_top_3": 1.0
+        },
+        "mc_dirichlet": {
+          "mean_score": 8.504192577030746,
+          "sd_score": 0.02527456863325164,
+          "p05_score": 8.461571104555976,
+          "p95_score": 8.547527450326491,
+          "mean_rank": 1.0,
+          "prob_rank_1": 1.0,
+          "prob_top_2": 1.0,
+          "prob_top_3": 1.0
+        }
+      },
+      {
+        "id": "S2",
+        "name": "Social Media Peer Challenge",
+        "short_name": "Social Media Challenge",
+        "category": "student_portfolio",
+        "criterion_scores": {
+          "C1": 7.2,
+          "C2": 8.0,
+          "C3": 9.0,
+          "C4": 9.2,
+          "C5": 7.2
+        },
+        "ahp_composite_score": 8.058602404130124,
+        "ahp_rank": 2,
+        "impact_only_score": 7.837912034626715,
+        "feasibility_score": 9.2,
+        "ethical_stakeholder_score": 7.712,
+        "ethical_rank": 4,
+        "unconstrained_equal_stakeholder_score": 6.633333333333333,
+        "unconstrained_equal_rank": 4,
+        "ethical_distortion_delta": -1.0786666666666669,
+        "governance_composite_score": 7.954621682891085,
+        "governance_rank": 2,
+        "mc_uniform_20pct": {
+          "mean_score": 8.058405517753382,
+          "sd_score": 0.04305326456509281,
+          "p05_score": 7.987829031474948,
+          "p95_score": 8.13191571500747,
+          "mean_rank": 2.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 1.0,
+          "prob_top_3": 1.0
+        },
+        "mc_dirichlet": {
+          "mean_score": 8.060998243448566,
+          "sd_score": 0.10620288803691318,
+          "p05_score": 7.88410492141855,
+          "p95_score": 8.23927815929654,
+          "mean_rank": 2.139,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.876,
+          "prob_top_3": 0.985
+        }
+      },
+      {
+        "id": "S3",
+        "name": "Mocktail Mixology Classes",
+        "short_name": "Mocktail Mixology",
+        "category": "student_portfolio",
+        "criterion_scores": {
+          "C1": 7.0,
+          "C2": 8.8,
+          "C3": 8.4,
+          "C4": 7.6,
+          "C5": 7.4
+        },
+        "ahp_composite_score": 7.84497927976243,
+        "ahp_rank": 3,
+        "impact_only_score": 7.89234626911573,
+        "feasibility_score": 7.6,
+        "ethical_stakeholder_score": 7.989,
+        "ethical_rank": 2,
+        "unconstrained_equal_stakeholder_score": 6.866666666666665,
+        "unconstrained_equal_rank": 2,
+        "ethical_distortion_delta": -1.1223333333333345,
+        "governance_composite_score": 7.8881854958337,
+        "governance_rank": 3,
+        "mc_uniform_20pct": {
+          "mean_score": 7.845317885708002,
+          "sd_score": 0.042644608280207115,
+          "p05_score": 7.774144916576657,
+          "p95_score": 7.915844034775776,
+          "mean_rank": 3.019,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.981
+        },
+        "mc_dirichlet": {
+          "mean_score": 7.84481667424015,
+          "sd_score": 0.09059842553594523,
+          "p05_score": 7.6965955128488925,
+          "p95_score": 7.992082389636171,
+          "mean_rank": 3.222,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.002,
+          "prob_top_3": 0.776
+        }
+      },
+      {
+        "id": "S4",
+        "name": "Influencer & Celebrity Partnerships",
+        "short_name": "Celebrity Partnerships",
+        "category": "aspirational_low_feasibility",
+        "criterion_scores": {
+          "C1": 9.2,
+          "C2": 9.0,
+          "C3": 8.4,
+          "C4": 1.5,
+          "C5": 7.4
+        },
+        "ahp_composite_score": 7.576611620262161,
+        "ahp_rank": 4,
+        "impact_only_score": 8.751530569326821,
+        "feasibility_score": 1.5,
+        "ethical_stakeholder_score": 7.757999999999999,
+        "ethical_rank": 3,
+        "unconstrained_equal_stakeholder_score": 6.6499999999999995,
+        "unconstrained_equal_rank": 3,
+        "ethical_distortion_delta": -1.1079999999999997,
+        "governance_composite_score": 7.631028134183513,
+        "governance_rank": 4,
+        "mc_uniform_20pct": {
+          "mean_score": 7.577415714581852,
+          "sd_score": 0.13223461513919038,
+          "p05_score": 7.356705845234769,
+          "p95_score": 7.780398355520746,
+          "mean_rank": 3.981,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.019
+        },
+        "mc_dirichlet": {
+          "mean_score": 7.577635011416772,
+          "sd_score": 0.35264496287654523,
+          "p05_score": 6.93542212548116,
+          "p95_score": 8.10295217575404,
+          "mean_rank": 3.639,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.122,
+          "prob_top_3": 0.239
+        }
+      },
+      {
+        "id": "S5",
+        "name": "Parent Modeling Campaigns",
+        "short_name": "Parent Modeling",
+        "category": "existing_benchmark",
+        "criterion_scores": {
+          "C1": 4.5,
+          "C2": 5.2,
+          "C3": 3.5,
+          "C4": 4.8,
+          "C5": 5.8
+        },
+        "ahp_composite_score": 4.663790226283124,
+        "ahp_rank": 5,
+        "impact_only_score": 4.637453929973824,
+        "feasibility_score": 4.8,
+        "ethical_stakeholder_score": 4.966,
+        "ethical_rank": 6,
+        "unconstrained_equal_stakeholder_score": 5.183333333333334,
+        "unconstrained_equal_rank": 6,
+        "ethical_distortion_delta": 0.21733333333333338,
+        "governance_composite_score": 4.754453158398187,
+        "governance_rank": 5,
+        "mc_uniform_20pct": {
+          "mean_score": 4.664207734149537,
+          "sd_score": 0.03230236184796417,
+          "p05_score": 4.612131800714884,
+          "p95_score": 4.716963558969367,
+          "mean_rank": 5.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        },
+        "mc_dirichlet": {
+          "mean_score": 4.659643155139881,
+          "sd_score": 0.08776365811973319,
+          "p05_score": 4.507599438184794,
+          "p95_score": 4.798187357215236,
+          "mean_rank": 5.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        }
+      },
+      {
+        "id": "S6",
+        "name": "Health Textbook (Life Safety & Health Education)",
+        "short_name": "Health Textbook",
+        "category": "existing_benchmark",
+        "criterion_scores": {
+          "C1": 4.8,
+          "C2": 2.8,
+          "C3": 2.5,
+          "C4": 5.0,
+          "C5": 6.5
+        },
+        "ahp_composite_score": 4.073429313908698,
+        "ahp_rank": 6,
+        "impact_only_score": 3.8942759427920595,
+        "feasibility_score": 5.0,
+        "ethical_stakeholder_score": 5.011,
+        "ethical_rank": 5,
+        "unconstrained_equal_stakeholder_score": 5.783333333333333,
+        "unconstrained_equal_rank": 5,
+        "ethical_distortion_delta": 0.7723333333333331,
+        "governance_composite_score": 4.354700519736088,
+        "governance_rank": 6,
+        "mc_uniform_20pct": {
+          "mean_score": 4.073411841791418,
+          "sd_score": 0.06262387830693768,
+          "p05_score": 3.971598263080782,
+          "p95_score": 4.179313971163673,
+          "mean_rank": 6.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        },
+        "mc_dirichlet": {
+          "mean_score": 4.071229030678776,
+          "sd_score": 0.16679872409516,
+          "p05_score": 3.801887158086544,
+          "p95_score": 4.346949306251363,
+          "mean_rank": 6.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        }
+      },
+      {
+        "id": "S7",
+        "name": "Community KTV/Bar Spot Checks",
+        "short_name": "KTV/Bar Spot Checks",
+        "category": "existing_benchmark",
+        "criterion_scores": {
+          "C1": 2.2,
+          "C2": 3.2,
+          "C3": 1.8,
+          "C4": 2.0,
+          "C5": 3.0
+        },
+        "ahp_composite_score": 2.420112768061589,
+        "ahp_rank": 7,
+        "impact_only_score": 2.5013419929627974,
+        "feasibility_score": 2.0,
+        "ethical_stakeholder_score": 4.176,
+        "ethical_rank": 7,
+        "unconstrained_equal_stakeholder_score": 4.133333333333334,
+        "unconstrained_equal_rank": 7,
+        "ethical_distortion_delta": -0.04266666666666641,
+        "governance_composite_score": 2.9468789376431124,
+        "governance_rank": 7,
+        "mc_uniform_20pct": {
+          "mean_score": 2.420546251645861,
+          "sd_score": 0.028716739992310506,
+          "p05_score": 2.3747299121768073,
+          "p95_score": 2.4669820899908808,
+          "mean_rank": 7.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        },
+        "mc_dirichlet": {
+          "mean_score": 2.417125575410971,
+          "sd_score": 0.06931212134069162,
+          "p05_score": 2.304377776118572,
+          "p95_score": 2.5353662365513125,
+          "mean_rank": 7.0,
+          "prob_rank_1": 0.0,
+          "prob_top_2": 0.0,
+          "prob_top_3": 0.0
+        }
+      }
+    ],
+    "monte_carlo_summary": {
+      "uniform_20pct": {
+        "n_trials": 1000,
+        "prob_all_3_student_beat_all_3_benchmarks": 1.0,
+        "prob_art_beats_celebrity": 1.0
+      },
+      "dirichlet_k60": {
+        "n_trials": 1000,
+        "prob_all_3_student_beat_all_3_benchmarks": 1.0,
+        "prob_art_beats_celebrity": 1.0
+      }
+    }
+  },
+  "portfolio_optimization": {
+    "channels": [
+      {
+        "id": "CH1",
+        "solution_id": "S1",
+        "name": "Teen Art Competition & Exhibition",
+        "short_name": "Art Exhibition",
+        "k": 2.0,
+        "alpha": 0.36,
+        "beta": 0.38,
+        "b0": 200.0,
+        "t0": 10.0,
+        "calibration_note": "Balanced cash (frames/printing/signage, free Shenzhen cultural venue) and high curation/docent labor; deepest chronic-risk internalization."
+      },
+      {
+        "id": "CH2",
+        "solution_id": "S2",
+        "name": "Social Media Peer Challenge",
+        "short_name": "Social Media",
+        "k": 4.5,
+        "alpha": 0.24,
+        "beta": 0.42,
+        "b0": 100.0,
+        "t0": 8.0,
+        "calibration_note": "High early cash efficiency via organic reach + DOU+ (100 RMB / 2,000-2,500 targeted views), rapid ad-spend diminishing returns, high creative/editing labor elasticity."
+      },
+      {
+        "id": "CH3",
+        "solution_id": "S3",
+        "name": "Mocktail Mixology Workshops",
+        "short_name": "Mocktail Classes",
+        "k": 1.65,
+        "alpha": 0.4,
+        "beta": 0.3,
+        "b0": 150.0,
+        "t0": 8.0,
+        "calibration_note": "Consumables-driven (~12 RMB/student all-in in Shenzhen) with high experiential depth per participant; physical session capacity limits scale."
+      }
+    ],
+    "baseline_additive_solution": {
+      "B": 10000.0,
+      "T": 360.0,
+      "gamma_syn": 0.0,
+      "b_opt": [
+        5109.192139970692,
+        2806.114526006634,
+        2084.693334022679
+      ],
+      "t_opt": [
+        164.933203064891,
+        150.74990846865407,
+        44.316888466454955
+      ],
+      "b_share_pct": [
+        51.09192139970692,
+        28.06114526006634,
+        20.84693334022679
+      ],
+      "t_share_pct": [
+        45.814778629136384,
+        41.87497457462613,
+        12.310246796237488
+      ],
+      "channel_impacts": [
+        279.8125028874466,
+        223.7286325841926,
+        95.39184010686932
+      ],
+      "synergy_bonus": 0.0,
+      "total_impact": 598.9329755785086,
+      "mu_B": 0.021164389592349002,
+      "mu_T": 0.6780208321879695,
+      "mu_B_per_1000_rmb": 21.164389592349004,
+      "mu_T_per_student_60h": 40.68124993127817,
+      "mrts_rmb_per_hour": 32.03592663183049,
+      "equivalent_rmb_per_extra_student_60h": 1922.1555979098293,
+      "lambda_b": [
+        0.0,
+        6.938893903907228e-18,
+        0.0
+      ],
+      "lambda_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kkt_diagnostics": {
+        "max_stationarity_err": 1.1102230246251565e-16,
+        "primal_budget_err_rmb": 5.4569682106375694e-12,
+        "primal_hours_err": 0.0,
+        "complementary_slackness_err": 1.9471330978172955e-14,
+        "dual_feasible": true,
+        "primal_nonnegative": true
+      },
+      "hessian_diagnostics": {
+        "ordering": [
+          "b1",
+          "b2",
+          "b3",
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "matrix": [
+          [
+            -2.551275030550719e-06,
+            0.0,
+            0.0,
+            4.597450857919346e-05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -5.53485967130413e-06,
+            0.0,
+            0.0,
+            5.599400789917155e-05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -5.682495026085102e-06,
+            0.0,
+            0.0,
+            0.00012136266249426932
+          ],
+          [
+            4.597450857919346e-05,
+            0.0,
+            0.0,
+            -0.0024030481840580315,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            5.599400789917155e-05,
+            0.0,
+            0.0,
+            -0.002477179901786664,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.00012136266249426932,
+            0.0,
+            0.0,
+            -0.009071919153523372
+          ]
+        ],
+        "eigenvalues": [
+          -0.009073543450137602,
+          -0.002478447770504109,
+          -0.0024039283687839526,
+          -4.2669909538581025e-06,
+          -4.058198411854581e-06,
+          -1.671090304629708e-06
+        ],
+        "max_eigenvalue": -1.671090304629708e-06,
+        "strictly_negative_definite": true,
+        "analytical_vs_numerical_max_diff": 2.835726445327147e-13,
+        "sylvester_channel_blocks": [
+          {
+            "channel": "CH1",
+            "delta_1_lt_0": -2.551275030550719e-06,
+            "delta_2_gt_0": 4.0171813900991655e-09,
+            "negative_definite": true
+          },
+          {
+            "channel": "CH2",
+            "delta_1_lt_0": -5.53485967130413e-06,
+            "delta_2_gt_0": 1.0575514216351657e-08,
+            "negative_definite": true
+          },
+          {
+            "channel": "CH3",
+            "delta_1_lt_0": -5.682495026085102e-06,
+            "delta_2_gt_0": 3.6822239619244894e-08,
+            "negative_definite": true
+          }
+        ]
+      }
+    },
+    "baseline_shadow_price_fd_verification": {
+      "dB_rmb": 1.0,
+      "mu_B_analytical": 0.021164389592349002,
+      "mu_B_finite_diff": 0.021164389626449065,
+      "mu_B_relative_error": 1.6111999310092564e-09,
+      "dT_hours": 0.05,
+      "mu_T_analytical": 0.6780208321879695,
+      "mu_T_finite_diff": 0.6780208340421723,
+      "mu_T_relative_error": 2.7347283494573468e-09
+    },
+    "synergy_extension_solution": {
+      "B": 10000.0,
+      "T": 360.0,
+      "gamma_syn": 0.15,
+      "b_opt": [
+        5289.8388385528615,
+        3001.341848591688,
+        1708.81931285545
+      ],
+      "t_opt": [
+        167.29489999382417,
+        158.05166702648873,
+        34.653432979687096
+      ],
+      "b_share_pct": [
+        52.89838838552862,
+        30.013418485916883,
+        17.0881931285545
+      ],
+      "t_share_pct": [
+        46.47080555384005,
+        43.90324084069131,
+        9.625953605468638
+      ],
+      "channel_impacts": [
+        285.2088595991903,
+        232.72210276235347,
+        80.46742749545876
+      ],
+      "synergy_bonus": 38.64484602736138,
+      "total_impact": 637.043235884364,
+      "mu_B": 0.02223247574969157,
+      "mu_T": 0.726661708258001,
+      "mu_B_per_1000_rmb": 22.23247574969157,
+      "mu_T_per_student_60h": 43.59970249548006,
+      "mrts_rmb_per_hour": 32.684695867399384,
+      "equivalent_rmb_per_extra_student_60h": 1961.0817520439628,
+      "lambda_b": [
+        0.0,
+        3.469446951953614e-18,
+        3.469446951953614e-17
+      ],
+      "lambda_t": [
+        0.0,
+        1.1102230246251565e-16,
+        0.0
+      ],
+      "kkt_diagnostics": {
+        "max_stationarity_err": 5.218048215738236e-15,
+        "primal_budget_err_rmb": 0.0,
+        "primal_hours_err": 0.0,
+        "complementary_slackness_err": 5.92865795642581e-14,
+        "dual_feasible": true,
+        "primal_nonnegative": true
+      },
+      "hessian_diagnostics": {
+        "ordering": [
+          "b1",
+          "b2",
+          "b3",
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "matrix": [
+          [
+            -2.643332540491366e-06,
+            6.221542376275477e-08,
+            0.0,
+            4.5968332363902673e-05,
+            2.0334922039470124e-06,
+            0.0
+          ],
+          [
+            6.221542376275477e-08,
+            -5.5233555830864396e-06,
+            0.0,
+            2.0334922039470124e-06,
+            5.377638506452554e-05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -7.176321742280207e-06,
+            0.0,
+            0.0,
+            0.00015637059572869085
+          ],
+          [
+            4.5968332363902673e-05,
+            2.0334922039470124e-06,
+            0.0,
+            -0.002596143725068702,
+            6.646407423473577e-05,
+            0.0
+          ],
+          [
+            2.0334922039470124e-06,
+            5.377638506452554e-05,
+            0.0,
+            6.646407423473577e-05,
+            -0.002618453325265935,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.00015637059572869085,
+            0.0,
+            0.0,
+            -0.01192549251599152
+          ]
+        ],
+        "eigenvalues": [
+          -0.011927543775174933,
+          -0.0026755800624936967,
+          -0.002540946181073716,
+          -5.12506255886426e-06,
+          -4.422999877482749e-06,
+          -1.8144950133187766e-06
+        ],
+        "max_eigenvalue": -1.8144950133187766e-06,
+        "strictly_negative_definite": true,
+        "analytical_vs_numerical_max_diff": 8.373197968314372e-13,
+        "sylvester_channel_blocks": [
+          {
+            "channel": "CH1",
+            "delta_1_lt_0": -2.643332540491366e-06,
+            "delta_2_gt_0": 4.749383607948348e-09,
+            "negative_definite": true
+          },
+          {
+            "channel": "CH2",
+            "delta_1_lt_0": -5.5233555830864396e-06,
+            "delta_2_gt_0": 1.1570749202550725e-08,
+            "negative_definite": true
+          },
+          {
+            "channel": "CH3",
+            "delta_1_lt_0": -7.176321742280207e-06,
+            "delta_2_gt_0": 6.11294080213643e-08,
+            "negative_definite": true
+          }
+        ]
+      }
+    },
+    "synergy_shadow_price_fd_verification": {
+      "mu_B_analytical": 0.02223247574969157,
+      "mu_B_finite_diff": 0.022232475786154282,
+      "mu_B_relative_error": 1.6400652690702526e-09,
+      "mu_T_analytical": 0.726661708258001,
+      "mu_T_finite_diff": 0.7266617102322925,
+      "mu_T_relative_error": 2.7169334583330526e-09
+    },
+    "strategy_benchmarks": [
+      {
+        "strategy": "100% Art Exhibition",
+        "channel_id": "CH1",
+        "b": [
+          10000.0,
+          0.0,
+          0.0
+        ],
+        "t": [
+          360.0,
+          0.0,
+          0.0
+        ],
+        "total_impact_additive": 492.54432780565264,
+        "total_impact_with_synergy": 492.54432780565264,
+        "portfolio_gain_over_strategy_pct_additive": 21.59981178685599,
+        "portfolio_gain_over_strategy_pct_synergy": 29.337239294272717
+      },
+      {
+        "strategy": "100% Social Media",
+        "channel_id": "CH2",
+        "b": [
+          0.0,
+          10000.0,
+          0.0
+        ],
+        "t": [
+          0.0,
+          360.0,
+          0.0
+        ],
+        "total_impact_additive": 459.38578896350964,
+        "total_impact_with_synergy": 459.38578896350964,
+        "portfolio_gain_over_strategy_pct_additive": 30.376905417525577,
+        "portfolio_gain_over_strategy_pct_synergy": 38.67282166513997
+      },
+      {
+        "strategy": "100% Mocktail Classes",
+        "channel_id": "CH3",
+        "b": [
+          0.0,
+          0.0,
+          10000.0
+        ],
+        "t": [
+          0.0,
+          0.0,
+          360.0
+        ],
+        "total_impact_additive": 366.04018653748403,
+        "total_impact_with_synergy": 366.04018653748403,
+        "portfolio_gain_over_strategy_pct_additive": 63.62492360307422,
+        "portfolio_gain_over_strategy_pct_synergy": 74.03641985608269
+      },
+      {
+        "strategy": "Naive Equal Split (1/3 each)",
+        "channel_id": "EQUAL",
+        "b": [
+          3333.3333333333335,
+          3333.3333333333335,
+          3333.3333333333335
+        ],
+        "t": [
+          120.0,
+          120.0,
+          120.0
+        ],
+        "total_impact_additive": 581.4671087422162,
+        "total_impact_with_synergy": 612.9383191795097,
+        "portfolio_gain_over_strategy_pct_additive": 3.0037583508503554,
+        "portfolio_gain_over_strategy_pct_synergy": 3.9326822863875734
+      }
+    ],
+    "budget_frontier_milestones": [
+      {
+        "B": 3000.0,
+        "T": 360.0,
+        "total_impact": 396.6416379551212,
+        "mu_B": 0.043184062753202634,
+        "mu_B_per_1000_rmb": 43.18406275320263,
+        "mu_T": 0.4877722003408461,
+        "mrts_rmb_per_hour": 11.295190152174179,
+        "b_opt": [
+          1368.5873873775554,
+          1193.1528081516487,
+          438.2598044707935
+        ],
+        "b_share_pct": [
+          45.61957957925185,
+          39.771760271721625,
+          14.608660149026448
+        ],
+        "t_opt": [
+          136.58727376998135,
+          192.35230782102258,
+          31.06041840899602
+        ],
+        "t_share_pct": [
+          37.94090938055037,
+          53.43119661695072,
+          8.627894002498895
+        ]
+      },
+      {
+        "B": 4000.0,
+        "T": 360.0,
+        "total_impact": 436.3135831190208,
+        "mu_B": 0.036622192747109136,
+        "mu_B_per_1000_rmb": 36.62219274710914,
+        "mu_T": 0.5253669754778789,
+        "mrts_rmb_per_hour": 14.345590366632267,
+        "b_opt": [
+          1884.8225902607824,
+          1462.8687567181503,
+          652.3086530210675
+        ],
+        "b_share_pct": [
+          47.12056475651956,
+          36.57171891795376,
+          16.307716325526687
+        ],
+        "t_opt": [
+          143.40226587092425,
+          182.6523366663528,
+          33.94539746272299
+        ],
+        "t_share_pct": [
+          39.83396274192341,
+          50.73676018509799,
+          9.429277072978607
+        ]
+      },
+      {
+        "B": 5000.0,
+        "T": 360.0,
+        "total_impact": 470.56496333351555,
+        "mu_B": 0.032132180638427287,
+        "mu_B_per_1000_rmb": 32.132180638427286,
+        "mu_T": 0.5576989025599424,
+        "mrts_rmb_per_hour": 17.356397588932484,
+        "b_opt": [
+          2409.8598592933195,
+          1714.6122900994235,
+          875.5278506072557
+        ],
+        "b_share_pct": [
+          48.197197185866386,
+          34.29224580198847,
+          17.510557012145114
+        ],
+        "t_opt": [
+          148.7225724452849,
+          174.9625929806387,
+          36.31483457407644
+        ],
+        "t_share_pct": [
+          41.31182567924581,
+          48.600720272399634,
+          10.087454048354568
+        ]
+      },
+      {
+        "B": 6000.0,
+        "T": 360.0,
+        "total_impact": 500.9698302579895,
+        "mu_B": 0.02883109866604202,
+        "mu_B_per_1000_rmb": 28.83109866604202,
+        "mu_T": 0.5863120849125933,
+        "mrts_rmb_per_hour": 20.33609928306916,
+        "b_opt": [
+          2941.4102916777492,
+          1952.35895636316,
+          1106.2307519590881
+        ],
+        "b_share_pct": [
+          49.02350486129583,
+          32.539315939386,
+          18.437179199318134
+        ],
+        "t_opt": [
+          153.0564957174717,
+          168.6134263824008,
+          38.3300779001272
+        ],
+        "t_share_pct": [
+          42.51569325485325,
+          46.83706288400022,
+          10.647243861146444
+        ]
+      },
+      {
+        "B": 7500.0,
+        "T": 360.0,
+        "total_impact": 541.3445379779479,
+        "mu_B": 0.025210478989194925,
+        "mu_B_per_1000_rmb": 25.210478989194925,
+        "mu_T": 0.624192454425919,
+        "mrts_rmb_per_hour": 24.75924613306413,
+        "b_opt": [
+          3747.8580387801208,
+          2288.279051068823,
+          1463.8629101510544
+        ],
+        "b_share_pct": [
+          49.971440517068274,
+          30.510387347584302,
+          19.518172135347392
+        ],
+        "t_opt": [
+          158.3081731561308,
+          160.805153311556,
+          40.88667353231309
+        ],
+        "t_share_pct": [
+          43.974492543369664,
+          44.66809814209889,
+          11.357409314531413
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 360.0,
+        "total_impact": 598.9329755785086,
+        "mu_B": 0.021164389592349002,
+        "mu_B_per_1000_rmb": 21.164389592349004,
+        "mu_T": 0.6780208321879695,
+        "mrts_rmb_per_hour": 32.03592663183049,
+        "b_opt": [
+          5109.192139970692,
+          2806.114526006634,
+          2084.693334022679
+        ],
+        "b_share_pct": [
+          51.09192139970692,
+          28.06114526006634,
+          20.84693334022679
+        ],
+        "t_opt": [
+          164.933203064891,
+          150.74990846865407,
+          44.316888466454955
+        ],
+        "t_share_pct": [
+          45.814778629136384,
+          41.87497457462613,
+          12.310246796237488
+        ]
+      },
+      {
+        "B": 12500.0,
+        "T": 360.0,
+        "total_impact": 648.2614875834867,
+        "mu_B": 0.01845784012905888,
+        "mu_B_per_1000_rmb": 18.45784012905888,
+        "mu_T": 0.7239617775429894,
+        "mrts_rmb_per_hour": 39.22245357425265,
+        "b_opt": [
+          6485.287607118727,
+          3284.6403108196946,
+          2730.072082061572
+        ],
+        "b_share_pct": [
+          51.88230085694981,
+          26.277122486557555,
+          21.840576656492576
+        ],
+        "t_opt": [
+          169.91461092105698,
+          143.0135140506014,
+          47.071875028341786
+        ],
+        "t_share_pct": [
+          47.19850303362694,
+          39.72597612516706,
+          13.075520841206052
+        ]
+      },
+      {
+        "B": 15000.0,
+        "T": 360.0,
+        "total_impact": 691.8353467893771,
+        "mu_B": 0.016496240438298875,
+        "mu_B_per_1000_rmb": 16.496240438298877,
+        "mu_T": 0.7644296253157261,
+        "mrts_rmb_per_hour": 46.33962678799046,
+        "b_opt": [
+          7871.519123992488,
+          3733.2984300554954,
+          3395.1824459520294
+        ],
+        "b_share_pct": [
+          52.47679415994992,
+          24.88865620036997,
+          22.6345496396802
+        ],
+        "t_opt": [
+          173.85855570401864,
+          136.76319119461837,
+          49.37825310136309
+        ],
+        "t_share_pct": [
+          48.29404325111629,
+          37.98977533183844,
+          13.716181417045302
+        ]
+      },
+      {
+        "B": 20000.0,
+        "T": 360.0,
+        "total_impact": 767.0742629460497,
+        "mu_B": 0.01380575752125194,
+        "mu_B_per_1000_rmb": 13.80575752125194,
+        "mu_T": 0.8340831615648071,
+        "mrts_rmb_per_hour": 60.41560271364019,
+        "b_opt": [
+          10664.103139000013,
+          4563.335577215112,
+          4772.5612837849
+        ],
+        "b_share_pct": [
+          53.32051569500007,
+          22.81667788607556,
+          23.862806418924503
+        ],
+        "t_opt": [
+          179.81296071570807,
+          127.07830582784112,
+          53.108733456451
+        ],
+        "t_share_pct": [
+          49.94804464325224,
+          35.29952939662253,
+          14.752425960125278
+        ]
+      },
+      {
+        "B": 25000.0,
+        "T": 360.0,
+        "total_impact": 831.3697636512032,
+        "mu_B": 0.012019301196019416,
+        "mu_B_per_1000_rmb": 12.019301196019416,
+        "mu_T": 0.8934082125942839,
+        "mrts_rmb_per_hour": 74.33112774394615,
+        "b_opt": [
+          13473.802662444796,
+          5326.208940082859,
+          6199.98839747232
+        ],
+        "b_share_pct": [
+          53.89521064977918,
+          21.30483576033144,
+          24.799953589889277
+        ],
+        "t_opt": [
+          184.17784720869497,
+          119.75086203260773,
+          56.071290758697174
+        ],
+        "t_share_pct": [
+          51.160513113526385,
+          33.26412834239103,
+          15.57535854408255
+        ]
+      },
+      {
+        "B": 30000.0,
+        "T": 360.0,
+        "total_impact": 888.0859921366534,
+        "mu_B": 0.010730370755154652,
+        "mu_B_per_1000_rmb": 10.730370755154652,
+        "mu_T": 0.9456060586821329,
+        "mrts_rmb_per_hour": 88.12426711610901,
+        "b_opt": [
+          16293.93142368089,
+          6038.6547273600245,
+          7667.413848959068
+        ],
+        "b_share_pct": [
+          54.31310474560296,
+          20.12884909120008,
+          25.55804616319689
+        ],
+        "t_opt": [
+          187.56488782232543,
+          113.90337717902327,
+          58.531734998651004
+        ],
+        "t_share_pct": [
+          52.101357728423736,
+          31.639826994173127,
+          16.258815277403055
+        ]
+      }
+    ],
+    "hours_frontier_milestones": [
+      {
+        "B": 10000.0,
+        "T": 180.0,
+        "students_equiv_60h": 3.0,
+        "total_impact": 453.34429646746673,
+        "mu_B_per_1000_rmb": 16.901438996637633,
+        "mu_T": 0.992149773275729,
+        "mu_T_per_student_60h": 59.528986396543736,
+        "mrts_rmb_per_hour": 58.7020888264666,
+        "b_share_pct": [
+          50.03796519215809,
+          25.65081361825068,
+          24.31122118959125
+        ],
+        "t_share_pct": [
+          46.42912047414391,
+          39.69455257925915,
+          13.87632694659699
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 240.0,
+        "students_equiv_60h": 4.0,
+        "total_impact": 508.3028322683466,
+        "mu_B_per_1000_rmb": 18.516587106111377,
+        "mu_T": 0.8495818978642945,
+        "mu_T_per_student_60h": 50.97491387185767,
+        "mrts_rmb_per_hour": 45.88220782780705,
+        "b_share_pct": [
+          50.51307332617777,
+          26.626011527856864,
+          22.86091514596536
+        ],
+        "t_share_pct": [
+          46.1709886331558,
+          40.570322773760054,
+          13.258688593084136
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 300.0,
+        "students_equiv_60h": 5.0,
+        "total_impact": 556.160292118893,
+        "mu_B_per_1000_rmb": 19.917033200503443,
+        "mu_T": 0.7510452243183176,
+        "mu_T_per_student_60h": 45.06271345909905,
+        "mrts_rmb_per_hour": 37.70868968071677,
+        "b_share_pct": [
+          50.84589068474397,
+          27.4079728721316,
+          21.746136443124488
+        ],
+        "t_share_pct": [
+          45.97605571631094,
+          41.278953425292066,
+          12.74499085839708
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 360.0,
+        "students_equiv_60h": 6.0,
+        "total_impact": 598.9329755785086,
+        "mu_B_per_1000_rmb": 21.164389592349004,
+        "mu_T": 0.6780208321879695,
+        "mu_T_per_student_60h": 40.68124993127817,
+        "mrts_rmb_per_hour": 32.03592663183049,
+        "b_share_pct": [
+          51.09192139970692,
+          28.06114526006634,
+          20.84693334022679
+        ],
+        "t_share_pct": [
+          45.814778629136384,
+          41.87497457462613,
+          12.310246796237488
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 480.0,
+        "students_equiv_60h": 8.0,
+        "total_impact": 673.7066431245127,
+        "mu_B_per_1000_rmb": 23.33617292455872,
+        "mu_T": 0.5756315832371658,
+        "mu_T_per_student_60h": 34.537894994229944,
+        "mrts_rmb_per_hour": 24.666923111088952,
+        "b_share_pct": [
+          51.42897832680081,
+          29.11410978669875,
+          19.456911886500535
+        ],
+        "t_share_pct": [
+          45.54898810116046,
+          42.842745702908296,
+          11.608266195931257
+        ]
+      },
+      {
+        "B": 10000.0,
+        "T": 600.0,
+        "students_equiv_60h": 10.0,
+        "total_impact": 738.3787494295974,
+        "mu_B_per_1000_rmb": 25.2064088787912,
+        "mu_T": 0.5061954286841562,
+        "mu_T_per_student_60h": 30.371725721049373,
+        "mrts_rmb_per_hour": 20.082012916567088,
+        "b_share_pct": [
+          51.64499011614667,
+          29.946876099998544,
+          18.40813378385479
+        ],
+        "t_share_pct": [
+          45.32834621714909,
+          43.613217758597145,
+          11.058436024253789
+        ]
+      }
+    ],
+    "dense_frontier_curves_by_hours": {
+      "240": [
+        {
+          "B": 3000.0,
+          "E": 331.51367415663464,
+          "mu_B_per_1000": 37.689565963170374,
+          "mu_T_per_60h": 36.588327718330184,
+          "mrts": 16.179689162991735
+        },
+        {
+          "B": 3500.0,
+          "E": 349.54036948002755,
+          "mu_B_per_1000": 34.535378477603984,
+          "mu_T_per_60h": 38.06808724694514,
+          "mrts": 18.37154097482581
+        },
+        {
+          "B": 4000.0,
+          "E": 366.14862963196896,
+          "mu_B_per_1000": 31.981822806858553,
+          "mu_T_per_60h": 39.42839306346583,
+          "mrts": 20.54729301577434
+        },
+        {
+          "B": 4500.0,
+          "E": 381.59452068116815,
+          "mu_B_per_1000": 29.864044459551838,
+          "mu_T_per_60h": 40.69105596540583,
+          "mrts": 22.709056270279692
+        },
+        {
+          "B": 5000.0,
+          "E": 396.0670588123282,
+          "mu_B_per_1000": 28.07366919432184,
+          "mu_T_per_60h": 41.87213488766115,
+          "mrts": 24.858486076893108
+        },
+        {
+          "B": 5500.0,
+          "E": 409.7102358838068,
+          "mu_B_per_1000": 26.536266520565906,
+          "mu_T_per_60h": 42.98383595944879,
+          "mrts": 26.99691252481193
+        },
+        {
+          "B": 6000.0,
+          "E": 422.6365837586886,
+          "mu_B_per_1000": 25.198875759955527,
+          "mu_T_per_60h": 44.035679202252716,
+          "mrts": 29.12542582040601
+        },
+        {
+          "B": 6500.0,
+          "E": 434.935927120404,
+          "mu_B_per_1000": 24.022693891866165,
+          "mu_T_per_60h": 45.03524974517104,
+          "mrts": 31.244934441219847
+        },
+        {
+          "B": 7000.0,
+          "E": 446.68125231666625,
+          "mu_B_per_1000": 22.97858277118627,
+          "mu_T_per_60h": 45.988700530749334,
+          "mrts": 33.356206072912045
+        },
+        {
+          "B": 7500.0,
+          "E": 457.9327708006922,
+          "mu_B_per_1000": 22.04419800597266,
+          "mu_T_per_60h": 46.90109974993295,
+          "mrts": 35.45989723102768
+        },
+        {
+          "B": 8000.0,
+          "E": 468.7408103187429,
+          "mu_B_per_1000": 21.202091944988545,
+          "mu_T_per_60h": 47.77667763698352,
+          "mrts": 37.55657520410881
+        },
+        {
+          "B": 8500.0,
+          "E": 479.14792085961693,
+          "mu_B_per_1000": 20.438423828277184,
+          "mu_T_per_60h": 48.61900596010209,
+          "mrts": 39.646734641083405
+        },
+        {
+          "B": 9000.0,
+          "E": 489.190440264457,
+          "mu_B_per_1000": 19.74206064105504,
+          "mu_T_per_60h": 49.43113126848067,
+          "mrts": 41.73081031342549
+        },
+        {
+          "B": 9500.0,
+          "E": 498.89967918299783,
+          "mu_B_per_1000": 19.103936467043866,
+          "mu_T_per_60h": 50.21567560802974,
+          "mrts": 43.80918708792175
+        },
+        {
+          "B": 10000.0,
+          "E": 508.3028322683466,
+          "mu_B_per_1000": 18.516587106111377,
+          "mu_T_per_60h": 50.97491387185767,
+          "mrts": 45.88220782780705
+        },
+        {
+          "B": 10500.0,
+          "E": 517.4236888396022,
+          "mu_B_per_1000": 17.973806128173692,
+          "mu_T_per_60h": 51.710834056785544,
+          "mrts": 47.95017973009208
+        },
+        {
+          "B": 11000.0,
+          "E": 526.2831942245962,
+          "mu_B_per_1000": 17.47038671350649,
+          "mu_T_per_60h": 52.42518480628254,
+          "mrts": 50.013379465103874
+        },
+        {
+          "B": 11500.0,
+          "E": 534.8998982647131,
+          "mu_B_per_1000": 17.001925159974373,
+          "mu_T_per_60h": 53.11951335664811,
+          "mrts": 52.072057386478726
+        },
+        {
+          "B": 12000.0,
+          "E": 543.2903174060283,
+          "mu_B_per_1000": 16.564669422355745,
+          "mu_T_per_60h": 53.79519614151048,
+          "mrts": 54.12644101116024
+        },
+        {
+          "B": 12500.0,
+          "E": 551.4692298065127,
+          "mu_B_per_1000": 16.155401009790367,
+          "mu_T_per_60h": 54.453463711064266,
+          "mrts": 56.17673791989112
+        },
+        {
+          "B": 13000.0,
+          "E": 559.4499179431141,
+          "mu_B_per_1000": 15.771341918186886,
+          "mu_T_per_60h": 55.0954211995959,
+          "mrts": 58.22313819310248
+        },
+        {
+          "B": 13500.0,
+          "E": 567.2443696517338,
+          "mu_B_per_1000": 15.410080577055858,
+          "mu_T_per_60h": 55.722065271549575,
+          "mrts": 60.265816470934425
+        },
+        {
+          "B": 14000.0,
+          "E": 574.8634459481805,
+          "mu_B_per_1000": 15.069512397702395,
+          "mu_T_per_60h": 56.33429825580504,
+          "mrts": 62.30493370662982
+        },
+        {
+          "B": 14500.0,
+          "E": 582.3170220723359,
+          "mu_B_per_1000": 14.74779164825285,
+          "mu_T_per_60h": 56.932940015343014,
+          "mrts": 64.34063866785526
+        },
+        {
+          "B": 15000.0,
+          "E": 589.614106775817,
+          "mu_B_per_1000": 14.443292198232701,
+          "mu_T_per_60h": 57.51873797834981,
+          "mrts": 66.3730692293131
+        },
+        {
+          "B": 15500.0,
+          "E": 596.7629438010098,
+          "mu_B_per_1000": 14.154575269313707,
+          "mu_T_per_60h": 58.092375665532714,
+          "mrts": 68.4023534913991
+        },
+        {
+          "B": 16000.0,
+          "E": 603.7710986822901,
+          "mu_B_per_1000": 13.880362765414674,
+          "mu_T_per_60h": 58.65447997892955,
+          "mrts": 70.42861075297607
+        },
+        {
+          "B": 16500.0,
+          "E": 610.6455333718629,
+          "mu_B_per_1000": 13.619515079689782,
+          "mu_T_per_60h": 59.20562746409432,
+          "mrts": 72.45195236109546
+        },
+        {
+          "B": 17000.0,
+          "E": 617.3926707051118,
+          "mu_B_per_1000": 13.371012519321834,
+          "mu_T_per_60h": 59.74634971614006,
+          "mrts": 74.47248245636268
+        },
+        {
+          "B": 17500.0,
+          "E": 624.0184503390085,
+          "mu_B_per_1000": 13.133939673369774,
+          "mu_T_per_60h": 60.27713806775911,
+          "mrts": 76.49029862935484
+        },
+        {
+          "B": 18000.0,
+          "E": 630.5283774965078,
+          "mu_B_per_1000": 12.907472189749749,
+          "mu_T_per_60h": 60.79844767184693,
+          "mrts": 78.5054925008593
+        },
+        {
+          "B": 18500.0,
+          "E": 636.927565611161,
+          "mu_B_per_1000": 12.6908655359047,
+          "mu_T_per_60h": 61.310701071130204,
+          "mrts": 80.51815023657686
+        },
+        {
+          "B": 19000.0,
+          "E": 643.2207737754031,
+          "mu_B_per_1000": 12.483445401917356,
+          "mu_T_per_60h": 61.81429133104057,
+          "mrts": 82.52835300520799
+        },
+        {
+          "B": 19500.0,
+          "E": 649.4124397424621,
+          "mu_B_per_1000": 12.284599470653946,
+          "mu_T_per_60h": 62.30958479908335,
+          "mrts": 84.53617738742933
+        },
+        {
+          "B": 20000.0,
+          "E": 655.5067091075792,
+          "mu_B_per_1000": 12.093770331350493,
+          "mu_T_per_60h": 62.79692354344172,
+          "mrts": 86.54169574211035
+        },
+        {
+          "B": 20500.0,
+          "E": 661.5074611931299,
+          "mu_B_per_1000": 11.910449354115388,
+          "mu_T_per_60h": 63.27662751500729,
+          "mrts": 88.54497653516808
+        },
+        {
+          "B": 21000.0,
+          "E": 667.4183320794172,
+          "mu_B_per_1000": 11.734171375557262,
+          "mu_T_per_60h": 63.74899647003421,
+          "mrts": 90.54608463566198
+        },
+        {
+          "B": 21500.0,
+          "E": 673.2427351548588,
+          "mu_B_per_1000": 11.564510071995215,
+          "mu_T_per_60h": 64.21431168486335,
+          "mrts": 92.54508158307206
+        },
+        {
+          "B": 22000.0,
+          "E": 678.9838795029542,
+          "mu_B_per_1000": 11.4010739178724,
+          "mu_T_per_60h": 64.67283748941335,
+          "mrts": 94.54202582915131
+        },
+        {
+          "B": 22500.0,
+          "E": 684.6447863966871,
+          "mu_B_per_1000": 11.243502644147853,
+          "mu_T_per_60h": 65.12482264219047,
+          "mrts": 96.53697295727707
+        },
+        {
+          "B": 23000.0,
+          "E": 690.2283041320345,
+          "mu_B_per_1000": 11.091464125414634,
+          "mu_T_per_60h": 65.57050156628117,
+          "mrts": 98.52997588183597
+        },
+        {
+          "B": 23500.0,
+          "E": 695.7371213995243,
+          "mu_B_per_1000": 10.944651635930196,
+          "mu_T_per_60h": 66.01009546303854,
+          "mrts": 100.52108502983928
+        },
+        {
+          "B": 24000.0,
+          "E": 701.1737793653805,
+          "mu_B_per_1000": 10.802781424147547,
+          "mu_T_per_60h": 66.44381331785911,
+          "mrts": 102.51034850669215
+        },
+        {
+          "B": 24500.0,
+          "E": 706.5406826105177,
+          "mu_B_per_1000": 10.66559056310278,
+          "mu_T_per_60h": 66.87185281049193,
+          "mrts": 104.49781224778533
+        },
+        {
+          "B": 25000.0,
+          "E": 711.8401090560395,
+          "mu_B_per_1000": 10.532835040453012,
+          "mu_T_per_60h": 67.29440114066924,
+          "mrts": 106.4835201573848
+        },
+        {
+          "B": 25500.0,
+          "E": 717.0742189871366,
+          "mu_B_per_1000": 10.404288057320827,
+          "mu_T_per_60h": 67.71163577843954,
+          "mrts": 108.46751423610581
+        },
+        {
+          "B": 26000.0,
+          "E": 722.2450632730413,
+          "mu_B_per_1000": 10.279738509581524,
+          "mu_T_per_60h": 68.12372514738567,
+          "mrts": 110.44983469811191
+        },
+        {
+          "B": 26500.0,
+          "E": 727.3545908684496,
+          "mu_B_per_1000": 10.158989628987957,
+          "mu_T_per_60h": 68.5308292478831,
+          "mrts": 112.43052007904282
+        },
+        {
+          "B": 27000.0,
+          "E": 732.4046556713587,
+          "mu_B_per_1000": 10.041857764691274,
+          "mu_T_per_60h": 68.93310022667265,
+          "mrts": 114.40960733556047
+        },
+        {
+          "B": 27500.0,
+          "E": 737.3970228032208,
+          "mu_B_per_1000": 9.928171288387514,
+          "mu_T_per_60h": 69.33068289826409,
+          "mrts": 116.38713193730639
+        },
+        {
+          "B": 28000.0,
+          "E": 742.3333743695105,
+          "mu_B_per_1000": 9.817769608584442,
+          "mu_T_per_60h": 69.72371522303051,
+          "mrts": 118.3631279519699
+        },
+        {
+          "B": 28500.0,
+          "E": 747.2153147520484,
+          "mu_B_per_1000": 9.710502281406908,
+          "mu_T_per_60h": 70.11232874628749,
+          "mrts": 120.33762812409542
+        },
+        {
+          "B": 29000.0,
+          "E": 752.0443754785538,
+          "mu_B_per_1000": 9.6062282069998,
+          "mu_T_per_60h": 70.49664900215883,
+          "mrts": 122.31066394819042
+        },
+        {
+          "B": 29500.0,
+          "E": 756.8220197097842,
+          "mu_B_per_1000": 9.504814901990477,
+          "mu_T_per_60h": 70.87679588560077,
+          "mrts": 124.28226573663191
+        },
+        {
+          "B": 30000.0,
+          "E": 761.5496463801547,
+          "mu_B_per_1000": 9.406137839675127,
+          "mu_T_per_60h": 71.25288399558478,
+          "mrts": 126.25246268282369
+        }
+      ],
+      "360": [
+        {
+          "B": 3000.0,
+          "E": 396.6416379551212,
+          "mu_B_per_1000": 43.18406275320263,
+          "mu_T_per_60h": 29.26633202045077,
+          "mrts": 11.295190152174179
+        },
+        {
+          "B": 3500.0,
+          "E": 417.29294368949496,
+          "mu_B_per_1000": 39.55726836602222,
+          "mu_T_per_60h": 30.44177606208256,
+          "mrts": 12.826035652245466
+        },
+        {
+          "B": 4000.0,
+          "E": 436.3135831190208,
+          "mu_B_per_1000": 36.62219274710914,
+          "mu_T_per_60h": 31.522018528672735,
+          "mrts": 14.345590366632267
+        },
+        {
+          "B": 4500.0,
+          "E": 453.9984016097304,
+          "mu_B_per_1000": 34.18879257946014,
+          "mu_T_per_60h": 32.52446693463969,
+          "mrts": 15.85532591274743
+        },
+        {
+          "B": 5000.0,
+          "E": 470.56496333351555,
+          "mu_B_per_1000": 32.132180638427286,
+          "mu_T_per_60h": 33.461934153596545,
+          "mrts": 17.356397588932484
+        },
+        {
+          "B": 5500.0,
+          "E": 486.1789558853355,
+          "mu_B_per_1000": 30.36661348511343,
+          "mu_T_per_60h": 34.344156319559765,
+          "mrts": 18.84973461418752
+        },
+        {
+          "B": 6000.0,
+          "E": 500.9698302579895,
+          "mu_B_per_1000": 28.83109866604202,
+          "mu_T_per_60h": 35.1787250947556,
+          "mrts": 20.33609928306916
+        },
+        {
+          "B": 6500.0,
+          "E": 515.0408899494313,
+          "mu_B_per_1000": 27.480960357025328,
+          "mu_T_per_60h": 35.97168778522216,
+          "mrts": 21.816127310137368
+        },
+        {
+          "B": 7000.0,
+          "E": 528.4760539314211,
+          "mu_B_per_1000": 26.282658531143884,
+          "mu_T_per_60h": 36.72794883764339,
+          "mrts": 23.29035625912948
+        },
+        {
+          "B": 7500.0,
+          "E": 541.3445379779479,
+          "mu_B_per_1000": 25.210478989194925,
+          "mu_T_per_60h": 37.451547265555135,
+          "mrts": 24.75924613306413
+        },
+        {
+          "B": 8000.0,
+          "E": 553.7041847137467,
+          "mu_B_per_1000": 24.244346909511663,
+          "mu_T_per_60h": 38.1458536750321,
+          "mrts": 26.22319463956257
+        },
+        {
+          "B": 8500.0,
+          "E": 565.6038887107233,
+          "mu_B_per_1000": 23.368340524976116,
+          "mu_T_per_60h": 38.81371353197742,
+          "mrts": 27.682548739032384
+        },
+        {
+          "B": 9000.0,
+          "E": 577.0853989990146,
+          "mu_B_per_1000": 22.569655227676048,
+          "mu_T_per_60h": 39.45755349969854,
+          "mrts": 29.137613535860677
+        },
+        {
+          "B": 9500.0,
+          "E": 588.1846830715713,
+          "mu_B_per_1000": 21.837865628237562,
+          "mu_T_per_60h": 40.07946180168411,
+          "mrts": 30.588659230704277
+        },
+        {
+          "B": 10000.0,
+          "E": 598.9329755785086,
+          "mu_B_per_1000": 21.164389592349004,
+          "mu_T_per_60h": 40.68124993127817,
+          "mrts": 32.03592663183049
+        },
+        {
+          "B": 10500.0,
+          "E": 609.3575960946891,
+          "mu_B_per_1000": 20.54209219748406,
+          "mu_T_per_60h": 41.26450071685666,
+          "mrts": 33.47963157805856
+        },
+        {
+          "B": 11000.0,
+          "E": 619.4825949632111,
+          "mu_B_per_1000": 19.9649885171898,
+          "mu_T_per_60h": 41.83060624041377,
+          "mrts": 34.919968527569935
+        },
+        {
+          "B": 11500.0,
+          "E": 629.3292692395416,
+          "mu_B_per_1000": 19.428017435631777,
+          "mu_T_per_60h": 42.38079809811408,
+          "mrts": 36.35711349903874
+        },
+        {
+          "B": 12000.0,
+          "E": 638.916579170552,
+          "mu_B_per_1000": 18.92686732403519,
+          "mu_T_per_60h": 42.91617180307693,
+          "mrts": 37.791226503868536
+        },
+        {
+          "B": 12500.0,
+          "E": 648.2614875834867,
+          "mu_B_per_1000": 18.45784012905888,
+          "mu_T_per_60h": 43.437706652579365,
+          "mrts": 39.22245357425265
+        },
+        {
+          "B": 13000.0,
+          "E": 657.3792388619305,
+          "mu_B_per_1000": 18.01774428506829,
+          "mu_T_per_60h": 43.946282044197545,
+          "mrts": 40.65092846705272
+        },
+        {
+          "B": 13500.0,
+          "E": 666.2835900956537,
+          "mu_B_per_1000": 17.603809515764794,
+          "mu_T_per_60h": 44.44269098325407,
+          "mrts": 42.07677410530012
+        },
+        {
+          "B": 14000.0,
+          "E": 674.9870040140836,
+          "mu_B_per_1000": 17.213618442788025,
+          "mu_T_per_60h": 44.92765134784475,
+          "mrts": 43.500103805569566
+        },
+        {
+          "B": 14500.0,
+          "E": 683.5008111183271,
+          "mu_B_per_1000": 16.845051230591245,
+          "mu_T_per_60h": 45.401815348010224,
+          "mrts": 44.9210223292552
+        },
+        {
+          "B": 15000.0,
+          "E": 691.8353467893771,
+          "mu_B_per_1000": 16.496240438298877,
+          "mu_T_per_60h": 45.86577751894357,
+          "mrts": 46.33962678799046
+        },
+        {
+          "B": 15500.0,
+          "E": 700.000067915438,
+          "mu_B_per_1000": 16.16553393330958,
+          "mu_T_per_60h": 46.32008151527779,
+          "mrts": 47.75600742745841
+        },
+        {
+          "B": 16000.0,
+          "E": 708.0036526407047,
+          "mu_B_per_1000": 15.851464224187765,
+          "mu_T_per_60h": 46.76522591804716,
+          "mrts": 49.17024830918359
+        },
+        {
+          "B": 16500.0,
+          "E": 715.8540861146008,
+          "mu_B_per_1000": 15.552722943890126,
+          "mu_T_per_60h": 47.20166922330619,
+          "mrts": 50.58242790624361
+        },
+        {
+          "B": 17000.0,
+          "E": 723.5587345593667,
+          "mu_B_per_1000": 15.268139494609896,
+          "mu_T_per_60h": 47.629834148360274,
+          "mrts": 51.99261962595924
+        },
+        {
+          "B": 17500.0,
+          "E": 731.1244095350016,
+          "mu_B_per_1000": 14.99666307774569,
+          "mu_T_per_60h": 48.05011136574429,
+          "mrts": 53.40089227032589
+        },
+        {
+          "B": 18000.0,
+          "E": 738.5574239346338,
+          "mu_B_per_1000": 14.73734749462395,
+          "mu_T_per_60h": 48.46286275475007,
+          "mrts": 54.80731044310934
+        },
+        {
+          "B": 18500.0,
+          "E": 745.8636409687512,
+          "mu_B_per_1000": 14.48933822846917,
+          "mu_T_per_60h": 48.868424244170846,
+          "mrts": 56.21193491104654
+        },
+        {
+          "B": 19000.0,
+          "E": 753.0485171772258,
+          "mu_B_per_1000": 14.251861415029078,
+          "mu_T_per_60h": 49.26710830704233,
+          "mrts": 57.614822925385816
+        },
+        {
+          "B": 19500.0,
+          "E": 760.1171403314572,
+          "mu_B_per_1000": 14.024214385026905,
+          "mu_T_per_60h": 49.659206157799595,
+          "mrts": 59.01602850901789
+        },
+        {
+          "B": 20000.0,
+          "E": 767.0742629460497,
+          "mu_B_per_1000": 13.80575752125194,
+          "mu_T_per_60h": 50.044989693888425,
+          "mrts": 60.41560271364019
+        },
+        {
+          "B": 20500.0,
+          "E": 773.9243320031076,
+          "mu_B_per_1000": 13.595907220349092,
+          "mu_T_per_60h": 50.42471321705237,
+          "mrts": 61.813593850730484
+        },
+        {
+          "B": 21000.0,
+          "E": 780.6715153970355,
+          "mu_B_per_1000": 13.394129787032982,
+          "mu_T_per_60h": 50.79861496394021,
+          "mrts": 63.21004769955139
+        },
+        {
+          "B": 21500.0,
+          "E": 787.3197255293982,
+          "mu_B_per_1000": 13.19993611865104,
+          "mu_T_per_60h": 51.16691847109501,
+          "mrts": 64.6050076949463
+        },
+        {
+          "B": 22000.0,
+          "E": 793.8726404186848,
+          "mu_B_per_1000": 13.012877062367128,
+          "mu_T_per_60h": 51.52983379559758,
+          "mrts": 65.99851509730107
+        },
+        {
+          "B": 22500.0,
+          "E": 800.3337226360472,
+          "mu_B_per_1000": 12.832539346969968,
+          "mu_T_per_60h": 51.88755860949375,
+          "mrts": 67.3906091467203
+        },
+        {
+          "B": 23000.0,
+          "E": 806.7062363332277,
+          "mu_B_per_1000": 12.658542007384046,
+          "mu_T_per_60h": 52.24027918351356,
+          "mrts": 68.78132720319144
+        },
+        {
+          "B": 23500.0,
+          "E": 812.993262591365,
+          "mu_B_per_1000": 12.490533233114428,
+          "mu_T_per_60h": 52.588171273396426,
+          "mrts": 70.17070487428118
+        },
+        {
+          "B": 24000.0,
+          "E": 819.1977132877157,
+          "mu_B_per_1000": 12.328187582673392,
+          "mu_T_per_60h": 52.931400920291,
+          "mrts": 71.5587761317044
+        },
+        {
+          "B": 24500.0,
+          "E": 825.3223436507228,
+          "mu_B_per_1000": 12.171203514966178,
+          "mu_T_per_60h": 53.270125175141914,
+          "mrts": 72.9455734179436
+        },
+        {
+          "B": 25000.0,
+          "E": 831.3697636512032,
+          "mu_B_per_1000": 12.019301196019416,
+          "mu_T_per_60h": 53.604492755657034,
+          "mrts": 74.33112774394615
+        },
+        {
+          "B": 25500.0,
+          "E": 837.3424483582301,
+          "mu_B_per_1000": 11.872220545599916,
+          "mu_T_per_60h": 53.934644643328106,
+          "mrts": 75.71546877880591
+        },
+        {
+          "B": 26000.0,
+          "E": 843.2427473718963,
+          "mu_B_per_1000": 11.729719493423486,
+          "mu_T_per_60h": 54.26071462702146,
+          "mrts": 77.09862493222717
+        },
+        {
+          "B": 26500.0,
+          "E": 849.0728934310855,
+          "mu_B_per_1000": 11.591572418974645,
+          "mu_T_per_60h": 54.58282979883768,
+          "mrts": 78.48062343047489
+        },
+        {
+          "B": 27000.0,
+          "E": 854.8350102823316,
+          "mu_B_per_1000": 11.45756875259475,
+          "mu_T_per_60h": 54.90111100723749,
+          "mrts": 79.86149038643742
+        },
+        {
+          "B": 27500.0,
+          "E": 860.531119885466,
+          "mu_B_per_1000": 11.327511718568042,
+          "mu_T_per_60h": 55.21567327182586,
+          "mrts": 81.24125086435414
+        },
+        {
+          "B": 28000.0,
+          "E": 866.1631490227886,
+          "mu_B_per_1000": 11.201217203537238,
+          "mu_T_per_60h": 55.52662616366532,
+          "mrts": 82.61992893970269
+        },
+        {
+          "B": 28500.0,
+          "E": 871.7329353707235,
+          "mu_B_per_1000": 11.078512735792563,
+          "mu_T_per_60h": 55.83407415453751,
+          "mrts": 83.99754775468531
+        },
+        {
+          "B": 29000.0,
+          "E": 877.2422330861898,
+          "mu_B_per_1000": 10.959236562863543,
+          "mu_T_per_60h": 56.13811693817954,
+          "mrts": 85.3741295697079
+        },
+        {
+          "B": 29500.0,
+          "E": 882.6927179540155,
+          "mu_B_per_1000": 10.84323681645554,
+          "mu_T_per_60h": 56.438849726180855,
+          "mrts": 86.74969581120229
+        },
+        {
+          "B": 30000.0,
+          "E": 888.0859921366534,
+          "mu_B_per_1000": 10.730370755154652,
+          "mu_T_per_60h": 56.73636352092797,
+          "mrts": 88.12426711610901
+        }
+      ],
+      "480": [
+        {
+          "B": 3000.0,
+          "E": 450.47849777537925,
+          "mu_B_per_1000": 47.699949387616655,
+          "mu_T_per_60h": 24.886780515436396,
+          "mrts": 8.695599902773774
+        },
+        {
+          "B": 3500.0,
+          "E": 473.28666164522764,
+          "mu_B_per_1000": 43.68362477482247,
+          "mu_T_per_60h": 25.881416028394238,
+          "mrts": 9.874568239932048
+        },
+        {
+          "B": 4000.0,
+          "E": 494.2892597944011,
+          "mu_B_per_1000": 40.4341850291896,
+          "mu_T_per_60h": 26.7953028319366,
+          "mrts": 11.044822103125925
+        },
+        {
+          "B": 4500.0,
+          "E": 513.8131344424489,
+          "mu_B_per_1000": 37.74078553746582,
+          "mu_T_per_60h": 27.643220837914818,
+          "mrts": 12.207492259036755
+        },
+        {
+          "B": 5000.0,
+          "E": 532.0993985107426,
+          "mu_B_per_1000": 35.464906021714725,
+          "mu_T_per_60h": 28.436046447604248,
+          "mrts": 13.3634671742789
+        },
+        {
+          "B": 5500.0,
+          "E": 549.3316317946535,
+          "mu_B_per_1000": 33.51146533943425,
+          "mu_T_per_60h": 29.1820426810709,
+          "mrts": 14.513461977609222
+        },
+        {
+          "B": 6000.0,
+          "E": 565.6532352857544,
+          "mu_B_per_1000": 31.81284304455149,
+          "mu_T_per_60h": 29.887651392614877,
+          "mrts": 15.658063710705074
+        },
+        {
+          "B": 6500.0,
+          "E": 581.1786237290885,
+          "mu_B_per_1000": 30.319517907917653,
+          "mu_T_per_60h": 30.55800313952534,
+          "mrts": 16.797762216147355
+        },
+        {
+          "B": 7000.0,
+          "E": 596.0007267727622,
+          "mu_B_per_1000": 28.994318755391166,
+          "mu_T_per_60h": 31.197258243910976,
+          "mrts": 17.932971919490374
+        },
+        {
+          "B": 7500.0,
+          "E": 610.1961803243871,
+          "mu_B_per_1000": 27.808752076331423,
+          "mu_T_per_60h": 31.80884242325807,
+          "mrts": 19.064047615865032
+        },
+        {
+          "B": 8000.0,
+          "E": 623.8290187906605,
+          "mu_B_per_1000": 26.740576581893404,
+          "mu_T_per_60h": 32.39561410930731,
+          "mrts": 20.191296181226853
+        },
+        {
+          "B": 8500.0,
+          "E": 636.9533635232259,
+          "mu_B_per_1000": 25.77215467764582,
+          "mu_T_per_60h": 32.959986097821115,
+          "mrts": 21.314985436853323
+        },
+        {
+          "B": 9000.0,
+          "E": 649.6154207836823,
+          "mu_B_per_1000": 24.889303687746587,
+          "mu_T_per_60h": 33.50401582967841,
+          "mrts": 22.435350977813137
+        },
+        {
+          "B": 9500.0,
+          "E": 661.8549934502543,
+          "mu_B_per_1000": 24.080477613589387,
+          "mu_T_per_60h": 34.029473611243944,
+          "mrts": 23.55260151487473
+        },
+        {
+          "B": 10000.0,
+          "E": 673.7066431245127,
+          "mu_B_per_1000": 23.33617292455872,
+          "mu_T_per_60h": 34.537894994229944,
+          "mrts": 24.666923111088952
+        },
+        {
+          "B": 10500.0,
+          "E": 685.2005962302461,
+          "mu_B_per_1000": 22.648489527887108,
+          "mu_T_per_60h": 35.030621569687284,
+          "mrts": 25.778482583098274
+        },
+        {
+          "B": 11000.0,
+          "E": 696.3634595379137,
+          "mu_B_per_1000": 22.010801330530747,
+          "mu_T_per_60h": 35.50883314716449,
+          "mrts": 26.88743026203146
+        },
+        {
+          "B": 11500.0,
+          "E": 707.2187917142967,
+          "mu_B_per_1000": 21.417505559108424,
+          "mu_T_per_60h": 35.973573432544185,
+          "mrts": 27.993902256936238
+        },
+        {
+          "B": 12000.0,
+          "E": 717.7875646410253,
+          "mu_B_per_1000": 20.863829577924875,
+          "mu_T_per_60h": 36.425770733361446,
+          "mrts": 29.098022327200173
+        },
+        {
+          "B": 12500.0,
+          "E": 728.0885393074082,
+          "mu_B_per_1000": 20.345680289066326,
+          "mu_T_per_60h": 36.86625481431722,
+          "mrts": 30.19990344431079
+        },
+        {
+          "B": 13000.0,
+          "E": 738.1385747643217,
+          "mu_B_per_1000": 19.859525482512844,
+          "mu_T_per_60h": 37.29577073890264,
+          "mrts": 31.299649104358135
+        },
+        {
+          "B": 13500.0,
+          "E": 747.952884090515,
+          "mu_B_per_1000": 19.402299447379793,
+          "mu_T_per_60h": 37.71499032739678,
+          "mrts": 32.39735443873728
+        },
+        {
+          "B": 14000.0,
+          "E": 757.5452480218771,
+          "mu_B_per_1000": 18.97132720955975,
+          "mu_T_per_60h": 38.12452171195888,
+          "mrts": 33.493107160111016
+        },
+        {
+          "B": 14500.0,
+          "E": 766.9281944609402,
+          "mu_B_per_1000": 18.56426321564053,
+          "mu_T_per_60h": 38.52491735939731,
+          "mrts": 34.586988372853725
+        },
+        {
+          "B": 15000.0,
+          "E": 776.1131502689224,
+          "mu_B_per_1000": 18.179041326868827,
+          "mu_T_per_60h": 38.91668085011197,
+          "mrts": 35.679073271218726
+        },
+        {
+          "B": 15500.0,
+          "E": 785.1105703739943,
+          "mu_B_per_1000": 17.813833745387228,
+          "mu_T_per_60h": 39.30027263986014,
+          "mrts": 36.76943174387029
+        },
+        {
+          "B": 16000.0,
+          "E": 793.9300481869557,
+          "mu_B_per_1000": 17.467017052394233,
+          "mu_T_per_60h": 39.6761149839194,
+          "mrts": 37.85812889984453
+        },
+        {
+          "B": 16500.0,
+          "E": 802.5804105138473,
+          "mu_B_per_1000": 17.137143951939738,
+          "mu_T_per_60h": 40.04459616705163,
+          "mrts": 38.94522552820032
+        },
+        {
+          "B": 17000.0,
+          "E": 811.0697995332268,
+          "mu_B_per_1000": 16.82291962471395,
+          "mu_T_per_60h": 40.40607415463319,
+          "mrts": 40.03077850140637
+        },
+        {
+          "B": 17500.0,
+          "E": 819.4057439194759,
+          "mu_B_per_1000": 16.523181831422725,
+          "mu_T_per_60h": 40.76087975840347,
+          "mrts": 41.114841130747024
+        },
+        {
+          "B": 18000.0,
+          "E": 827.5952208102243,
+          "mu_B_per_1000": 16.23688408503085,
+          "mu_T_per_60h": 41.10931939302472,
+          "mrts": 42.19746348061564
+        },
+        {
+          "B": 18500.0,
+          "E": 835.644710011682,
+          "mu_B_per_1000": 15.963081349539925,
+          "mu_T_per_60h": 41.45167748595383,
+          "mrts": 43.27869264742394
+        },
+        {
+          "B": 19000.0,
+          "E": 843.5602415924839,
+          "mu_B_per_1000": 15.700917830367246,
+          "mu_T_per_60h": 41.788218592189466,
+          "mrts": 44.35857300792803
+        },
+        {
+          "B": 19500.0,
+          "E": 851.3474378209968,
+          "mu_B_per_1000": 15.449616505349633,
+          "mu_T_per_60h": 42.119189256666125,
+          "mrts": 45.43714644101554
+        },
+        {
+          "B": 20000.0,
+          "E": 859.0115502427644,
+          "mu_B_per_1000": 15.208470111479842,
+          "mu_T_per_60h": 42.44481965995532,
+          "mrts": 46.51445252637718
+        },
+        {
+          "B": 20500.0,
+          "E": 866.5574925658594,
+          "mu_B_per_1000": 14.976833354836472,
+          "mu_T_per_60h": 42.765325077149456,
+          "mrts": 47.59052872297071
+        },
+        {
+          "B": 21000.0,
+          "E": 873.9898699164929,
+          "mu_B_per_1000": 14.75411615289778,
+          "mu_T_per_60h": 43.08090717507301,
+          "mrts": 48.66541052976111
+        },
+        {
+          "B": 21500.0,
+          "E": 881.3130049404945,
+          "mu_B_per_1000": 14.53977775188664,
+          "mu_T_per_60h": 43.39175516907609,
+          "mrts": 49.739131630864286
+        },
+        {
+          "B": 22000.0,
+          "E": 888.5309611545613,
+          "mu_B_per_1000": 14.333321588766058,
+          "mu_T_per_60h": 43.69804685745229,
+          "mrts": 50.811724026924374
+        },
+        {
+          "B": 22500.0,
+          "E": 895.6475638916754,
+          "mu_B_per_1000": 14.134290789363373,
+          "mu_T_per_60h": 43.99994954885551,
+          "mrts": 51.883218154305105
+        },
+        {
+          "B": 23000.0,
+          "E": 902.666419135375,
+          "mu_B_per_1000": 13.942264211905892,
+          "mu_T_per_60h": 44.29762089586729,
+          "mrts": 52.953642993462125
+        },
+        {
+          "B": 23500.0,
+          "E": 909.5909304960232,
+          "mu_B_per_1000": 13.756852959820607,
+          "mu_T_per_60h": 44.591209646004536,
+          "mrts": 54.02302616768685
+        },
+        {
+          "B": 24000.0,
+          "E": 916.4243145472028,
+          "mu_B_per_1000": 13.577697299630001,
+          "mu_T_per_60h": 44.88085631989277,
+          "mrts": 55.09139403325751
+        },
+        {
+          "B": 24500.0,
+          "E": 923.1696147108375,
+          "mu_B_per_1000": 13.404463929666765,
+          "mu_T_per_60h": 45.16669382500962,
+          "mrts": 56.15877176190372
+        },
+        {
+          "B": 25000.0,
+          "E": 929.8297138546369,
+          "mu_B_per_1000": 13.236843553531239,
+          "mu_T_per_60h": 45.448848012284806,
+          "mrts": 57.22518341637957
+        },
+        {
+          "B": 25500.0,
+          "E": 936.4073457441377,
+          "mu_B_per_1000": 13.074548719042761,
+          "mu_T_per_60h": 45.727438181892595,
+          "mrts": 58.29065201984333
+        },
+        {
+          "B": 26000.0,
+          "E": 942.9051054735104,
+          "mu_B_per_1000": 12.917311889140848,
+          "mu_T_per_60h": 46.0025775437615,
+          "mrts": 59.35519961965968
+        },
+        {
+          "B": 26500.0,
+          "E": 949.3254589837179,
+          "mu_B_per_1000": 12.764883715977023,
+          "mu_T_per_60h": 46.274373637633005,
+          "mrts": 60.418847346169194
+        },
+        {
+          "B": 27000.0,
+          "E": 955.6707517632901,
+          "mu_B_per_1000": 12.617031493465424,
+          "mu_T_per_60h": 46.542928716905166,
+          "mrts": 61.48161546690618
+        },
+        {
+          "B": 27500.0,
+          "E": 961.943216815489,
+          "mu_B_per_1000": 12.473537766960982,
+          "mu_T_per_60h": 46.808340099984804,
+          "mrts": 62.543523436694116
+        },
+        {
+          "B": 28000.0,
+          "E": 968.1449819656788,
+          "mu_B_per_1000": 12.33419908161603,
+          "mu_T_per_60h": 47.07070049242934,
+          "mrts": 63.604589943997844
+        },
+        {
+          "B": 28500.0,
+          "E": 974.2780765741883,
+          "mu_B_per_1000": 12.198824853414253,
+          "mu_T_per_60h": 47.330098282776724,
+          "mrts": 64.66483295387506
+        },
+        {
+          "B": 29000.0,
+          "E": 980.3444377124036,
+          "mu_B_per_1000": 12.067236348969725,
+          "mu_T_per_60h": 47.58661781462847,
+          "mrts": 65.72426974782744
+        },
+        {
+          "B": 29500.0,
+          "E": 986.3459158533951,
+          "mu_B_per_1000": 11.939265761962599,
+          "mu_T_per_60h": 47.840339637262474,
+          "mrts": 66.78291696082545
+        },
+        {
+          "B": 30000.0,
+          "E": 992.2842801226946,
+          "mu_B_per_1000": 11.814755375613691,
+          "mu_T_per_60h": 48.091340736799204,
+          "mrts": 67.84079061575041
+        }
+      ]
+    }
+  },
+  "pilot_evaluation_power_analysis": {
+    "parameters": {
+      "alpha_two_sided": 0.05,
+      "target_power": 0.8,
+      "z_alpha_over_2": 1.959963984540054,
+      "z_beta": 0.8416212335729145,
+      "panel_test_retest_r_baseline": 0.5,
+      "panel_test_retest_r_conservative": 0.3,
+      "attrition_rate_3mo": 0.15,
+      "shenzhen_baseline_past_year_drinking_p0": 0.2607
+    },
+    "recommended_shenzhen_pilot_m50_icc002": {
+      "conservative_d_0_30": {
+        "cohen_d": 0.3,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 319.18777586352974,
+        "n_enroll_per_arm_r50_15pct_attrition": 375.51503042768206,
+        "total_enrolled_both_arms_z": 752,
+        "schools_per_arm_normal_approx": 8,
+        "total_schools_normal_approx": 16,
+        "schools_per_arm_t_adjusted": 9,
+        "total_schools_t_adjusted": 18,
+        "total_students_t_adjusted_design": 900,
+        "achieved_power_t_adjusted": 0.8211766671826279
+      },
+      "moderate_d_0_40": {
+        "cohen_d": 0.4,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 179.54312392323544,
+        "n_enroll_per_arm_r50_15pct_attrition": 211.2272046155711,
+        "total_enrolled_both_arms_z": 424,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 600,
+        "achieved_power_t_adjusted": 0.853765024482412
+      },
+      "optimistic_d_0_50": {
+        "cohen_d": 0.5,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 114.9075993108707,
+        "n_enroll_per_arm_r50_15pct_attrition": 135.18541095396552,
+        "total_enrolled_both_arms_z": 272,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 400,
+        "achieved_power_t_adjusted": 0.8136539858843164
+      }
+    },
+    "secondary_binary_behavior_mde_shenzhen": {
+      "phase1_12_schools_d040": {
+        "total_schools": 12,
+        "total_enrolled_students": 600,
+        "baseline_prevalence_p0": 0.2607,
+        "mde_pp_unadjusted_post": 16.342559146583422,
+        "mde_pp_panel_did_r50": 11.555934394491375
+      },
+      "phase2_18_schools_d030": {
+        "total_schools": 18,
+        "total_enrolled_students": 900,
+        "baseline_prevalence_p0": 0.2607,
+        "mde_pp_unadjusted_post": 12.81704165450315,
+        "mde_pp_panel_did_r50": 9.063017068649623
+      }
+    },
+    "power_grid": [
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.01,
+        "design_effect": 1.49,
+        "design_effect_retained": 1.415,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 246.80366275786588,
+        "n_enroll_per_arm_r50_15pct_attrition": 290.35725030337164,
+        "total_enrolled_both_arms_z": 582,
+        "schools_per_arm_normal_approx": 6,
+        "total_schools_normal_approx": 12,
+        "schools_per_arm_t_adjusted": 7,
+        "total_schools_t_adjusted": 14,
+        "total_students_t_adjusted_design": 700,
+        "achieved_power_t_adjusted": 0.806442071712234
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 319.18777586352974,
+        "n_enroll_per_arm_r50_15pct_attrition": 375.51503042768206,
+        "total_enrolled_both_arms_z": 752,
+        "schools_per_arm_normal_approx": 8,
+        "total_schools_normal_approx": 16,
+        "schools_per_arm_t_adjusted": 9,
+        "total_schools_t_adjusted": 18,
+        "total_students_t_adjusted_design": 900,
+        "achieved_power_t_adjusted": 0.8211766671826279
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.03,
+        "design_effect": 2.4699999999999998,
+        "design_effect_retained": 2.245,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 391.57188896919354,
+        "n_enroll_per_arm_r50_15pct_attrition": 460.6728105519924,
+        "total_enrolled_both_arms_z": 922,
+        "schools_per_arm_normal_approx": 10,
+        "total_schools_normal_approx": 20,
+        "schools_per_arm_t_adjusted": 11,
+        "total_schools_t_adjusted": 22,
+        "total_students_t_adjusted_design": 1100,
+        "achieved_power_t_adjusted": 0.8294737127649565
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.05,
+        "design_effect": 3.45,
+        "design_effect_retained": 3.075,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 536.3401151805213,
+        "n_enroll_per_arm_r50_15pct_attrition": 630.9883708006132,
+        "total_enrolled_both_arms_z": 1262,
+        "schools_per_arm_normal_approx": 13,
+        "total_schools_normal_approx": 26,
+        "schools_per_arm_t_adjusted": 14,
+        "total_schools_t_adjusted": 28,
+        "total_students_t_adjusted_design": 1400,
+        "achieved_power_t_adjusted": 0.8105926341417454
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.01,
+        "design_effect": 1.79,
+        "design_effect_retained": 1.67,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 291.28064791917734,
+        "n_enroll_per_arm_r50_15pct_attrition": 342.68311519903216,
+        "total_enrolled_both_arms_z": 686,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 960,
+        "achieved_power_t_adjusted": 0.8489745645660318
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.02,
+        "design_effect": 2.58,
+        "design_effect_retained": 2.34,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 408.1417461861527,
+        "n_enroll_per_arm_r50_15pct_attrition": 480.1667602190032,
+        "total_enrolled_both_arms_z": 962,
+        "schools_per_arm_normal_approx": 7,
+        "total_schools_normal_approx": 14,
+        "schools_per_arm_t_adjusted": 8,
+        "total_schools_t_adjusted": 16,
+        "total_students_t_adjusted_design": 1280,
+        "achieved_power_t_adjusted": 0.8529130326982526
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.03,
+        "design_effect": 3.37,
+        "design_effect_retained": 3.01,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 525.0028444531281,
+        "n_enroll_per_arm_r50_15pct_attrition": 617.6504052389743,
+        "total_enrolled_both_arms_z": 1236,
+        "schools_per_arm_normal_approx": 8,
+        "total_schools_normal_approx": 16,
+        "schools_per_arm_t_adjusted": 9,
+        "total_schools_t_adjusted": 18,
+        "total_students_t_adjusted_design": 1440,
+        "achieved_power_t_adjusted": 0.8105798485627755
+      },
+      {
+        "cohen_d": 0.3,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.05,
+        "design_effect": 4.95,
+        "design_effect_retained": 4.35,
+        "n_indiv_per_arm_r50": 174.41954965220202,
+        "n_indiv_per_arm_r30": 244.1873695130828,
+        "n_clustered_per_arm_r50": 758.7250409870787,
+        "n_enroll_per_arm_r50_15pct_attrition": 892.6176952789161,
+        "total_enrolled_both_arms_z": 1786,
+        "schools_per_arm_normal_approx": 12,
+        "total_schools_normal_approx": 24,
+        "schools_per_arm_t_adjusted": 13,
+        "total_schools_t_adjusted": 26,
+        "total_students_t_adjusted_design": 2080,
+        "achieved_power_t_adjusted": 0.8267380422618386
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.01,
+        "design_effect": 1.49,
+        "design_effect_retained": 1.415,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 138.82706030129953,
+        "n_enroll_per_arm_r50_15pct_attrition": 163.3259532956465,
+        "total_enrolled_both_arms_z": 328,
+        "schools_per_arm_normal_approx": 4,
+        "total_schools_normal_approx": 8,
+        "schools_per_arm_t_adjusted": 5,
+        "total_schools_t_adjusted": 10,
+        "total_students_t_adjusted_design": 500,
+        "achieved_power_t_adjusted": 0.8604880675487625
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 179.54312392323544,
+        "n_enroll_per_arm_r50_15pct_attrition": 211.2272046155711,
+        "total_enrolled_both_arms_z": 424,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 600,
+        "achieved_power_t_adjusted": 0.853765024482412
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.03,
+        "design_effect": 2.4699999999999998,
+        "design_effect_retained": 2.245,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 220.25918754517136,
+        "n_enroll_per_arm_r50_15pct_attrition": 259.1284559354957,
+        "total_enrolled_both_arms_z": 520,
+        "schools_per_arm_normal_approx": 6,
+        "total_schools_normal_approx": 12,
+        "schools_per_arm_t_adjusted": 7,
+        "total_schools_t_adjusted": 14,
+        "total_students_t_adjusted_design": 700,
+        "achieved_power_t_adjusted": 0.8487813569218683
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.05,
+        "design_effect": 3.45,
+        "design_effect_retained": 3.075,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 301.69131478904313,
+        "n_enroll_per_arm_r50_15pct_attrition": 354.93095857534485,
+        "total_enrolled_both_arms_z": 710,
+        "schools_per_arm_normal_approx": 8,
+        "total_schools_normal_approx": 16,
+        "schools_per_arm_t_adjusted": 9,
+        "total_schools_t_adjusted": 18,
+        "total_students_t_adjusted_design": 900,
+        "achieved_power_t_adjusted": 0.8419286659046683
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.01,
+        "design_effect": 1.79,
+        "design_effect_retained": 1.67,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 163.84536445453725,
+        "n_enroll_per_arm_r50_15pct_attrition": 192.7592522994556,
+        "total_enrolled_both_arms_z": 386,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 640,
+        "achieved_power_t_adjusted": 0.8559255270768786
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.02,
+        "design_effect": 2.58,
+        "design_effect_retained": 2.34,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 229.57973222971086,
+        "n_enroll_per_arm_r50_15pct_attrition": 270.0938026231893,
+        "total_enrolled_both_arms_z": 542,
+        "schools_per_arm_normal_approx": 4,
+        "total_schools_normal_approx": 8,
+        "schools_per_arm_t_adjusted": 5,
+        "total_schools_t_adjusted": 10,
+        "total_students_t_adjusted_design": 800,
+        "achieved_power_t_adjusted": 0.8492524716419134
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.03,
+        "design_effect": 3.37,
+        "design_effect_retained": 3.01,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 295.3141000048845,
+        "n_enroll_per_arm_r50_15pct_attrition": 347.4283529469229,
+        "total_enrolled_both_arms_z": 696,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 960,
+        "achieved_power_t_adjusted": 0.8441398711761575
+      },
+      {
+        "cohen_d": 0.4,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.05,
+        "design_effect": 4.95,
+        "design_effect_retained": 4.35,
+        "n_indiv_per_arm_r50": 98.11099667936362,
+        "n_indiv_per_arm_r30": 137.35539535110905,
+        "n_clustered_per_arm_r50": 426.7828355552317,
+        "n_enroll_per_arm_r50_15pct_attrition": 502.0974535943903,
+        "total_enrolled_both_arms_z": 1006,
+        "schools_per_arm_normal_approx": 7,
+        "total_schools_normal_approx": 14,
+        "schools_per_arm_t_adjusted": 8,
+        "total_schools_t_adjusted": 16,
+        "total_students_t_adjusted_design": 1280,
+        "achieved_power_t_adjusted": 0.8371309377722396
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.01,
+        "design_effect": 1.49,
+        "design_effect_retained": 1.415,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 88.84931859283171,
+        "n_enroll_per_arm_r50_15pct_attrition": 104.52861010921377,
+        "total_enrolled_both_arms_z": 210,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 400,
+        "achieved_power_t_adjusted": 0.8988100264681509
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.02,
+        "design_effect": 1.98,
+        "design_effect_retained": 1.83,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 114.9075993108707,
+        "n_enroll_per_arm_r50_15pct_attrition": 135.18541095396552,
+        "total_enrolled_both_arms_z": 272,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 400,
+        "achieved_power_t_adjusted": 0.8136539858843164
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.03,
+        "design_effect": 2.4699999999999998,
+        "design_effect_retained": 2.245,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 140.96588002890968,
+        "n_enroll_per_arm_r50_15pct_attrition": 165.84221179871727,
+        "total_enrolled_both_arms_z": 332,
+        "schools_per_arm_normal_approx": 4,
+        "total_schools_normal_approx": 8,
+        "schools_per_arm_t_adjusted": 5,
+        "total_schools_t_adjusted": 10,
+        "total_students_t_adjusted_design": 500,
+        "achieved_power_t_adjusted": 0.8553493527813687
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 50,
+        "retained_cluster_size_m_eff": 42.5,
+        "icc": 0.05,
+        "design_effect": 3.45,
+        "design_effect_retained": 3.075,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 193.08244146498765,
+        "n_enroll_per_arm_r50_15pct_attrition": 227.1558134882208,
+        "total_enrolled_both_arms_z": 456,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 600,
+        "achieved_power_t_adjusted": 0.8277199445840137
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.01,
+        "design_effect": 1.79,
+        "design_effect_retained": 1.67,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 104.86103325090386,
+        "n_enroll_per_arm_r50_15pct_attrition": 123.3659214716516,
+        "total_enrolled_both_arms_z": 248,
+        "schools_per_arm_normal_approx": 2,
+        "total_schools_normal_approx": 4,
+        "schools_per_arm_t_adjusted": 3,
+        "total_schools_t_adjusted": 6,
+        "total_students_t_adjusted_design": 480,
+        "achieved_power_t_adjusted": 0.8406991210620693
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.02,
+        "design_effect": 2.58,
+        "design_effect_retained": 2.34,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 146.93102862701497,
+        "n_enroll_per_arm_r50_15pct_attrition": 172.86003367884115,
+        "total_enrolled_both_arms_z": 346,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 640,
+        "achieved_power_t_adjusted": 0.8897613689836477
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.03,
+        "design_effect": 3.37,
+        "design_effect_retained": 3.01,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 189.0010240031261,
+        "n_enroll_per_arm_r50_15pct_attrition": 222.35414588603072,
+        "total_enrolled_both_arms_z": 446,
+        "schools_per_arm_normal_approx": 3,
+        "total_schools_normal_approx": 6,
+        "schools_per_arm_t_adjusted": 4,
+        "total_schools_t_adjusted": 8,
+        "total_students_t_adjusted_design": 640,
+        "achieved_power_t_adjusted": 0.8025899473517093
+      },
+      {
+        "cohen_d": 0.5,
+        "cluster_size_m": 80,
+        "retained_cluster_size_m_eff": 68.0,
+        "icc": 0.05,
+        "design_effect": 4.95,
+        "design_effect_retained": 4.35,
+        "n_indiv_per_arm_r50": 62.79103787479273,
+        "n_indiv_per_arm_r30": 87.90745302470981,
+        "n_clustered_per_arm_r50": 273.14101475534835,
+        "n_enroll_per_arm_r50_15pct_attrition": 321.3423703004098,
+        "total_enrolled_both_arms_z": 644,
+        "schools_per_arm_normal_approx": 5,
+        "total_schools_normal_approx": 10,
+        "schools_per_arm_t_adjusted": 6,
+        "total_schools_t_adjusted": 12,
+        "total_students_t_adjusted_design": 960,
+        "achieved_power_t_adjusted": 0.8704473430974677
+      }
+    ]
+  }
+}
