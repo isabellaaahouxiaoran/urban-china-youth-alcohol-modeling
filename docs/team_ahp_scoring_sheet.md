@@ -96,7 +96,7 @@ Transcribe all completed ballots into a file named `team_judgments.json` in this
       ]
     },
     {
-      "name": "Karina Wang",
+      "name": "Yin Ching Zhao",
       "role": "Student Author",
       "matrix": [
         [1.0,    2.0,    2.0,    3.0,    4.0],
@@ -109,7 +109,7 @@ Transcribe all completed ballots into a file named `team_judgments.json` in this
   ]
 }
 ```
-*(Add one entry inside `"raters"` for each of the 6 students, David O'Neill, and the consulting psychologist.)*
+*(Add one entry inside `"raters"` for each participating student researcher, David O'Neill, and the consulting psychologist.)*
 
 ### Execute Live Group Aggregation & Regenerate All Figures
 ```bash
