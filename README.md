@@ -8,7 +8,7 @@
 **Authors:** Isabella Hou\*, Karina Wang, Nicole Zheng, QiQi Lin, Victor Li, and Yinching Zhao  
 **Affiliation:** BASIS International School Shenzhen, China  
 **Working Paper (Preprint v1.0):** [Download PDF](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.pdf) · [Download Word (.docx)](manuscript/Working_Paper_Urban_China_Adolescent_Alcohol_2026.docx)  
-**Author Portfolio:** [https://xiaoranhou.com/](https://xiaoranhou.com/)
+**Author Portfolio & ORCID:** [https://xiaoranhou.com/](https://xiaoranhou.com/) · [ORCID: 0009-0007-5803-4640](https://orcid.org/0009-0007-5803-4640)
 
 ---
 
