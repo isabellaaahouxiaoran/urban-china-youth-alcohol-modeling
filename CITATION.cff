@@ -23,6 +23,7 @@ authors:
   - family-names: "Zhao"
     given-names: "Yinching"
     affiliation: "BASIS International School Shenzhen"
+    orcid: "https://orcid.org/0009-0004-3865-3311"
 version: "1.0.0"
 date-released: "2026-12-29"
 repository-code: "https://github.com/isabellaaahouxiaoran/urban-china-youth-alcohol-modeling"
