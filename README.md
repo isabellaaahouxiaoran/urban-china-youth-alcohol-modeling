@@ -117,7 +117,7 @@ Use GitHub's **"Cite this repository"** button or cite via BibTeX (Concept DOI p
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.0.1},
+  version      = {1.0.2},
   doi          = {10.5281/zenodo.25754681},
   url          = {https://doi.org/10.5281/zenodo.25754681}
 }
